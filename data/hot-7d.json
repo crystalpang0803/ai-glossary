@@ -1,8 +1,8 @@
 [
   {
     "id": "rsi",
-    "appear_count": 28,
-    "days": 2,
+    "appear_count": 27,
+    "days": 1,
     "term_en": "RSI",
     "term_zh": "递归自我改进",
     "abbreviation": "",
@@ -44,88 +44,162 @@
     "status": "hot"
   },
   {
-    "id": "vision-language-models",
-    "appear_count": 8,
-    "days": 1,
-    "term_en": "Vision-Language Models",
+    "id": "coding-agent",
+    "appear_count": 11,
+    "days": 2,
+    "term_en": "Coding Agent",
     "term_zh": "",
     "abbreviation": "",
     "category": "AI概念",
     "one_liner": "",
-    "explanation": "视觉语言模型：能看懂图片、听懂语言，将两者结合理解信息。",
+    "explanation": "编码代理：一种能从自然语言生成代码的智能助手。",
     "sources": [
+      "arXiv AI",
       "arXiv CL",
-      "arXiv CV",
-      "arXiv LG"
+      "arXiv LG",
+      "量子位"
     ],
     "source_urls": [
-      "https://arxiv.org/abs/2612.03171",
-      "https://arxiv.org/abs/2612.03605",
-      "https://arxiv.org/abs/2612.02628",
-      "https://arxiv.org/abs/2612.02690",
-      "https://arxiv.org/abs/2612.02737"
+      "https://arxiv.org/abs/2612.11756",
+      "https://arxiv.org/abs/2612.11778",
+      "https://arxiv.org/abs/2612.11844",
+      "https://arxiv.org/abs/2604.06126",
+      "https://www.qbitai.com/2026/12/516096.html"
     ],
     "matched_articles": [
       {
-        "title": "UI-Redline-bench: A Benchmark for Web UI Code Modification based on Redline Instructions",
-        "link": "https://arxiv.org/abs/2612.03171",
-        "source": "arXiv CL"
+        "title": "NL2FullStack: Evaluating Data Modeling and Full-Stack Application Generation from Natural Language",
+        "link": "https://arxiv.org/abs/2612.11756",
+        "source": "arXiv AI"
       },
       {
-        "title": "Where Language Lives: Investigating Code-Switching Across Modalities in Small Vision-Language Models",
-        "link": "https://arxiv.org/abs/2612.03605",
-        "source": "arXiv CL"
+        "title": "A Large-Scale Characterization of Human-Driven Agentic Workloads",
+        "link": "https://arxiv.org/abs/2612.11778",
+        "source": "arXiv AI"
       },
       {
-        "title": "Auditing VideoQA Benchmarks",
-        "link": "https://arxiv.org/abs/2612.02628",
-        "source": "arXiv CV"
+        "title": "Coding2Anything",
+        "link": "https://arxiv.org/abs/2612.11844",
+        "source": "arXiv CL"
       }
     ],
     "rank": 2,
     "status": "hot"
   },
   {
-    "id": "coding-agent",
-    "appear_count": 5,
-    "days": 1,
-    "term_en": "Coding Agent",
+    "id": "vision-language-models",
+    "appear_count": 10,
+    "days": 2,
+    "term_en": "Vision-Language Models",
     "term_zh": "",
     "abbreviation": "",
     "category": "AI概念",
     "one_liner": "",
-    "explanation": "编码代理：一种模拟人类编程行为的AI，能自动完成编程任务。",
+    "explanation": "视觉语言模型：能看图说话的AI，能理解图片和文字的关系。",
     "sources": [
-      "arXiv AI",
       "arXiv CL",
-      "arXiv CV",
-      "量子位"
+      "arXiv LG"
     ],
     "source_urls": [
-      "https://arxiv.org/abs/2612.02919",
-      "https://arxiv.org/abs/2612.03065",
-      "https://arxiv.org/abs/2612.02821",
-      "https://arxiv.org/abs/2612.02599",
-      "https://www.qbitai.com/2026/12/514545.html"
+      "https://arxiv.org/abs/2612.12195",
+      "https://arxiv.org/abs/2605.24008"
     ],
     "matched_articles": [
       {
-        "title": "Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories",
-        "link": "https://arxiv.org/abs/2612.02919",
-        "source": "arXiv AI"
-      },
-      {
-        "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
-        "link": "https://arxiv.org/abs/2612.03065",
-        "source": "arXiv AI"
-      },
-      {
-        "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
-        "link": "https://arxiv.org/abs/2612.02821",
+        "title": "Label-Free Crosslingual Alignment for Visual Question Answering",
+        "link": "https://arxiv.org/abs/2612.12195",
         "source": "arXiv CL"
+      },
+      {
+        "title": "CAFD: Concept-Aware DNN Fault Detection using VLMs",
+        "link": "https://arxiv.org/abs/2605.24008",
+        "source": "arXiv LG"
       }
     ],
     "rank": 3,
+    "status": "hot"
+  },
+  {
+    "id": "software",
+    "appear_count": 9,
+    "days": 1,
+    "term_en": "Software",
+    "term_zh": "软件",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "软件是电脑上的程序，让电脑能完成各种任务。",
+    "sources": [
+      "arXiv AI",
+      "arXiv CL",
+      "arXiv LG",
+      "量子位"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.11787",
+      "https://arxiv.org/abs/2612.11844",
+      "https://arxiv.org/abs/2601.15015",
+      "https://arxiv.org/abs/2604.06126",
+      "https://www.qbitai.com/2026/12/516148.html"
+    ],
+    "matched_articles": [
+      {
+        "title": "Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents",
+        "link": "https://arxiv.org/abs/2612.11787",
+        "source": "arXiv AI"
+      },
+      {
+        "title": "Coding2Anything",
+        "link": "https://arxiv.org/abs/2612.11844",
+        "source": "arXiv CL"
+      },
+      {
+        "title": "Plug-and-Play Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control",
+        "link": "https://arxiv.org/abs/2601.15015",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 4,
+    "status": "hot"
+  },
+  {
+    "id": "llm-agents",
+    "appear_count": 7,
+    "days": 2,
+    "term_en": "LLM Agents",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "LLM Agents是利用大型语言模型（LLM）的智能体，能进行硬件模型检查、状态管理、工具使用等复杂任务。",
+    "sources": [
+      "arXiv AI",
+      "arXiv CL"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.11771",
+      "https://arxiv.org/abs/2612.11747",
+      "https://arxiv.org/abs/2612.11767",
+      "https://arxiv.org/abs/2612.11982"
+    ],
+    "matched_articles": [
+      {
+        "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+        "link": "https://arxiv.org/abs/2612.11771",
+        "source": "arXiv AI"
+      },
+      {
+        "title": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
+        "link": "https://arxiv.org/abs/2612.11747",
+        "source": "arXiv AI"
+      },
+      {
+        "title": "Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents",
+        "link": "https://arxiv.org/abs/2612.11767",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 5,
     "status": "hot"
   },
   {
@@ -151,46 +225,49 @@
         "source": "量子位"
       }
     ],
-    "rank": 4,
+    "rank": 6,
     "status": "hot"
   },
   {
-    "id": "physical-ai",
-    "appear_count": 4,
+    "id": "hardware",
+    "appear_count": 5,
     "days": 1,
-    "term_en": "Physical AI",
-    "term_zh": "物理AI",
+    "term_en": "Hardware",
+    "term_zh": "硬件",
     "abbreviation": "",
     "category": "AI概念",
-    "one_liner": "将人工智能技术应用于物理世界，使机器能够感知、理解和交互物理环境。",
-    "explanation": "物理AI就是让机器像人一样感知和互动现实世界。",
+    "one_liner": "",
+    "explanation": "硬件是电脑的“身体”，包括各种看得见摸得着的部件。",
     "sources": [
+      "arXiv AI",
+      "arXiv LG",
       "量子位"
     ],
     "source_urls": [
-      "https://www.qbitai.com/2026/12/514400.html",
-      "https://www.qbitai.com/2026/12/514391.html",
-      "https://www.qbitai.com/2026/12/514312.html",
-      "https://www.qbitai.com/2026/12/514193.html"
+      "https://arxiv.org/abs/2612.11771",
+      "https://arxiv.org/abs/2507.06111",
+      "https://www.qbitai.com/2026/12/516051.html",
+      "https://www.qbitai.com/2026/12/515980.html",
+      "https://www.qbitai.com/2026/12/515954.html"
     ],
     "matched_articles": [
       {
-        "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-        "link": "https://www.qbitai.com/2026/12/514400.html",
-        "source": "量子位"
+        "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+        "link": "https://arxiv.org/abs/2612.11771",
+        "source": "arXiv AI"
       },
       {
-        "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-        "link": "https://www.qbitai.com/2026/12/514391.html",
-        "source": "量子位"
+        "title": "Safety-Gated Sim-to-Real: Pre-Deployment Verification of Policies",
+        "link": "https://arxiv.org/abs/2507.06111",
+        "source": "arXiv LG"
       },
       {
-        "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
-        "link": "https://www.qbitai.com/2026/12/514312.html",
+        "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+        "link": "https://www.qbitai.com/2026/12/516051.html",
         "source": "量子位"
       }
     ],
-    "rank": 5,
+    "rank": 7,
     "status": "hot"
   },
   {
@@ -230,45 +307,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 6,
-    "status": "hot"
-  },
-  {
-    "id": "physical-world",
-    "appear_count": 3,
-    "days": 1,
-    "term_en": "Physical World",
-    "term_zh": "物理世界",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "指现实世界的物理环境。",
-    "explanation": "物理世界就是现实生活中的物理环境，比如我们生活的地球。",
-    "sources": [
-      "量子位"
-    ],
-    "source_urls": [
-      "https://www.qbitai.com/2026/12/514400.html",
-      "https://www.qbitai.com/2026/12/514391.html",
-      "https://www.qbitai.com/2026/12/514312.html"
-    ],
-    "matched_articles": [
-      {
-        "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-        "link": "https://www.qbitai.com/2026/12/514400.html",
-        "source": "量子位"
-      },
-      {
-        "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-        "link": "https://www.qbitai.com/2026/12/514391.html",
-        "source": "量子位"
-      },
-      {
-        "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
-        "link": "https://www.qbitai.com/2026/12/514312.html",
-        "source": "量子位"
-      }
-    ],
-    "rank": 7,
+    "rank": 8,
     "status": "hot"
   },
   {
@@ -307,7 +346,7 @@
         "source": "arXiv LG"
       }
     ],
-    "rank": 8,
+    "rank": 9,
     "status": "hot"
   },
   {
@@ -346,7 +385,33 @@
         "source": "arXiv CV"
       }
     ],
-    "rank": 9,
+    "rank": 10,
+    "status": "hot"
+  },
+  {
+    "id": "small-language-models",
+    "appear_count": 3,
+    "days": 2,
+    "term_en": "Small Language Models",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "小型语言模型：比大模型小，但更安全，在特定任务上表现更出色。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.11826"
+    ],
+    "matched_articles": [
+      {
+        "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+        "link": "https://arxiv.org/abs/2612.11826",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 11,
     "status": "hot"
   },
   {
@@ -384,7 +449,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 10,
+    "rank": 12,
     "status": "hot"
   },
   {
@@ -422,136 +487,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 11,
-    "status": "hot"
-  },
-  {
-    "id": "moe",
-    "appear_count": 2,
-    "days": 1,
-    "term_en": "MoE",
-    "term_zh": "多智能体架构",
-    "abbreviation": "MoE",
-    "category": "AI概念",
-    "one_liner": "一种将多个子模型集成到一个单一模型中的架构，以实现更好的性能和效率。",
-    "explanation": "MoE就像一个超级大脑，把多个小大脑合并成一个，让整体更聪明高效。",
-    "sources": [
-      "量子位"
-    ],
-    "source_urls": [
-      "https://www.qbitai.com/2026/12/514404.html",
-      "https://www.qbitai.com/2026/12/514331.html"
-    ],
-    "matched_articles": [
-      {
-        "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-        "link": "https://www.qbitai.com/2026/12/514404.html",
-        "source": "量子位"
-      },
-      {
-        "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-        "link": "https://www.qbitai.com/2026/12/514331.html",
-        "source": "量子位"
-      }
-    ],
-    "rank": 12,
-    "status": "hot"
-  },
-  {
-    "id": "open-world",
-    "appear_count": 2,
-    "days": 1,
-    "term_en": "Open World",
-    "term_zh": "开放世界",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "指模型能够处理和适应未知或不确定的环境。",
-    "explanation": "开放世界AI：能应对未知环境，适应变化。",
-    "sources": [
-      "量子位"
-    ],
-    "source_urls": [
-      "https://www.qbitai.com/2026/12/514391.html",
-      "https://www.qbitai.com/2026/12/514193.html"
-    ],
-    "matched_articles": [
-      {
-        "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-        "link": "https://www.qbitai.com/2026/12/514391.html",
-        "source": "量子位"
-      },
-      {
-        "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-        "link": "https://www.qbitai.com/2026/12/514193.html",
-        "source": "量子位"
-      }
-    ],
     "rank": 13,
-    "status": "hot"
-  },
-  {
-    "id": "post-training",
-    "appear_count": 2,
-    "days": 1,
-    "term_en": "Post-training",
-    "term_zh": "后训练",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "模型训练完成后进行的优化和调整过程。",
-    "explanation": "后训练是模型训练后，为了让它更聪明，进行的优化和调整过程。",
-    "sources": [
-      "量子位"
-    ],
-    "source_urls": [
-      "https://www.qbitai.com/2026/12/514331.html",
-      "https://www.qbitai.com/2026/12/514193.html"
-    ],
-    "matched_articles": [
-      {
-        "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-        "link": "https://www.qbitai.com/2026/12/514331.html",
-        "source": "量子位"
-      },
-      {
-        "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-        "link": "https://www.qbitai.com/2026/12/514193.html",
-        "source": "量子位"
-      }
-    ],
-    "rank": 14,
-    "status": "hot"
-  },
-  {
-    "id": "small-language-models",
-    "appear_count": 2,
-    "days": 1,
-    "term_en": "Small Language Models",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "小型语言模型：像迷你版的聊天机器人，能快速学习语言，用于简化任务。",
-    "sources": [
-      "arXiv AI",
-      "arXiv LG"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.02758",
-      "https://arxiv.org/abs/2612.02766"
-    ],
-    "matched_articles": [
-      {
-        "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
-        "link": "https://arxiv.org/abs/2612.02758",
-        "source": "arXiv AI"
-      },
-      {
-        "title": "Predicting End-to-End Fine-Tuning Time for Generative Language Models",
-        "link": "https://arxiv.org/abs/2612.02766",
-        "source": "arXiv LG"
-      }
-    ],
-    "rank": 15,
     "status": "hot"
   },
   {
@@ -584,40 +520,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 16,
-    "status": "hot"
-  },
-  {
-    "id": "llm-agents",
-    "appear_count": 2,
-    "days": 1,
-    "term_en": "LLM Agents",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "LLM Agents是利用大型语言模型进行决策和行动的智能体。",
-    "sources": [
-      "arXiv AI",
-      "arXiv CL"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.03206",
-      "https://arxiv.org/abs/2612.02922"
-    ],
-    "matched_articles": [
-      {
-        "title": "DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring",
-        "link": "https://arxiv.org/abs/2612.03206",
-        "source": "arXiv AI"
-      },
-      {
-        "title": "Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge Graphs",
-        "link": "https://arxiv.org/abs/2612.02922",
-        "source": "arXiv CL"
-      }
-    ],
-    "rank": 17,
+    "rank": 14,
     "status": "hot"
   },
   {
@@ -650,7 +553,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 18,
+    "rank": 15,
     "status": "hot"
   },
   {
@@ -683,7 +586,7 @@
         "source": "arXiv LG"
       }
     ],
-    "rank": 19,
+    "rank": 16,
     "status": "hot"
   },
   {
@@ -715,221 +618,233 @@
         "source": "arXiv AI"
       }
     ],
+    "rank": 17,
+    "status": "hot"
+  },
+  {
+    "id": "small-language-model",
+    "appear_count": 2,
+    "days": 1,
+    "term_en": "Small Language Model",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "小型语言模型是一种比大型语言模型更小的AI模型，能更安全地应用于边缘计算。",
+    "sources": [
+      "arXiv AI",
+      "arXiv CL"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.11826",
+      "https://arxiv.org/abs/2612.12439"
+    ],
+    "matched_articles": [
+      {
+        "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+        "link": "https://arxiv.org/abs/2612.11826",
+        "source": "arXiv AI"
+      },
+      {
+        "title": "GuardMem: A Risk-Aware Gated Long-Term Memory System for IoT Edge Agents",
+        "link": "https://arxiv.org/abs/2612.12439",
+        "source": "arXiv CL"
+      }
+    ],
+    "rank": 18,
+    "status": "hot"
+  },
+  {
+    "id": "baai-general-embedding",
+    "appear_count": 2,
+    "days": 1,
+    "term_en": "BAAI General Embedding",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "BAAI通用嵌入是一种技术，能快速识别和防止AI对话中的潜在风险。",
+    "sources": [
+      "arXiv AI",
+      "arXiv CL"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.11742"
+    ],
+    "matched_articles": [
+      {
+        "title": "Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
+        "link": "https://arxiv.org/abs/2612.11742",
+        "source": "arXiv AI"
+      },
+      {
+        "title": "Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
+        "link": "https://arxiv.org/abs/2612.11742",
+        "source": "arXiv CL"
+      }
+    ],
+    "rank": 19,
+    "status": "hot"
+  },
+  {
+    "id": "decision-models",
+    "appear_count": 2,
+    "days": 1,
+    "term_en": "Decision Models",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "决策模型：用于判断和选择的数学模型，能帮助计算机做出决策。",
+    "sources": [
+      "arXiv AI",
+      "arXiv CL"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.11745"
+    ],
+    "matched_articles": [
+      {
+        "title": "Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization",
+        "link": "https://arxiv.org/abs/2612.11745",
+        "source": "arXiv AI"
+      },
+      {
+        "title": "Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization",
+        "link": "https://arxiv.org/abs/2612.11745",
+        "source": "arXiv CL"
+      }
+    ],
     "rank": 20,
     "status": "hot"
   },
   {
-    "id": "token-s",
-    "appear_count": 1,
+    "id": "stateful-llm-agents",
+    "appear_count": 2,
     "days": 1,
-    "term_en": "Token/s",
-    "term_zh": "Token每秒",
+    "term_en": "Stateful LLM Agents",
+    "term_zh": "",
     "abbreviation": "",
     "category": "AI概念",
-    "one_liner": "衡量模型推理速度的指标，表示每秒处理的Token数量。",
-    "explanation": "Token/s是衡量AI模型推理速度的，就像每秒能处理多少个单词。",
+    "one_liner": "",
+    "explanation": "状态感知大型语言模型代理，能记住对话上下文，像人一样聊天。",
     "sources": [
-      "量子位"
+      "arXiv AI",
+      "arXiv CL"
     ],
     "source_urls": [
-      "https://www.qbitai.com/2026/12/514404.html"
+      "https://arxiv.org/abs/2612.11747"
     ],
     "matched_articles": [
       {
-        "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-        "link": "https://www.qbitai.com/2026/12/514404.html",
-        "source": "量子位"
+        "title": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
+        "link": "https://arxiv.org/abs/2612.11747",
+        "source": "arXiv AI"
+      },
+      {
+        "title": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
+        "link": "https://arxiv.org/abs/2612.11747",
+        "source": "arXiv CL"
       }
     ],
     "rank": 21,
     "status": "hot"
   },
   {
-    "id": "vlx",
-    "appear_count": 1,
+    "id": "multimodal-reasoning-models",
+    "appear_count": 2,
     "days": 1,
-    "term_en": "VLX",
-    "term_zh": "VLX模型",
+    "term_en": "Multimodal Reasoning Models",
+    "term_zh": "",
     "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "OmAI联汇开发的端侧原生多模态基础模型。",
-    "explanation": "VLX模型是OmAI联汇开发的，能识别多种信息的基础AI模型，正获得投资加速发展。",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "多模态推理模型：让AI能看、听、说，更懂人类语言和世界。",
     "sources": [
-      "量子位"
+      "arXiv AI",
+      "arXiv CL"
     ],
     "source_urls": [
-      "https://www.qbitai.com/2026/12/514400.html"
+      "https://arxiv.org/abs/2612.11792"
     ],
     "matched_articles": [
       {
-        "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-        "link": "https://www.qbitai.com/2026/12/514400.html",
-        "source": "量子位"
+        "title": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
+        "link": "https://arxiv.org/abs/2612.11792",
+        "source": "arXiv AI"
+      },
+      {
+        "title": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
+        "link": "https://arxiv.org/abs/2612.11792",
+        "source": "arXiv CL"
       }
     ],
     "rank": 22,
     "status": "hot"
   },
   {
-    "id": "general-looped-model",
-    "appear_count": 1,
+    "id": "surrogate-model",
+    "appear_count": 2,
     "days": 1,
-    "term_en": "General Looped Model",
-    "term_zh": "通用循环模型",
+    "term_en": "Surrogate Model",
+    "term_zh": "",
     "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "一种能够处理循环依赖关系的通用模型架构。",
-    "explanation": "通用循环模型：能处理复杂依赖关系的智能模型，让AI更聪明。",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "代理模型：用简单模型代替复杂模型，快速预测结果。",
     "sources": [
-      "量子位"
+      "arXiv AI",
+      "arXiv LG"
     ],
     "source_urls": [
-      "https://www.qbitai.com/2026/12/514391.html"
+      "https://arxiv.org/abs/2612.11738",
+      "https://arxiv.org/abs/2512.14263"
     ],
     "matched_articles": [
       {
-        "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-        "link": "https://www.qbitai.com/2026/12/514391.html",
-        "source": "量子位"
+        "title": "STP: A Parameter-level Sharing CFD Surrogate Model for Steady and Transient Tasks",
+        "link": "https://arxiv.org/abs/2612.11738",
+        "source": "arXiv AI"
+      },
+      {
+        "title": "DT-PBO: an Interpretable Tree-based Surrogate Model for Preferential Bayesian Optimization",
+        "link": "https://arxiv.org/abs/2512.14263",
+        "source": "arXiv LG"
       }
     ],
     "rank": 23,
     "status": "hot"
   },
   {
-    "id": "ai4s",
-    "appear_count": 1,
+    "id": "firmware",
+    "appear_count": 2,
     "days": 1,
-    "term_en": "AI4S",
-    "term_zh": "AI for Science",
-    "abbreviation": "AI4S",
-    "category": "AI应用",
-    "one_liner": "将人工智能技术应用于科学研究领域的领域。",
-    "explanation": "AI4S就是用人工智能技术帮助科学家们做研究。",
+    "term_en": "Firmware",
+    "term_zh": "固件",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "固件是芯片的“灵魂”，就像电脑的操作系统，让芯片能正常工作。",
     "sources": [
       "量子位"
     ],
     "source_urls": [
-      "https://www.qbitai.com/2026/12/514391.html"
+      "https://www.qbitai.com/2026/12/516051.html",
+      "https://www.qbitai.com/2026/12/515980.html"
     ],
     "matched_articles": [
       {
-        "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-        "link": "https://www.qbitai.com/2026/12/514391.html",
+        "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+        "link": "https://www.qbitai.com/2026/12/516051.html",
+        "source": "量子位"
+      },
+      {
+        "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+        "link": "https://www.qbitai.com/2026/12/515980.html",
         "source": "量子位"
       }
     ],
     "rank": 24,
-    "status": "hot"
-  },
-  {
-    "id": "quantum-computing",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Quantum Computing",
-    "term_zh": "量子计算",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "利用量子力学原理进行信息处理的计算技术。",
-    "explanation": "量子计算就是用量子力学原理来处理信息的计算技术，比传统计算更快更强大。",
-    "sources": [
-      "量子位"
-    ],
-    "source_urls": [
-      "https://www.qbitai.com/2026/12/514391.html"
-    ],
-    "matched_articles": [
-      {
-        "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-        "link": "https://www.qbitai.com/2026/12/514391.html",
-        "source": "量子位"
-      }
-    ],
-    "rank": 25,
-    "status": "hot"
-  },
-  {
-    "id": "task-latency",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Task Latency",
-    "term_zh": "任务延迟",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "从任务开始到任务完成所需的时间。",
-    "explanation": "任务延迟就是从开始做任务到任务完成需要的时间。",
-    "sources": [
-      "量子位"
-    ],
-    "source_urls": [
-      "https://www.qbitai.com/2026/12/514193.html"
-    ],
-    "matched_articles": [
-      {
-        "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-        "link": "https://www.qbitai.com/2026/12/514193.html",
-        "source": "量子位"
-      }
-    ],
-    "rank": 26,
-    "status": "hot"
-  },
-  {
-    "id": "svg",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "SVG",
-    "term_zh": "可缩放矢量图形",
-    "abbreviation": "SVG",
-    "category": "AI技术",
-    "one_liner": "一种基于可缩放矢量图形的文件格式。",
-    "explanation": "SVG是一种可以无限放大缩小而不失真的图形文件格式，常用于网页设计。",
-    "sources": [
-      "量子位"
-    ],
-    "source_urls": [
-      "https://www.qbitai.com/2026/12/514133.html"
-    ],
-    "matched_articles": [
-      {
-        "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
-        "link": "https://www.qbitai.com/2026/12/514133.html",
-        "source": "量子位"
-      }
-    ],
-    "rank": 27,
-    "status": "hot"
-  },
-  {
-    "id": "physical-ai-infrastructure",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Physical AI Infrastructure",
-    "term_zh": "物理AI基础设施",
-    "abbreviation": "",
-    "category": "AI工程",
-    "one_liner": "支持物理AI应用的基础设施，包括传感器、执行器、计算平台等。",
-    "explanation": "物理AI基础设施就是让AI动起来的各种设备和平台，比如传感器、执行器、计算器等。",
-    "sources": [],
-    "source_urls": [],
-    "matched_articles": [],
-    "rank": 28,
-    "status": "hot"
-  },
-  {
-    "id": "sub-agent",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Sub-agent",
-    "term_zh": "子代理",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "在复杂系统中执行特定任务的智能实体。",
-    "explanation": "子代理就像系统里的帮手，专门负责完成一些小任务。",
-    "sources": [],
-    "source_urls": [],
-    "matched_articles": [],
-    "rank": 29,
     "status": "hot"
   },
   {
@@ -955,7 +870,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 30,
+    "rank": 25,
     "status": "hot"
   },
   {
@@ -981,7 +896,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 31,
+    "rank": 26,
     "status": "hot"
   },
   {
@@ -1007,7 +922,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 32,
+    "rank": 27,
     "status": "hot"
   },
   {
@@ -1033,7 +948,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 33,
+    "rank": 28,
     "status": "hot"
   },
   {
@@ -1059,7 +974,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 34,
+    "rank": 29,
     "status": "hot"
   },
   {
@@ -1085,7 +1000,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 35,
+    "rank": 30,
     "status": "hot"
   },
   {
@@ -1111,7 +1026,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 36,
+    "rank": 31,
     "status": "hot"
   },
   {
@@ -1137,7 +1052,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 37,
+    "rank": 32,
     "status": "hot"
   },
   {
@@ -1163,7 +1078,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 38,
+    "rank": 33,
     "status": "hot"
   },
   {
@@ -1189,7 +1104,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 39,
+    "rank": 34,
     "status": "hot"
   },
   {
@@ -1215,7 +1130,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 40,
+    "rank": 35,
     "status": "hot"
   },
   {
@@ -1241,7 +1156,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 41,
+    "rank": 36,
     "status": "hot"
   },
   {
@@ -1267,7 +1182,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 42,
+    "rank": 37,
     "status": "hot"
   },
   {
@@ -1293,7 +1208,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 43,
+    "rank": 38,
     "status": "hot"
   },
   {
@@ -1319,7 +1234,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 44,
+    "rank": 39,
     "status": "hot"
   },
   {
@@ -1345,7 +1260,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 45,
+    "rank": 40,
     "status": "hot"
   },
   {
@@ -1371,7 +1286,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 46,
+    "rank": 41,
     "status": "hot"
   },
   {
@@ -1397,7 +1312,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 47,
+    "rank": 42,
     "status": "hot"
   },
   {
@@ -1423,7 +1338,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 48,
+    "rank": 43,
     "status": "hot"
   },
   {
@@ -1449,7 +1364,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 49,
+    "rank": 44,
     "status": "hot"
   },
   {
@@ -1475,7 +1390,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 50,
+    "rank": 45,
     "status": "hot"
   },
   {
@@ -1501,7 +1416,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 51,
+    "rank": 46,
     "status": "hot"
   },
   {
@@ -1527,7 +1442,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 52,
+    "rank": 47,
     "status": "hot"
   },
   {
@@ -1553,7 +1468,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 53,
+    "rank": 48,
     "status": "hot"
   },
   {
@@ -1579,7 +1494,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 54,
+    "rank": 49,
     "status": "hot"
   },
   {
@@ -1605,7 +1520,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 55,
+    "rank": 50,
     "status": "hot"
   },
   {
@@ -1631,7 +1546,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 56,
+    "rank": 51,
     "status": "hot"
   },
   {
@@ -1657,7 +1572,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 57,
+    "rank": 52,
     "status": "hot"
   },
   {
@@ -1683,7 +1598,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 58,
+    "rank": 53,
     "status": "hot"
   },
   {
@@ -1709,7 +1624,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 59,
+    "rank": 54,
     "status": "hot"
   },
   {
@@ -1735,7 +1650,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 60,
+    "rank": 55,
     "status": "hot"
   },
   {
@@ -1761,7 +1676,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 61,
+    "rank": 56,
     "status": "hot"
   },
   {
@@ -1777,7 +1692,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 62,
+    "rank": 57,
     "status": "hot"
   },
   {
@@ -1803,7 +1718,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 63,
+    "rank": 58,
     "status": "hot"
   },
   {
@@ -1829,7 +1744,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 64,
+    "rank": 59,
     "status": "hot"
   },
   {
@@ -1855,7 +1770,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 65,
+    "rank": 60,
     "status": "hot"
   },
   {
@@ -1881,7 +1796,449 @@
         "source": "量子位"
       }
     ],
+    "rank": 61,
+    "status": "hot"
+  },
+  {
+    "id": "incast",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Incast",
+    "term_zh": "多打一拥塞",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "Incast（多打一拥塞）是指网络中数据传输时，过多的数据请求导致网络拥堵的现象。",
+    "sources": [
+      "量子位"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/516051.html"
+    ],
+    "matched_articles": [
+      {
+        "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+        "link": "https://www.qbitai.com/2026/12/516051.html",
+        "source": "量子位"
+      }
+    ],
+    "rank": 62,
+    "status": "hot"
+  },
+  {
+    "id": "deploying-large-language-models",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Deploying Large Language Models",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "部署大型语言模型，就是将复杂的语言模型应用到实际场景中，比如医疗领域，帮助医生更安全、更有同理心地进行诊断。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.11759"
+    ],
+    "matched_articles": [
+      {
+        "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+        "link": "https://arxiv.org/abs/2612.11759",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 63,
+    "status": "hot"
+  },
+  {
+    "id": "graph-grounded-multimodal-agent",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Graph-Grounded Multimodal Agent",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "这是一种智能体，能通过图结构处理多模态数据，用于电力线路的可靠运维。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.11766"
+    ],
+    "matched_articles": [
+      {
+        "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+        "link": "https://arxiv.org/abs/2612.11766",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 64,
+    "status": "hot"
+  },
+  {
+    "id": "crdo-ac-architecture",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "CRDO-AC Architecture",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "CRDO-AC架构是一种用于优化语言模型决策的AI技术，能帮助模型更好地判断何时发布、修订或升级。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.11820"
+    ],
+    "matched_articles": [
+      {
+        "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+        "link": "https://arxiv.org/abs/2612.11820",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 65,
+    "status": "hot"
+  },
+  {
+    "id": "can-large-language-models",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Can Large Language Models",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "大型语言模型能指导无人机飞行？这是一项能力边界研究。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.11870"
+    ],
+    "matched_articles": [
+      {
+        "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+        "link": "https://arxiv.org/abs/2612.11870",
+        "source": "arXiv AI"
+      }
+    ],
     "rank": 66,
+    "status": "hot"
+  },
+  {
+    "id": "rl-tuned-flow-models",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "RL-Tuned Flow Models",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "RL-Tuned Flow Models是一种通过强化学习调整的流模型，能更好地平衡奖励多样性与激活延迟。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.02142"
+    ],
+    "matched_articles": [
+      {
+        "title": "Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models",
+        "link": "https://arxiv.org/abs/2612.02142",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 67,
+    "status": "hot"
+  },
+  {
+    "id": "sharing-cfd-surrogate-model",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Sharing CFD Surrogate Model",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "这是一种共享计算流体动力学（CFD）模型，用于快速计算流体流动问题。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.11738"
+    ],
+    "matched_articles": [
+      {
+        "title": "STP: A Parameter-level Sharing CFD Surrogate Model for Steady and Transient Tasks",
+        "link": "https://arxiv.org/abs/2612.11738",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 68,
+    "status": "hot"
+  },
+  {
+    "id": "few-shot-learning-models",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Few-Shot Learning Models",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "少量样本学习模型：通过少量数据就能快速学会识别农作物病虫害。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.11748"
+    ],
+    "matched_articles": [
+      {
+        "title": "A Comparative Analysis of Few-Shot Learning Models for Text-Based Diagnosis of Crop Pests and Diseases in Ghana",
+        "link": "https://arxiv.org/abs/2612.11748",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 69,
+    "status": "hot"
+  },
+  {
+    "id": "sentence-transformer",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Sentence Transformer",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "Sentence Transformer：一种将句子转换成向量表示的AI技术，用于文本分析。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.11748"
+    ],
+    "matched_articles": [
+      {
+        "title": "A Comparative Analysis of Few-Shot Learning Models for Text-Based Diagnosis of Crop Pests and Diseases in Ghana",
+        "link": "https://arxiv.org/abs/2612.11748",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 70,
+    "status": "hot"
+  },
+  {
+    "id": "vision-transformer",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Vision Transformer",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "Vision Transformer是一种AI技术，能像人一样看图，通过训练能识别图片中的内容。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.11777"
+    ],
+    "matched_articles": [
+      {
+        "title": "Partial backpropagation for efficient neural network training and adaptation",
+        "link": "https://arxiv.org/abs/2612.11777",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 71,
+    "status": "hot"
+  },
+  {
+    "id": "large-language-model-agents",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Large Language Model Agents",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "大型语言模型代理：用超级智能模型来控制小机器，让机器自己工作。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.11787"
+    ],
+    "matched_articles": [
+      {
+        "title": "Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents",
+        "link": "https://arxiv.org/abs/2612.11787",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 72,
+    "status": "hot"
+  },
+  {
+    "id": "robust-reasoning",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Robust Reasoning",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "Robust Reasoning是一种在视听干扰下，通过优化证据中心推理，让AI更可靠地理解和决策的技术。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.11808"
+    ],
+    "matched_articles": [
+      {
+        "title": "ECO: Evidence-Centric Optimization for Robust Reasoning under Joint Audio-Visual Corruption",
+        "link": "https://arxiv.org/abs/2612.11808",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 73,
+    "status": "hot"
+  },
+  {
+    "id": "capacitated-vehicle-routing",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Capacitated Vehicle Routing",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "车辆路径问题，考虑车辆容量限制，用于优化物流配送路线。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.11831"
+    ],
+    "matched_articles": [
+      {
+        "title": "Beyond Scalar Fitness: Counterfactual Feedback for LLM-Driven Automated Heuristic Design",
+        "link": "https://arxiv.org/abs/2612.11831",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 74,
+    "status": "hot"
+  },
+  {
+    "id": "medical-agents",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Medical Agents",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "医疗代理：用于辅助医疗决策的智能工具。",
+    "sources": [
+      "arXiv CL"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.11744"
+    ],
+    "matched_articles": [
+      {
+        "title": "Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
+        "link": "https://arxiv.org/abs/2612.11744",
+        "source": "arXiv CL"
+      }
+    ],
+    "rank": 75,
+    "status": "hot"
+  },
+  {
+    "id": "pretrained-language-model-attention",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Pretrained Language Model Attention",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "预训练语言模型注意力机制，就是让AI在理解语言时，能关注到句子中不同词语之间的关系。",
+    "sources": [
+      "arXiv CL"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.11810"
+    ],
+    "matched_articles": [
+      {
+        "title": "Coreference Signals in Pretrained Language Model Attention",
+        "link": "https://arxiv.org/abs/2612.11810",
+        "source": "arXiv CL"
+      }
+    ],
+    "rank": 76,
+    "status": "hot"
+  },
+  {
+    "id": "thought-reasoning",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Thought Reasoning",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "思考推理，就像大脑一样，即使出错了，也能找到正确答案。",
+    "sources": [
+      "arXiv CL"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.11852"
+    ],
+    "matched_articles": [
+      {
+        "title": "Errors Cascade but Answers Survive: Self-Exciting Error Dynamics in Mathematical Chain-of-Thought Reasoning",
+        "link": "https://arxiv.org/abs/2612.11852",
+        "source": "arXiv CL"
+      }
+    ],
+    "rank": 77,
+    "status": "hot"
+  },
+  {
+    "id": "label-free-crosslingual-alignment",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Label-Free Crosslingual Alignment",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "无标签跨语言对齐，就是不用标签也能让不同语言的信息对齐，方便翻译和理解。",
+    "sources": [
+      "arXiv CL"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.12195"
+    ],
+    "matched_articles": [
+      {
+        "title": "Label-Free Crosslingual Alignment for Visual Question Answering",
+        "link": "https://arxiv.org/abs/2612.12195",
+        "source": "arXiv CL"
+      }
+    ],
+    "rank": 78,
     "status": "hot"
   }
 ]
