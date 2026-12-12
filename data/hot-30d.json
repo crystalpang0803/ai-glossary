@@ -78,8 +78,8 @@
   },
   {
     "id": "llm-agents",
-    "appear_count": 21,
-    "days": 6,
+    "appear_count": 20,
+    "days": 5,
     "term_en": "LLM Agents",
     "term_zh": "",
     "abbreviation": "",
@@ -159,43 +159,32 @@
     "status": "hot"
   },
   {
-    "id": "coding-agent",
+    "id": "world-model",
     "appear_count": 12,
     "days": 3,
-    "term_en": "Coding Agent",
-    "term_zh": "",
+    "term_en": "World Model",
+    "term_zh": "世界模型",
     "abbreviation": "",
     "category": "AI概念",
-    "one_liner": "",
-    "explanation": "编码代理：一种能从自然语言生成代码的智能助手。",
+    "one_liner": "用于物理空间重建与决策的模型，分为环境世界模型和决策模型。",
+    "explanation": "世界模型是AI用来理解世界、重建环境和做出决策的模型，就像AI的大脑。",
     "sources": [
-      "arXiv AI",
-      "arXiv CL",
-      "arXiv LG",
       "量子位"
     ],
     "source_urls": [
-      "https://arxiv.org/abs/2612.11756",
-      "https://arxiv.org/abs/2612.11778",
-      "https://arxiv.org/abs/2612.11844",
-      "https://arxiv.org/abs/2604.06126",
-      "https://www.qbitai.com/2026/12/516096.html"
+      "https://www.qbitai.com/2026/12/516470.html",
+      "https://www.qbitai.com/2026/12/516452.html"
     ],
     "matched_articles": [
       {
-        "title": "NL2FullStack: Evaluating Data Modeling and Full-Stack Application Generation from Natural Language",
-        "link": "https://arxiv.org/abs/2612.11756",
-        "source": "arXiv AI"
+        "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
+        "link": "https://www.qbitai.com/2026/12/516470.html",
+        "source": "量子位"
       },
       {
-        "title": "A Large-Scale Characterization of Human-Driven Agentic Workloads",
-        "link": "https://arxiv.org/abs/2612.11778",
-        "source": "arXiv AI"
-      },
-      {
-        "title": "Coding2Anything",
-        "link": "https://arxiv.org/abs/2612.11844",
-        "source": "arXiv CL"
+        "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
+        "link": "https://www.qbitai.com/2026/12/516452.html",
+        "source": "量子位"
       }
     ],
     "rank": 5,
@@ -241,38 +230,43 @@
     "status": "hot"
   },
   {
-    "id": "world-model",
-    "appear_count": 10,
+    "id": "coding-agent",
+    "appear_count": 11,
     "days": 2,
-    "term_en": "World Model",
-    "term_zh": "世界模型",
+    "term_en": "Coding Agent",
+    "term_zh": "",
     "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "将真实场景扩展为可训练和验证的虚拟环境的模型。",
-    "explanation": "世界模型：模拟真实世界的虚拟环境，让AI在其中学习和进化。",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "编码代理：一种能从自然语言生成代码的智能助手。",
     "sources": [
+      "arXiv AI",
+      "arXiv CL",
+      "arXiv LG",
       "量子位"
     ],
     "source_urls": [
-      "https://www.qbitai.com/2026/11/513865.html",
-      "https://www.qbitai.com/2026/11/513789.html",
-      "https://www.qbitai.com/2026/11/513753.html"
+      "https://arxiv.org/abs/2612.11756",
+      "https://arxiv.org/abs/2612.11778",
+      "https://arxiv.org/abs/2612.11844",
+      "https://arxiv.org/abs/2604.06126",
+      "https://www.qbitai.com/2026/12/516096.html"
     ],
     "matched_articles": [
       {
-        "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
-        "link": "https://www.qbitai.com/2026/11/513865.html",
-        "source": "量子位"
+        "title": "NL2FullStack: Evaluating Data Modeling and Full-Stack Application Generation from Natural Language",
+        "link": "https://arxiv.org/abs/2612.11756",
+        "source": "arXiv AI"
       },
       {
-        "title": "3年20倍，自动驾驶卡车开始收「复利」",
-        "link": "https://www.qbitai.com/2026/11/513789.html",
-        "source": "量子位"
+        "title": "A Large-Scale Characterization of Human-Driven Agentic Workloads",
+        "link": "https://arxiv.org/abs/2612.11778",
+        "source": "arXiv AI"
       },
       {
-        "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
-        "link": "https://www.qbitai.com/2026/11/513753.html",
-        "source": "量子位"
+        "title": "Coding2Anything",
+        "link": "https://arxiv.org/abs/2612.11844",
+        "source": "arXiv CL"
       }
     ],
     "rank": 7,
@@ -1034,45 +1028,6 @@
     "status": "hot"
   },
   {
-    "id": "fact",
-    "appear_count": 3,
-    "days": 1,
-    "term_en": "FACT",
-    "term_zh": "环境事实",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "环境事实是AI在特定环境中观察到的真实信息，帮助AI更好地理解世界。",
-    "sources": [
-      "量子位",
-      "DeepMind Blog"
-    ],
-    "source_urls": [
-      "https://www.qbitai.com/2026/11/508998.html",
-      "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-      "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
-    ],
-    "matched_articles": [
-      {
-        "title": "Agent自演进驶入“双轨时代”！openJiuwen首发TTSE经验学习框架",
-        "link": "https://www.qbitai.com/2026/11/508998.html",
-        "source": "量子位"
-      },
-      {
-        "title": "Gemini 4 Carbon is now available",
-        "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-        "source": "DeepMind Blog"
-      },
-      {
-        "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-        "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-        "source": "DeepMind Blog"
-      }
-    ],
-    "rank": 28,
-    "status": "hot"
-  },
-  {
     "id": "ai-infra",
     "appear_count": 3,
     "days": 1,
@@ -1107,7 +1062,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 29,
+    "rank": 28,
     "status": "hot"
   },
   {
@@ -1133,7 +1088,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 30,
+    "rank": 29,
     "status": "hot"
   },
   {
@@ -1172,7 +1127,7 @@
         "source": "arXiv LG"
       }
     ],
-    "rank": 31,
+    "rank": 30,
     "status": "hot"
   },
   {
@@ -1211,7 +1166,7 @@
         "source": "arXiv CV"
       }
     ],
-    "rank": 32,
+    "rank": 31,
     "status": "hot"
   },
   {
@@ -1249,7 +1204,7 @@
         "source": "arXiv CV"
       }
     ],
-    "rank": 33,
+    "rank": 32,
     "status": "hot"
   },
   {
@@ -1287,7 +1242,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 34,
+    "rank": 33,
     "status": "hot"
   },
   {
@@ -1313,7 +1268,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 35,
+    "rank": 34,
     "status": "hot"
   },
   {
@@ -1351,7 +1306,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 36,
+    "rank": 35,
     "status": "hot"
   },
   {
@@ -1377,7 +1332,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 37,
+    "rank": 36,
     "status": "hot"
   },
   {
@@ -1415,7 +1370,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 38,
+    "rank": 37,
     "status": "hot"
   },
   {
@@ -1453,40 +1408,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 39,
-    "status": "hot"
-  },
-  {
-    "id": "tip",
-    "appear_count": 2,
-    "days": 1,
-    "term_en": "TIP",
-    "term_zh": "条件式技巧",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "TIP是一种AI技巧，让机器能像人一样学习和适应。",
-    "sources": [
-      "量子位",
-      "DeepMind Blog"
-    ],
-    "source_urls": [
-      "https://www.qbitai.com/2026/11/508998.html",
-      "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
-    ],
-    "matched_articles": [
-      {
-        "title": "Agent自演进驶入“双轨时代”！openJiuwen首发TTSE经验学习框架",
-        "link": "https://www.qbitai.com/2026/11/508998.html",
-        "source": "量子位"
-      },
-      {
-        "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-        "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-        "source": "DeepMind Blog"
-      }
-    ],
-    "rank": 40,
+    "rank": 38,
     "status": "hot"
   },
   {
@@ -1518,7 +1440,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 41,
+    "rank": 39,
     "status": "hot"
   },
   {
@@ -1550,7 +1472,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 42,
+    "rank": 40,
     "status": "hot"
   },
   {
@@ -1576,7 +1498,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 43,
+    "rank": 41,
     "status": "hot"
   },
   {
@@ -1602,7 +1524,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 44,
+    "rank": 42,
     "status": "hot"
   },
   {
@@ -1628,7 +1550,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 45,
+    "rank": 43,
     "status": "hot"
   },
   {
@@ -1654,7 +1576,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 46,
+    "rank": 44,
     "status": "hot"
   },
   {
@@ -1680,7 +1602,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 47,
+    "rank": 45,
     "status": "hot"
   },
   {
@@ -1706,7 +1628,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 48,
+    "rank": 46,
     "status": "hot"
   },
   {
@@ -1732,7 +1654,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 49,
+    "rank": 47,
     "status": "hot"
   },
   {
@@ -1758,7 +1680,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 50,
+    "rank": 48,
     "status": "hot"
   },
   {
@@ -1784,7 +1706,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 51,
+    "rank": 49,
     "status": "hot"
   },
   {
@@ -1817,7 +1739,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 52,
+    "rank": 50,
     "status": "hot"
   },
   {
@@ -1850,7 +1772,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 53,
+    "rank": 51,
     "status": "hot"
   },
   {
@@ -1882,7 +1804,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 54,
+    "rank": 52,
     "status": "hot"
   },
   {
@@ -1908,7 +1830,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 55,
+    "rank": 53,
     "status": "hot"
   },
   {
@@ -1934,7 +1856,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 56,
+    "rank": 54,
     "status": "hot"
   },
   {
@@ -1960,7 +1882,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 57,
+    "rank": 55,
     "status": "hot"
   },
   {
@@ -1992,7 +1914,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 58,
+    "rank": 56,
     "status": "hot"
   },
   {
@@ -2024,7 +1946,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 59,
+    "rank": 57,
     "status": "hot"
   },
   {
@@ -2057,7 +1979,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 60,
+    "rank": 58,
     "status": "hot"
   },
   {
@@ -2090,7 +2012,7 @@
         "source": "arXiv CV"
       }
     ],
-    "rank": 61,
+    "rank": 59,
     "status": "hot"
   },
   {
@@ -2123,7 +2045,7 @@
         "source": "arXiv LG"
       }
     ],
-    "rank": 62,
+    "rank": 60,
     "status": "hot"
   },
   {
@@ -2149,7 +2071,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 63,
+    "rank": 61,
     "status": "hot"
   },
   {
@@ -2175,7 +2097,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 64,
+    "rank": 62,
     "status": "hot"
   },
   {
@@ -2201,7 +2123,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 65,
+    "rank": 63,
     "status": "hot"
   },
   {
@@ -2227,7 +2149,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 66,
+    "rank": 64,
     "status": "hot"
   },
   {
@@ -2253,7 +2175,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 67,
+    "rank": 65,
     "status": "hot"
   },
   {
@@ -2279,7 +2201,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 68,
+    "rank": 66,
     "status": "hot"
   },
   {
@@ -2305,7 +2227,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 69,
+    "rank": 67,
     "status": "hot"
   },
   {
@@ -2331,7 +2253,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 70,
+    "rank": 68,
     "status": "hot"
   },
   {
@@ -2357,7 +2279,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 71,
+    "rank": 69,
     "status": "hot"
   },
   {
@@ -2373,7 +2295,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 72,
+    "rank": 70,
     "status": "hot"
   },
   {
@@ -2406,7 +2328,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 73,
+    "rank": 71,
     "status": "hot"
   },
   {
@@ -2439,7 +2361,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 74,
+    "rank": 72,
     "status": "hot"
   },
   {
@@ -2472,7 +2394,7 @@
         "source": "arXiv CV"
       }
     ],
-    "rank": 75,
+    "rank": 73,
     "status": "hot"
   },
   {
@@ -2504,7 +2426,7 @@
         "source": "arXiv CV"
       }
     ],
-    "rank": 76,
+    "rank": 74,
     "status": "hot"
   },
   {
@@ -2536,7 +2458,7 @@
         "source": "arXiv CV"
       }
     ],
-    "rank": 77,
+    "rank": 75,
     "status": "hot"
   },
   {
@@ -2562,7 +2484,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 78,
+    "rank": 76,
     "status": "hot"
   },
   {
@@ -2588,7 +2510,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 79,
+    "rank": 77,
     "status": "hot"
   },
   {
@@ -2614,7 +2536,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 80,
+    "rank": 78,
     "status": "hot"
   },
   {
@@ -2647,7 +2569,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 81,
+    "rank": 79,
     "status": "hot"
   },
   {
@@ -2679,7 +2601,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 82,
+    "rank": 80,
     "status": "hot"
   },
   {
@@ -2711,7 +2633,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 83,
+    "rank": 81,
     "status": "hot"
   },
   {
@@ -2737,7 +2659,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 84,
+    "rank": 82,
     "status": "hot"
   },
   {
@@ -2769,7 +2691,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 85,
+    "rank": 83,
     "status": "hot"
   },
   {
@@ -2801,7 +2723,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 86,
+    "rank": 84,
     "status": "hot"
   },
   {
@@ -2833,7 +2755,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 87,
+    "rank": 85,
     "status": "hot"
   },
   {
@@ -2859,7 +2781,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 88,
+    "rank": 86,
     "status": "hot"
   },
   {
@@ -2891,7 +2813,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 89,
+    "rank": 87,
     "status": "hot"
   },
   {
@@ -2923,7 +2845,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 90,
+    "rank": 88,
     "status": "hot"
   },
   {
@@ -2956,7 +2878,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 91,
+    "rank": 89,
     "status": "hot"
   },
   {
@@ -2989,7 +2911,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 92,
+    "rank": 90,
     "status": "hot"
   },
   {
@@ -3022,7 +2944,7 @@
         "source": "arXiv LG"
       }
     ],
-    "rank": 93,
+    "rank": 91,
     "status": "hot"
   },
   {
@@ -3054,7 +2976,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 94,
+    "rank": 92,
     "status": "hot"
   },
   {
@@ -3087,7 +3009,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 95,
+    "rank": 93,
     "status": "hot"
   },
   {
@@ -3119,7 +3041,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 96,
+    "rank": 94,
     "status": "hot"
   },
   {
@@ -3151,7 +3073,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 97,
+    "rank": 95,
     "status": "hot"
   },
   {
@@ -3183,7 +3105,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 98,
+    "rank": 96,
     "status": "hot"
   },
   {
@@ -3216,7 +3138,7 @@
         "source": "arXiv LG"
       }
     ],
-    "rank": 99,
+    "rank": 97,
     "status": "hot"
   },
   {
@@ -3248,7 +3170,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 100,
+    "rank": 98,
     "status": "hot"
   },
   {
@@ -3280,7 +3202,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 101,
+    "rank": 99,
     "status": "hot"
   },
   {
@@ -3312,82 +3234,169 @@
         "source": "量子位"
       }
     ],
+    "rank": 100,
+    "status": "hot"
+  },
+  {
+    "id": "alphafold-kinome",
+    "appear_count": 2,
+    "days": 1,
+    "term_en": "AlphaFold Kinome",
+    "term_zh": "AlphaFold 酪氨酸激酶组",
+    "abbreviation": "",
+    "category": "AI应用",
+    "one_liner": "一种基于AlphaFold 3的分子生物学模型，用于预测细胞信号酶（激酶）如何调控蛋白质活性。",
+    "explanation": "AlphaFold Kinome是AlphaFold 3预测细胞内信号酶调控蛋白质活性的模型，就像给细胞内部电路做图。",
+    "sources": [
+      "量子位",
+      "DeepMind Blog"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/516661.html",
+      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    ],
+    "matched_articles": [
+      {
+        "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+        "link": "https://www.qbitai.com/2026/12/516661.html",
+        "source": "量子位"
+      },
+      {
+        "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+        "source": "DeepMind Blog"
+      }
+    ],
+    "rank": 101,
+    "status": "hot"
+  },
+  {
+    "id": "kinome",
+    "appear_count": 2,
+    "days": 1,
+    "term_en": "kinome",
+    "term_zh": "酪氨酸激酶组",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "细胞中所有激酶的总称，负责调控蛋白质的活性。",
+    "explanation": "“kinome”是细胞里所有调控蛋白质活性的激酶大家庭，AlphaFold Kinome就像一张细胞内部连接图。",
+    "sources": [
+      "量子位",
+      "DeepMind Blog"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/516661.html",
+      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    ],
+    "matched_articles": [
+      {
+        "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+        "link": "https://www.qbitai.com/2026/12/516661.html",
+        "source": "量子位"
+      },
+      {
+        "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+        "source": "DeepMind Blog"
+      }
+    ],
     "rank": 102,
     "status": "hot"
   },
   {
-    "id": "pathfinder-i",
-    "appear_count": 1,
+    "id": "kinase",
+    "appear_count": 2,
     "days": 1,
-    "term_en": "PathFinder-I",
-    "term_zh": "探路者一号",
+    "term_en": "kinase",
+    "term_zh": "激酶",
     "abbreviation": "",
     "category": "AI概念",
-    "one_liner": "",
-    "explanation": "探路者一号是一种智能设备，帮助无人拖拉机在农田里导航，实现精准耕作。",
+    "one_liner": "一类酶，通过添加磷酸基团到蛋白质上调控其活性。",
+    "explanation": "激酶是种酶，能像给蛋白质穿件“小衣服”一样，改变蛋白质的功能。",
     "sources": [
-      "量子位"
+      "量子位",
+      "DeepMind Blog"
     ],
     "source_urls": [
-      "https://www.qbitai.com/2026/11/509052.html"
+      "https://www.qbitai.com/2026/12/516661.html",
+      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
     ],
     "matched_articles": [
       {
-        "title": "无人拖拉机真正下地了！新疆大田深翻30+厘米，丘沃智能开物™系统首次完整曝光",
-        "link": "https://www.qbitai.com/2026/11/509052.html",
+        "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+        "link": "https://www.qbitai.com/2026/12/516661.html",
         "source": "量子位"
+      },
+      {
+        "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+        "source": "DeepMind Blog"
       }
     ],
     "rank": 103,
     "status": "hot"
   },
   {
-    "id": "system-1",
-    "appear_count": 1,
+    "id": "cellular-signaling",
+    "appear_count": 2,
     "days": 1,
-    "term_en": "System 1",
-    "term_zh": "快系统",
+    "term_en": "cellular signaling",
+    "term_zh": "细胞信号",
     "abbreviation": "",
     "category": "AI概念",
-    "one_liner": "",
-    "explanation": "快系统（System 1）是一种快速、直觉的思考方式，就像我们下意识做出的判断。",
+    "one_liner": "细胞间或细胞内部通过分子信号传递信息的过程。",
+    "explanation": "细胞信号是细胞间或内部用分子“说话”传递信息的过程。",
     "sources": [
-      "量子位"
+      "量子位",
+      "DeepMind Blog"
     ],
     "source_urls": [
-      "https://www.qbitai.com/2026/11/509032.html"
+      "https://www.qbitai.com/2026/12/516661.html",
+      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
     ],
     "matched_articles": [
       {
-        "title": "英伟达机器人开源撞上Fable 5.2发布！Jim Fan：不是寒冬是夏天",
-        "link": "https://www.qbitai.com/2026/11/509032.html",
+        "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+        "link": "https://www.qbitai.com/2026/12/516661.html",
         "source": "量子位"
+      },
+      {
+        "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+        "source": "DeepMind Blog"
       }
     ],
     "rank": 104,
     "status": "hot"
   },
   {
-    "id": "qbitai-agent",
-    "appear_count": 1,
+    "id": "protein-structure",
+    "appear_count": 2,
     "days": 1,
-    "term_en": "QbitAI Agent",
-    "term_zh": "",
+    "term_en": "protein structure",
+    "term_zh": "蛋白质结构",
     "abbreviation": "",
     "category": "AI概念",
-    "one_liner": "",
-    "explanation": "QbitAI Agent：一种能自我进化的AI智能体，像人一样学习和成长。",
+    "one_liner": "蛋白质的三维空间结构，影响其功能和活性。",
+    "explanation": "蛋白质结构就像一个建筑的蓝图，决定了它如何工作。AlphaFold模型像是个高级的绘图工具，帮助科学家们了解细胞内部结构。",
     "sources": [
-      "量子位"
+      "量子位",
+      "DeepMind Blog"
     ],
     "source_urls": [
-      "https://www.qbitai.com/2026/11/508998.html"
+      "https://www.qbitai.com/2026/12/516661.html",
+      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
     ],
     "matched_articles": [
       {
-        "title": "Agent自演进驶入“双轨时代”！openJiuwen首发TTSE经验学习框架",
-        "link": "https://www.qbitai.com/2026/11/508998.html",
+        "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+        "link": "https://www.qbitai.com/2026/12/516661.html",
         "source": "量子位"
+      },
+      {
+        "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+        "source": "DeepMind Blog"
       }
     ],
     "rank": 105,
@@ -11051,6 +11060,168 @@
     "source_urls": [],
     "matched_articles": [],
     "rank": 415,
+    "status": "hot"
+  },
+  {
+    "id": "line-control-steering",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Line Control Steering",
+    "term_zh": "线控转向",
+    "abbreviation": "",
+    "category": "AI技术",
+    "one_liner": "通过传感器读取操作，由控制器计算并执行车轮转向角度的转向系统。",
+    "explanation": "线控转向就是用电脑控制方向盘，让车自己转向。",
+    "sources": [
+      "量子位"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/516470.html"
+    ],
+    "matched_articles": [
+      {
+        "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
+        "link": "https://www.qbitai.com/2026/12/516470.html",
+        "source": "量子位"
+      }
+    ],
+    "rank": 416,
+    "status": "hot"
+  },
+  {
+    "id": "streamed-multimodal-model",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Streamed Multimodal Model",
+    "term_zh": "流式多模态模型",
+    "abbreviation": "",
+    "category": "AI技术",
+    "one_liner": "能够理解三维空间、实现毫秒级响应的新型模型。",
+    "explanation": "这种模型能快速理解三维空间，就像人脑一样快。",
+    "sources": [
+      "量子位"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/516452.html"
+    ],
+    "matched_articles": [
+      {
+        "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
+        "link": "https://www.qbitai.com/2026/12/516452.html",
+        "source": "量子位"
+      }
+    ],
+    "rank": 417,
+    "status": "hot"
+  },
+  {
+    "id": "real-time-streaming",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Real-time Streaming",
+    "term_zh": "实时流式处理",
+    "abbreviation": "",
+    "category": "AI技术",
+    "one_liner": "对数据流进行即时处理和分析的技术。",
+    "explanation": "实时流式处理：就像看电视直播，数据源源不断，即时处理和分析。",
+    "sources": [
+      "DeepMind Blog"
+    ],
+    "source_urls": [
+      "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+    ],
+    "matched_articles": [
+      {
+        "title": "Accurate, robust transcription for real-world audio",
+        "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+        "source": "DeepMind Blog"
+      }
+    ],
+    "rank": 418,
+    "status": "hot"
+  },
+  {
+    "id": "batch-processing",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Batch Processing",
+    "term_zh": "批处理",
+    "abbreviation": "",
+    "category": "AI技术",
+    "one_liner": "将大量数据分批进行处理的技术。",
+    "explanation": "批处理就是像洗衣服一样，把衣服分成几批一起洗。",
+    "sources": [
+      "量子位"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/516661.html"
+    ],
+    "matched_articles": [
+      {
+        "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+        "link": "https://www.qbitai.com/2026/12/516661.html",
+        "source": "量子位"
+      }
+    ],
+    "rank": 419,
+    "status": "hot"
+  },
+  {
+    "id": "multi-speaker-separation",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Multi-speaker Separation",
+    "term_zh": "多说话人分离",
+    "abbreviation": "",
+    "category": "AI技术",
+    "one_liner": "将音频中的多个说话人声音分离的技术。",
+    "explanation": "多说话人分离技术，就是能把混在一起的多人说话声分开，各自独立听。",
+    "sources": [
+      "DeepMind Blog"
+    ],
+    "source_urls": [
+      "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+    ],
+    "matched_articles": [
+      {
+        "title": "Accurate, robust transcription for real-world audio",
+        "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+        "source": "DeepMind Blog"
+      }
+    ],
+    "rank": 420,
+    "status": "hot"
+  },
+  {
+    "id": "system-2-system-1-system-0",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "System 2, System 1, System 0",
+    "term_zh": "系统2、系统1、系统0",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "分别承担慢思考、快决策及实时执行的分层大脑架构。",
+    "explanation": "系统2负责慢思考，系统1负责快决策，系统0负责实时执行。",
+    "sources": [],
+    "source_urls": [],
+    "matched_articles": [],
+    "rank": 421,
+    "status": "hot"
+  },
+  {
+    "id": "geographic-heatmap",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Geographic Heatmap",
+    "term_zh": "地理热力图",
+    "abbreviation": "",
+    "category": "AI应用",
+    "one_liner": "展示特定区域内数据密集度分布的图形化表示。",
+    "explanation": "地理热力图就是用颜色深浅来显示某个地区数据密集度的地图。",
+    "sources": [],
+    "source_urls": [],
+    "matched_articles": [],
+    "rank": 422,
     "status": "hot"
   }
 ]

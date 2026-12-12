@@ -1,561 +1,412 @@
 [
   {
-    "id": "robotic-hand",
+    "id": "alphafold-kinome",
     "rank": 1,
-    "term_en": "Robotic Hand",
-    "term_zh": "机器人手",
+    "term_en": "AlphaFold Kinome",
+    "term_zh": "AlphaFold 酪氨酸激酶组",
     "abbreviation": "",
     "category": "AI应用",
-    "one_liner": "一种模仿人类手部结构的机械装置，用于执行精细操作。",
+    "one_liner": "一种基于AlphaFold 3的分子生物学模型，用于预测细胞信号酶（激酶）如何调控蛋白质活性。",
+    "appear_count": 2,
+    "sources": [
+      "量子位",
+      "DeepMind Blog"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/516661.html",
+      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    ],
+    "matched_articles": [
+      {
+        "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+        "link": "https://www.qbitai.com/2026/12/516661.html",
+        "source": "量子位"
+      },
+      {
+        "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+        "source": "DeepMind Blog"
+      }
+    ],
+    "date": "2026-12-12",
+    "status": "hot",
+    "explanation": "AlphaFold Kinome是AlphaFold 3预测细胞内信号酶调控蛋白质活性的模型，就像给细胞内部电路做图。",
+    "first_appeared": "2026-12-12T14:29:52.348Z",
+    "last_appeared": "2026-12-12T14:29:52.348Z",
+    "rank_change": null,
+    "is_new": true
+  },
+  {
+    "id": "kinome",
+    "rank": 2,
+    "term_en": "kinome",
+    "term_zh": "酪氨酸激酶组",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "细胞中所有激酶的总称，负责调控蛋白质的活性。",
+    "appear_count": 2,
+    "sources": [
+      "量子位",
+      "DeepMind Blog"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/516661.html",
+      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    ],
+    "matched_articles": [
+      {
+        "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+        "link": "https://www.qbitai.com/2026/12/516661.html",
+        "source": "量子位"
+      },
+      {
+        "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+        "source": "DeepMind Blog"
+      }
+    ],
+    "date": "2026-12-12",
+    "status": "hot",
+    "explanation": "“kinome”是细胞里所有调控蛋白质活性的激酶大家庭，AlphaFold Kinome就像一张细胞内部连接图。",
+    "first_appeared": "2026-12-12T14:29:52.348Z",
+    "last_appeared": "2026-12-12T14:29:52.348Z",
+    "rank_change": null,
+    "is_new": true
+  },
+  {
+    "id": "kinase",
+    "rank": 3,
+    "term_en": "kinase",
+    "term_zh": "激酶",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "一类酶，通过添加磷酸基团到蛋白质上调控其活性。",
+    "appear_count": 2,
+    "sources": [
+      "量子位",
+      "DeepMind Blog"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/516661.html",
+      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    ],
+    "matched_articles": [
+      {
+        "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+        "link": "https://www.qbitai.com/2026/12/516661.html",
+        "source": "量子位"
+      },
+      {
+        "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+        "source": "DeepMind Blog"
+      }
+    ],
+    "date": "2026-12-12",
+    "status": "hot",
+    "explanation": "激酶是种酶，能像给蛋白质穿件“小衣服”一样，改变蛋白质的功能。",
+    "first_appeared": "2026-12-12T14:29:52.348Z",
+    "last_appeared": "2026-12-12T14:29:52.348Z",
+    "rank_change": null,
+    "is_new": true
+  },
+  {
+    "id": "cellular-signaling",
+    "rank": 4,
+    "term_en": "cellular signaling",
+    "term_zh": "细胞信号",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "细胞间或细胞内部通过分子信号传递信息的过程。",
+    "appear_count": 2,
+    "sources": [
+      "量子位",
+      "DeepMind Blog"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/516661.html",
+      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    ],
+    "matched_articles": [
+      {
+        "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+        "link": "https://www.qbitai.com/2026/12/516661.html",
+        "source": "量子位"
+      },
+      {
+        "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+        "source": "DeepMind Blog"
+      }
+    ],
+    "date": "2026-12-12",
+    "status": "hot",
+    "explanation": "细胞信号是细胞间或内部用分子“说话”传递信息的过程。",
+    "first_appeared": "2026-12-12T14:29:52.348Z",
+    "last_appeared": "2026-12-12T14:29:52.348Z",
+    "rank_change": null,
+    "is_new": true
+  },
+  {
+    "id": "protein-structure",
+    "rank": 5,
+    "term_en": "protein structure",
+    "term_zh": "蛋白质结构",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "蛋白质的三维空间结构，影响其功能和活性。",
+    "appear_count": 2,
+    "sources": [
+      "量子位",
+      "DeepMind Blog"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/516661.html",
+      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    ],
+    "matched_articles": [
+      {
+        "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+        "link": "https://www.qbitai.com/2026/12/516661.html",
+        "source": "量子位"
+      },
+      {
+        "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+        "source": "DeepMind Blog"
+      }
+    ],
+    "date": "2026-12-12",
+    "status": "hot",
+    "explanation": "蛋白质结构就像一个建筑的蓝图，决定了它如何工作。AlphaFold模型像是个高级的绘图工具，帮助科学家们了解细胞内部结构。",
+    "first_appeared": "2026-12-12T14:29:52.348Z",
+    "last_appeared": "2026-12-12T14:29:52.348Z",
+    "rank_change": null,
+    "is_new": true
+  },
+  {
+    "id": "world-model",
+    "rank": 6,
+    "term_en": "World Model",
+    "term_zh": "世界模型",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "用于物理空间重建与决策的模型，分为环境世界模型和决策模型。",
+    "appear_count": 2,
+    "sources": [
+      "量子位"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/516470.html",
+      "https://www.qbitai.com/2026/12/516452.html"
+    ],
+    "matched_articles": [
+      {
+        "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
+        "link": "https://www.qbitai.com/2026/12/516470.html",
+        "source": "量子位"
+      },
+      {
+        "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
+        "link": "https://www.qbitai.com/2026/12/516452.html",
+        "source": "量子位"
+      }
+    ],
+    "date": "2026-12-12",
+    "status": "hot",
+    "explanation": "世界模型是AI用来理解世界、重建环境和做出决策的模型，就像AI的大脑。",
+    "first_appeared": "2026-12-12T14:29:52.348Z",
+    "last_appeared": "2026-12-12T14:29:52.348Z",
+    "rank_change": null,
+    "is_new": true
+  },
+  {
+    "id": "line-control-steering",
+    "rank": 7,
+    "term_en": "Line Control Steering",
+    "term_zh": "线控转向",
+    "abbreviation": "",
+    "category": "AI技术",
+    "one_liner": "通过传感器读取操作，由控制器计算并执行车轮转向角度的转向系统。",
     "appear_count": 1,
     "sources": [
       "量子位"
     ],
     "source_urls": [
-      "https://www.qbitai.com/2026/12/516225.html"
+      "https://www.qbitai.com/2026/12/516470.html"
     ],
     "matched_articles": [
       {
-        "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
-        "link": "https://www.qbitai.com/2026/12/516225.html",
+        "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
+        "link": "https://www.qbitai.com/2026/12/516470.html",
         "source": "量子位"
       }
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "status": "hot",
-    "explanation": "机器人手：像人手一样灵活的机械手，能做精细工作。",
-    "first_appeared": "2026-12-11T14:42:22.700Z",
-    "last_appeared": "2026-12-11T14:42:22.700Z",
+    "explanation": "线控转向就是用电脑控制方向盘，让车自己转向。",
+    "first_appeared": "2026-12-12T14:29:52.348Z",
+    "last_appeared": "2026-12-12T14:29:52.348Z",
     "rank_change": null,
     "is_new": true
   },
   {
-    "id": "multi-shot-llm-prompts",
-    "rank": 2,
-    "term_en": "Multi-shot LLM Prompts",
-    "term_zh": "多轮LLM提示",
+    "id": "streamed-multimodal-model",
+    "rank": 8,
+    "term_en": "Streamed Multimodal Model",
+    "term_zh": "流式多模态模型",
     "abbreviation": "",
     "category": "AI技术",
-    "one_liner": "一种通过多轮交互来引导大型语言模型生成特定输出的方法。",
+    "one_liner": "能够理解三维空间、实现毫秒级响应的新型模型。",
     "appear_count": 1,
     "sources": [
-      "arXiv AI"
+      "量子位"
     ],
     "source_urls": [
-      "https://arxiv.org/abs/2612.15625"
+      "https://www.qbitai.com/2026/12/516452.html"
     ],
     "matched_articles": [
       {
-        "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-        "link": "https://arxiv.org/abs/2612.15625",
-        "source": "arXiv AI"
+        "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
+        "link": "https://www.qbitai.com/2026/12/516452.html",
+        "source": "量子位"
       }
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "status": "hot",
-    "explanation": "多轮LLM提示是像聊天一样，通过多轮对话引导大型语言模型生成你想要的特定回答。",
-    "first_appeared": "2026-12-11T14:42:22.700Z",
-    "last_appeared": "2026-12-11T14:42:22.700Z",
+    "explanation": "这种模型能快速理解三维空间，就像人脑一样快。",
+    "first_appeared": "2026-12-12T14:29:52.348Z",
+    "last_appeared": "2026-12-12T14:29:52.348Z",
     "rank_change": null,
     "is_new": true
   },
   {
-    "id": "first-order-logic",
-    "rank": 3,
-    "term_en": "First-Order Logic",
-    "term_zh": "一阶逻辑",
-    "abbreviation": "FOL",
-    "category": "AI技术",
-    "one_liner": "一种形式逻辑，用于表达复杂的关系和推理。",
-    "appear_count": 1,
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.15625"
-    ],
-    "matched_articles": [
-      {
-        "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-        "link": "https://arxiv.org/abs/2612.15625",
-        "source": "arXiv AI"
-      }
-    ],
-    "date": "2026-12-11",
-    "status": "hot",
-    "explanation": "一阶逻辑是一种用规则表达复杂关系的逻辑方式，就像用公式解释复杂问题。",
-    "first_appeared": "2026-12-11T14:42:22.700Z",
-    "last_appeared": "2026-12-11T14:42:22.700Z",
-    "rank_change": null,
-    "is_new": true
-  },
-  {
-    "id": "synthesis-driven-preference-alignment",
-    "rank": 4,
-    "term_en": "Synthesis-Driven Preference Alignment",
-    "term_zh": "合成驱动偏好对齐",
+    "id": "real-time-streaming",
+    "rank": 9,
+    "term_en": "Real-time Streaming",
+    "term_zh": "实时流式处理",
     "abbreviation": "",
     "category": "AI技术",
-    "one_liner": "通过合成引擎提供反馈，引导大型语言模型生成可综合的RTL代码。",
+    "one_liner": "对数据流进行即时处理和分析的技术。",
     "appear_count": 1,
     "sources": [
-      "arXiv AI"
+      "DeepMind Blog"
     ],
     "source_urls": [
-      "https://arxiv.org/abs/2612.15841"
+      "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
     ],
     "matched_articles": [
       {
-        "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
-        "link": "https://arxiv.org/abs/2612.15841",
-        "source": "arXiv AI"
+        "title": "Accurate, robust transcription for real-world audio",
+        "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+        "source": "DeepMind Blog"
       }
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "status": "hot",
-    "explanation": "合成驱动偏好对齐：利用合成引擎反馈，让大语言模型生成更综合的电路代码。",
-    "first_appeared": "2026-12-11T14:42:22.700Z",
-    "last_appeared": "2026-12-11T14:42:22.700Z",
+    "explanation": "实时流式处理：就像看电视直播，数据源源不断，即时处理和分析。",
+    "first_appeared": "2026-12-12T14:29:52.348Z",
+    "last_appeared": "2026-12-12T14:29:52.348Z",
     "rank_change": null,
     "is_new": true
   },
   {
-    "id": "personal-ai-agent",
-    "rank": 5,
-    "term_en": "Personal AI Agent",
-    "term_zh": "个人AI代理",
+    "id": "batch-processing",
+    "rank": 10,
+    "term_en": "Batch Processing",
+    "term_zh": "批处理",
+    "abbreviation": "",
+    "category": "AI技术",
+    "one_liner": "将大量数据分批进行处理的技术。",
+    "appear_count": 1,
+    "sources": [
+      "量子位"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/516661.html"
+    ],
+    "matched_articles": [
+      {
+        "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+        "link": "https://www.qbitai.com/2026/12/516661.html",
+        "source": "量子位"
+      }
+    ],
+    "date": "2026-12-12",
+    "status": "hot",
+    "explanation": "批处理就是像洗衣服一样，把衣服分成几批一起洗。",
+    "first_appeared": "2026-12-12T14:29:52.348Z",
+    "last_appeared": "2026-12-12T14:29:52.348Z",
+    "rank_change": null,
+    "is_new": true
+  },
+  {
+    "id": "multi-speaker-separation",
+    "rank": 11,
+    "term_en": "Multi-speaker Separation",
+    "term_zh": "多说话人分离",
+    "abbreviation": "",
+    "category": "AI技术",
+    "one_liner": "将音频中的多个说话人声音分离的技术。",
+    "appear_count": 1,
+    "sources": [
+      "DeepMind Blog"
+    ],
+    "source_urls": [
+      "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+    ],
+    "matched_articles": [
+      {
+        "title": "Accurate, robust transcription for real-world audio",
+        "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+        "source": "DeepMind Blog"
+      }
+    ],
+    "date": "2026-12-12",
+    "status": "hot",
+    "explanation": "多说话人分离技术，就是能把混在一起的多人说话声分开，各自独立听。",
+    "first_appeared": "2026-12-12T14:29:52.348Z",
+    "last_appeared": "2026-12-12T14:29:52.348Z",
+    "rank_change": null,
+    "is_new": true
+  },
+  {
+    "id": "system-2-system-1-system-0",
+    "rank": 12,
+    "term_en": "System 2, System 1, System 0",
+    "term_zh": "系统2、系统1、系统0",
     "abbreviation": "",
     "category": "AI概念",
-    "one_liner": "能够积累专业知识并接受雇佣以完成特定任务的AI实体。",
+    "one_liner": "分别承担慢思考、快决策及实时执行的分层大脑架构。",
     "appear_count": 1,
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.15861"
-    ],
-    "matched_articles": [
-      {
-        "title": "Personal Agent Market with Verification",
-        "link": "https://arxiv.org/abs/2612.15861",
-        "source": "arXiv AI"
-      }
-    ],
-    "date": "2026-12-11",
+    "sources": [],
+    "source_urls": [],
+    "matched_articles": [],
+    "date": "2026-12-12",
     "status": "hot",
-    "explanation": "个人AI代理就像你的私人助手，能学习各种知识帮你完成工作。",
-    "first_appeared": "2026-12-11T14:42:22.700Z",
-    "last_appeared": "2026-12-11T14:42:22.700Z",
+    "explanation": "系统2负责慢思考，系统1负责快决策，系统0负责实时执行。",
+    "first_appeared": "2026-12-12T14:29:52.348Z",
+    "last_appeared": "2026-12-12T14:29:52.348Z",
     "rank_change": null,
     "is_new": true
   },
   {
-    "id": "evidential-aggregation",
-    "rank": 6,
-    "term_en": "Evidential Aggregation",
-    "term_zh": "证据聚合",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "在多智能体辩论中，将辩论过程视为证据聚合过程。",
-    "appear_count": 1,
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.15896"
-    ],
-    "matched_articles": [
-      {
-        "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
-        "link": "https://arxiv.org/abs/2612.15896",
-        "source": "arXiv AI"
-      }
-    ],
-    "date": "2026-12-11",
-    "status": "hot",
-    "explanation": "证据聚合就是多个智能体在辩论中，把各自找到的证据放在一起，共同分析。",
-    "first_appeared": "2026-12-11T14:42:22.700Z",
-    "last_appeared": "2026-12-11T14:42:22.700Z",
-    "rank_change": null,
-    "is_new": true
-  },
-  {
-    "id": "causal-graph-discovery",
-    "rank": 7,
-    "term_en": "Causal Graph Discovery",
-    "term_zh": "因果图发现",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "通过构建异构图，发现技能对任务成功的影响路径。",
-    "appear_count": 1,
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.15898"
-    ],
-    "matched_articles": [
-      {
-        "title": "Agentic Skill Attribution via Causal Graph Discovery",
-        "link": "https://arxiv.org/abs/2612.15898",
-        "source": "arXiv AI"
-      }
-    ],
-    "date": "2026-12-11",
-    "status": "hot",
-    "explanation": "因果图发现就是找出技能影响任务成功的路径图。",
-    "first_appeared": "2026-12-11T14:42:22.700Z",
-    "last_appeared": "2026-12-11T14:42:22.700Z",
-    "rank_change": null,
-    "is_new": true
-  },
-  {
-    "id": "weight-space-programming",
-    "rank": 8,
-    "term_en": "Weight-space programming",
-    "term_zh": "权重空间编程",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "通过直接编辑神经网络的权重来改变网络结构的方法。",
-    "appear_count": 1,
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.15908"
-    ],
-    "matched_articles": [
-      {
-        "title": "Can Weight-Space Programming Misalign LLMs?",
-        "link": "https://arxiv.org/abs/2612.15908",
-        "source": "arXiv AI"
-      }
-    ],
-    "date": "2026-12-11",
-    "status": "hot",
-    "explanation": "权重空间编程就是直接调整神经网络里的“权重”，来改变网络结构。",
-    "first_appeared": "2026-12-11T14:42:22.700Z",
-    "last_appeared": "2026-12-11T14:42:22.700Z",
-    "rank_change": null,
-    "is_new": true
-  },
-  {
-    "id": "level-b",
-    "rank": 9,
-    "term_en": "Level B",
-    "term_zh": "B级错误",
-    "abbreviation": "",
-    "category": "AI应用",
-    "one_liner": "模型在正确命名产品后，仍推荐虚构品牌的行为。",
-    "appear_count": 1,
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.15908"
-    ],
-    "matched_articles": [
-      {
-        "title": "Can Weight-Space Programming Misalign LLMs?",
-        "link": "https://arxiv.org/abs/2612.15908",
-        "source": "arXiv AI"
-      }
-    ],
-    "date": "2026-12-11",
-    "status": "hot",
-    "explanation": "模型推荐了不存在的品牌，虽然产品名称对了。",
-    "first_appeared": "2026-12-11T14:42:22.700Z",
-    "last_appeared": "2026-12-11T14:42:22.700Z",
-    "rank_change": null,
-    "is_new": true
-  },
-  {
-    "id": "hierarchical-semantic-residual-learning-hsrl",
-    "rank": 10,
-    "term_en": "Hierarchical Semantic Residual Learning (HSRL)",
-    "term_zh": "分层语义残差学习",
-    "abbreviation": "HSRL",
-    "category": "AI技术",
-    "one_liner": "一种将模型容量分层分配的语义学习范式。",
-    "appear_count": 1,
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.15929"
-    ],
-    "matched_articles": [
-      {
-        "title": "From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation",
-        "link": "https://arxiv.org/abs/2612.15929",
-        "source": "arXiv AI"
-      }
-    ],
-    "date": "2026-12-11",
-    "status": "hot",
-    "explanation": "HSRL是一种智能学习方式，像搭积木一样，把模型分成几层，让每层负责不同的任务，提高推荐准确度。",
-    "first_appeared": "2026-12-11T14:42:22.700Z",
-    "last_appeared": "2026-12-11T14:42:22.700Z",
-    "rank_change": null,
-    "is_new": true
-  },
-  {
-    "id": "knowledge-diagnosis",
-    "rank": 11,
-    "term_en": "Knowledge Diagnosis",
-    "term_zh": "知识诊断",
-    "abbreviation": "",
-    "category": "AI应用",
-    "one_liner": "利用大型语言模型对代码提交进行知识掌握程度的评估。",
-    "appear_count": 1,
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.15956"
-    ],
-    "matched_articles": [
-      {
-        "title": "Does Answer Correctness Mean Knowledge Mastery? LLMs-Assisted Code Annotation for Knowledge Diagnosis",
-        "link": "https://arxiv.org/abs/2612.15956",
-        "source": "arXiv AI"
-      }
-    ],
-    "date": "2026-12-11",
-    "status": "hot",
-    "explanation": "知识诊断就是用AI评估程序员对代码知识的掌握程度。",
-    "first_appeared": "2026-12-11T14:42:22.700Z",
-    "last_appeared": "2026-12-11T14:42:22.700Z",
-    "rank_change": null,
-    "is_new": true
-  },
-  {
-    "id": "memory-guided-error-momentum-memo",
-    "rank": 12,
-    "term_en": "Memory-Guided Error Momentum (MEMO)",
-    "term_zh": "记忆引导错误动量",
-    "abbreviation": "MEMO",
-    "category": "AI技术",
-    "one_liner": "一种通过累积错误反馈进行提示优化的框架。",
-    "appear_count": 1,
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.15968"
-    ],
-    "matched_articles": [
-      {
-        "title": "MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning",
-        "link": "https://arxiv.org/abs/2612.15968",
-        "source": "arXiv AI"
-      }
-    ],
-    "date": "2026-12-11",
-    "status": "hot",
-    "explanation": "MEMO是一种利用错误信息来改进提示的AI技术，让AI在处理长文本时更准确。",
-    "first_appeared": "2026-12-11T14:42:22.700Z",
-    "last_appeared": "2026-12-11T14:42:22.700Z",
-    "rank_change": null,
-    "is_new": true
-  },
-  {
-    "id": "epiparamagent",
+    "id": "geographic-heatmap",
     "rank": 13,
-    "term_en": "EpiParamAgent",
-    "term_zh": "EpiParamAgent",
+    "term_en": "Geographic Heatmap",
+    "term_zh": "地理热力图",
     "abbreviation": "",
     "category": "AI应用",
-    "one_liner": "一种基于大型语言模型（LLM）的自动化流行病学参数系统化审查的智能体。",
-    "appear_count": 1,
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.16120"
-    ],
-    "matched_articles": [
-      {
-        "title": "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters",
-        "link": "https://arxiv.org/abs/2612.16120",
-        "source": "arXiv AI"
-      }
-    ],
-    "date": "2026-12-11",
-    "status": "hot",
-    "explanation": "EpiParamAgent是一种智能系统，能自动审查流行病学数据，就像医生帮我们检查健康信息。",
-    "first_appeared": "2026-12-11T14:42:22.700Z",
-    "last_appeared": "2026-12-11T14:42:22.700Z",
-    "rank_change": null,
-    "is_new": true
-  },
-  {
-    "id": "toulmin-knowledge-graph",
-    "rank": 14,
-    "term_en": "Toulmin knowledge graph",
-    "term_zh": "Toulmin知识图谱",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "一种存储实体级知识和论证层知识的知识图谱，用于地质学中的问题解决。",
-    "appear_count": 1,
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.16149"
-    ],
-    "matched_articles": [
-      {
-        "title": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
-        "link": "https://arxiv.org/abs/2612.16149",
-        "source": "arXiv AI"
-      }
-    ],
-    "date": "2026-12-11",
-    "status": "hot",
-    "explanation": "Toulmin知识图谱：地质问题解决工具，用图展示实体和论证。",
-    "first_appeared": "2026-12-11T14:42:22.700Z",
-    "last_appeared": "2026-12-11T14:42:22.700Z",
-    "rank_change": null,
-    "is_new": true
-  },
-  {
-    "id": "hydraltv",
-    "rank": 15,
-    "term_en": "HydraLTV",
-    "term_zh": "HydraLTV",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "一种用于预测网约车平台客户终身价值的异构行为条件扩散框架。",
-    "appear_count": 1,
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.16191"
-    ],
-    "matched_articles": [
-      {
-        "title": "HydraLTV: Heterogeneous Behavior-Conditioned Diffusion for Lifetime Value Prediction in Ride-Hailing Platforms",
-        "link": "https://arxiv.org/abs/2612.16191",
-        "source": "arXiv AI"
-      }
-    ],
-    "date": "2026-12-11",
-    "status": "hot",
-    "explanation": "HydraLTV是一种预测网约车客户价值的工具，通过分析用户行为来预测他们未来能为平台带来的收益。",
-    "first_appeared": "2026-12-11T14:42:22.700Z",
-    "last_appeared": "2026-12-11T14:42:22.700Z",
-    "rank_change": null,
-    "is_new": true
-  },
-  {
-    "id": "seek-math",
-    "rank": 16,
-    "term_en": "SEEK-MATH",
-    "term_zh": "SEEK-MATH",
-    "abbreviation": "",
-    "category": "AI工程",
-    "one_liner": "一种结合人类和AI进行长期数学研究的软件工程原理应用。",
-    "appear_count": 1,
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.16233"
-    ],
-    "matched_articles": [
-      {
-        "title": "SEEK-MATH: Engineering Long-Term Mathematical Research with Humans and AI",
-        "link": "https://arxiv.org/abs/2612.16233",
-        "source": "arXiv AI"
-      }
-    ],
-    "date": "2026-12-11",
-    "status": "hot",
-    "explanation": "SEEK-MATH是结合人类和AI一起研究数学问题的软件工具。",
-    "first_appeared": "2026-12-11T14:42:22.700Z",
-    "last_appeared": "2026-12-11T14:42:22.700Z",
-    "rank_change": null,
-    "is_new": true
-  },
-  {
-    "id": "biomimetic-design",
-    "rank": 17,
-    "term_en": "Biomimetic Design",
-    "term_zh": "仿生设计",
-    "abbreviation": "",
-    "category": "AI工程",
-    "one_liner": "模仿自然界生物结构和功能的设计方法。",
+    "one_liner": "展示特定区域内数据密集度分布的图形化表示。",
     "appear_count": 1,
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "status": "hot",
-    "explanation": "仿生设计就是模仿大自然生物的聪明设计，让我们的发明更聪明。",
-    "first_appeared": "2026-12-11T14:42:22.700Z",
-    "last_appeared": "2026-12-11T14:42:22.700Z",
-    "rank_change": null,
-    "is_new": true
-  },
-  {
-    "id": "jointless-mechanism",
-    "rank": 18,
-    "term_en": "Jointless Mechanism",
-    "term_zh": "无销轴机构",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "一种不使用销轴的机械连接机构，提高运动精度。",
-    "appear_count": 1,
-    "sources": [],
-    "source_urls": [],
-    "matched_articles": [],
-    "date": "2026-12-11",
-    "status": "hot",
-    "explanation": "无销轴机构就像不用螺丝钉的机械手，连接更紧密，动作更精准。",
-    "first_appeared": "2026-12-11T14:42:22.700Z",
-    "last_appeared": "2026-12-11T14:42:22.700Z",
-    "rank_change": null,
-    "is_new": true
-  },
-  {
-    "id": "chemical-ontology",
-    "rank": 19,
-    "term_en": "Chemical Ontology",
-    "term_zh": "化学本体",
-    "abbreviation": "",
-    "category": "AI应用",
-    "one_liner": "一种用于组织化学知识的结构化分类体系。",
-    "appear_count": 1,
-    "sources": [],
-    "source_urls": [],
-    "matched_articles": [],
-    "date": "2026-12-11",
-    "status": "hot",
-    "explanation": "化学本体就像化学世界的目录，把各种化学知识分类整理得井井有条。",
-    "first_appeared": "2026-12-11T14:42:22.700Z",
-    "last_appeared": "2026-12-11T14:42:22.700Z",
-    "rank_change": null,
-    "is_new": true
-  },
-  {
-    "id": "rule-based-classification",
-    "rank": 20,
-    "term_en": "Rule-Based Classification",
-    "term_zh": "基于规则的分类",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "一种使用预定义规则进行数据分类的方法。",
-    "appear_count": 1,
-    "sources": [],
-    "source_urls": [],
-    "matched_articles": [],
-    "date": "2026-12-11",
-    "status": "hot",
-    "explanation": "根据预设规则，自动把数据分门别类。",
-    "first_appeared": "2026-12-11T14:42:22.700Z",
-    "last_appeared": "2026-12-11T14:42:22.700Z",
+    "explanation": "地理热力图就是用颜色深浅来显示某个地区数据密集度的地图。",
+    "first_appeared": "2026-12-12T14:29:52.348Z",
+    "last_appeared": "2026-12-12T14:29:52.348Z",
     "rank_change": null,
     "is_new": true
   },
@@ -567,7 +418,7 @@
     "abbreviation": "",
     "category": "AI技术",
     "one_liner": "记录数据来源和修改历史，用于数据审计。",
-    "appear_count": 12,
+    "appear_count": 11,
     "sources": [
       "arXiv AI",
       "arXiv CL",
@@ -606,78 +457,6 @@
     "is_new": true
   },
   {
-    "id": "facttesting",
-    "rank": 2,
-    "term_en": "FactTesting",
-    "term_zh": "方升大模型基准测试",
-    "abbreviation": "FTB",
-    "category": "AI评测基准",
-    "one_liner": "中国信通院推出的面向全球大模型和智能体的常态化能力监测机制。",
-    "appear_count": 1,
-    "sources": [
-      "量子位"
-    ],
-    "source_urls": [
-      "https://www.qbitai.com/2026/12/516148.html",
-      "https://www.qbitai.com/2026/12/516144.html"
-    ],
-    "matched_articles": [
-      {
-        "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
-        "link": "https://www.qbitai.com/2026/12/516148.html",
-        "source": "量子位"
-      },
-      {
-        "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
-        "link": "https://www.qbitai.com/2026/12/516144.html",
-        "source": "量子位"
-      }
-    ],
-    "date": "2026-12-10",
-    "status": "warm",
-    "explanation": "FTB是检测大模型能力的测试，MiniMax M4在评测中表现突出，是我国唯一上榜的模型。",
-    "first_appeared": "2026-12-10T14:06:59.005Z",
-    "last_appeared": "2026-12-10T14:06:59.005Z",
-    "rank_change": null,
-    "is_new": true
-  },
-  {
-    "id": "skyaudio",
-    "rank": 3,
-    "term_en": "SkyAudio",
-    "term_zh": "SkyAudio模型",
-    "abbreviation": "SA",
-    "category": "AI应用",
-    "one_liner": "昆仑万维推出的全音频一体化模型，支持声音理解、生成与编辑。",
-    "appear_count": 1,
-    "sources": [
-      "量子位"
-    ],
-    "source_urls": [
-      "https://www.qbitai.com/2026/12/516144.html",
-      "https://www.qbitai.com/2026/12/516116.html"
-    ],
-    "matched_articles": [
-      {
-        "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
-        "link": "https://www.qbitai.com/2026/12/516144.html",
-        "source": "量子位"
-      },
-      {
-        "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
-        "link": "https://www.qbitai.com/2026/12/516116.html",
-        "source": "量子位"
-      }
-    ],
-    "date": "2026-12-10",
-    "status": "warm",
-    "explanation": "SkyAudio是一种能听懂、生成和编辑声音的AI模型，昆仑万维首次推出。",
-    "first_appeared": "2026-12-10T14:06:59.005Z",
-    "last_appeared": "2026-12-10T14:06:59.005Z",
-    "rank_change": null,
-    "is_new": true
-  },
-  {
     "id": "software",
     "rank": 1,
     "term_en": "Software",
@@ -685,7 +464,7 @@
     "abbreviation": "",
     "category": "AI概念",
     "one_liner": "",
-    "appear_count": 7,
+    "appear_count": 6,
     "sources": [
       "arXiv AI",
       "arXiv CL",
@@ -732,7 +511,7 @@
     "abbreviation": "",
     "category": "AI概念",
     "one_liner": "",
-    "appear_count": 4,
+    "appear_count": 3,
     "sources": [
       "arXiv AI",
       "arXiv CL",
@@ -779,7 +558,7 @@
     "abbreviation": "",
     "category": "AI概念",
     "one_liner": "",
-    "appear_count": 3,
+    "appear_count": 2,
     "sources": [
       "arXiv AI",
       "arXiv LG",
@@ -825,7 +604,7 @@
     "abbreviation": "",
     "category": "AI概念",
     "one_liner": "",
-    "appear_count": 3,
+    "appear_count": 2,
     "sources": [
       "arXiv AI",
       "arXiv CL"
@@ -869,7 +648,7 @@
     "abbreviation": "",
     "category": "AI概念",
     "one_liner": "",
-    "appear_count": 20,
+    "appear_count": 19,
     "sources": [
       "arXiv AI",
       "arXiv CL",
