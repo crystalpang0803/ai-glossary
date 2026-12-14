@@ -273,6 +273,48 @@
     "status": "hot"
   },
   {
+    "id": "agentic",
+    "appear_count": 11,
+    "days": 1,
+    "term_en": "Agentic",
+    "term_zh": "智能体",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "智能体：像人一样能自主行动的电脑程序，能自己做出决策。",
+    "sources": [
+      "arXiv AI",
+      "arXiv LG",
+      "量子位"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17405",
+      "https://arxiv.org/abs/2612.17741",
+      "https://arxiv.org/abs/2612.17965",
+      "https://arxiv.org/abs/2612.17584",
+      "https://arxiv.org/abs/2612.17821"
+    ],
+    "matched_articles": [
+      {
+        "title": "LLMs as Automated Trading Strategy Generators",
+        "link": "https://arxiv.org/abs/2612.17405",
+        "source": "arXiv AI"
+      },
+      {
+        "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+        "link": "https://arxiv.org/abs/2612.17741",
+        "source": "arXiv AI"
+      },
+      {
+        "title": "Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation",
+        "link": "https://arxiv.org/abs/2612.17965",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 8,
+    "status": "hot"
+  },
+  {
     "id": "software",
     "appear_count": 9,
     "days": 1,
@@ -312,7 +354,7 @@
         "source": "arXiv LG"
       }
     ],
-    "rank": 8,
+    "rank": 9,
     "status": "hot"
   },
   {
@@ -355,7 +397,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 9,
+    "rank": 10,
     "status": "hot"
   },
   {
@@ -396,7 +438,40 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 10,
+    "rank": 11,
+    "status": "hot"
+  },
+  {
+    "id": "moe",
+    "appear_count": 7,
+    "days": 3,
+    "term_en": "MoE",
+    "term_zh": "混合专家",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "MoE（混合专家）是一种AI技术，能同时处理多个任务，但注意力分配可能导致部分专家“失声”，影响性能。",
+    "sources": [
+      "arXiv LG",
+      "量子位"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17604",
+      "https://www.qbitai.com/2026/12/516705.html"
+    ],
+    "matched_articles": [
+      {
+        "title": "Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss",
+        "link": "https://arxiv.org/abs/2612.17604",
+        "source": "arXiv LG"
+      },
+      {
+        "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+        "link": "https://www.qbitai.com/2026/12/516705.html",
+        "source": "量子位"
+      }
+    ],
+    "rank": 12,
     "status": "hot"
   },
   {
@@ -434,7 +509,33 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 11,
+    "rank": 13,
+    "status": "hot"
+  },
+  {
+    "id": "decision-models",
+    "appear_count": 6,
+    "days": 3,
+    "term_en": "Decision Models",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "决策模型：一种帮助计算机做决定的算法，就像电脑的“大脑”。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17661"
+    ],
+    "matched_articles": [
+      {
+        "title": "Label-Free Corrections for Embedding Routers and Decision Models",
+        "link": "https://arxiv.org/abs/2612.17661",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 14,
     "status": "hot"
   },
   {
@@ -474,71 +575,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 12,
-    "status": "hot"
-  },
-  {
-    "id": "moe",
-    "appear_count": 5,
-    "days": 2,
-    "term_en": "MoE",
-    "term_zh": "多智能体架构",
-    "abbreviation": "MoE",
-    "category": "AI概念",
-    "one_liner": "一种将多个子模型集成到一个单一模型中的架构，以实现更好的性能和效率。",
-    "explanation": "MoE就像一个超级大脑，把多个小大脑合并成一个，让整体更聪明高效。",
-    "sources": [
-      "量子位"
-    ],
-    "source_urls": [
-      "https://www.qbitai.com/2026/12/514404.html",
-      "https://www.qbitai.com/2026/12/514331.html"
-    ],
-    "matched_articles": [
-      {
-        "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-        "link": "https://www.qbitai.com/2026/12/514404.html",
-        "source": "量子位"
-      },
-      {
-        "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-        "link": "https://www.qbitai.com/2026/12/514331.html",
-        "source": "量子位"
-      }
-    ],
-    "rank": 13,
-    "status": "hot"
-  },
-  {
-    "id": "decision-models",
-    "appear_count": 5,
-    "days": 2,
-    "term_en": "Decision Models",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "决策模型：用于判断和选择的数学模型，能帮助计算机做出决策。",
-    "sources": [
-      "arXiv AI",
-      "arXiv CL"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.11745"
-    ],
-    "matched_articles": [
-      {
-        "title": "Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization",
-        "link": "https://arxiv.org/abs/2612.11745",
-        "source": "arXiv AI"
-      },
-      {
-        "title": "Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization",
-        "link": "https://arxiv.org/abs/2612.11745",
-        "source": "arXiv CL"
-      }
-    ],
-    "rank": 14,
+    "rank": 15,
     "status": "hot"
   },
   {
@@ -578,7 +615,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 15,
+    "rank": 16,
     "status": "hot"
   },
   {
@@ -604,7 +641,39 @@
         "source": "量子位"
       }
     ],
-    "rank": 16,
+    "rank": 17,
+    "status": "hot"
+  },
+  {
+    "id": "small-language-models",
+    "appear_count": 5,
+    "days": 3,
+    "term_en": "Small Language Models",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "小型语言模型：用较少资源训练的语言模型，能高效处理复杂任务。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17576",
+      "https://arxiv.org/abs/2612.17860"
+    ],
+    "matched_articles": [
+      {
+        "title": "Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures",
+        "link": "https://arxiv.org/abs/2612.17576",
+        "source": "arXiv LG"
+      },
+      {
+        "title": "CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation",
+        "link": "https://arxiv.org/abs/2612.17860",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 18,
     "status": "hot"
   },
   {
@@ -630,7 +699,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 17,
+    "rank": 19,
     "status": "hot"
   },
   {
@@ -672,33 +741,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 18,
-    "status": "hot"
-  },
-  {
-    "id": "agentic-workflows",
-    "appear_count": 4,
-    "days": 3,
-    "term_en": "Agentic Workflows",
-    "term_zh": "代理工作流程",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "由智能代理执行的自动化工作流程。",
-    "explanation": "智能小助手自动完成工作流程。",
-    "sources": [
-      "DeepMind Blog"
-    ],
-    "source_urls": [
-      "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
-    ],
-    "matched_articles": [
-      {
-        "title": "Introducing Gemini 4 Hydrogen",
-        "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-        "source": "DeepMind Blog"
-      }
-    ],
-    "rank": 19,
+    "rank": 20,
     "status": "hot"
   },
   {
@@ -737,7 +780,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 20,
+    "rank": 21,
     "status": "hot"
   },
   {
@@ -775,7 +818,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 21,
+    "rank": 22,
     "status": "hot"
   },
   {
@@ -815,7 +858,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 22,
+    "rank": 23,
     "status": "hot"
   },
   {
@@ -854,7 +897,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 23,
+    "rank": 24,
     "status": "hot"
   },
   {
@@ -893,7 +936,7 @@
         "source": "arXiv LG"
       }
     ],
-    "rank": 24,
+    "rank": 25,
     "status": "hot"
   },
   {
@@ -932,7 +975,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 25,
+    "rank": 26,
     "status": "hot"
   },
   {
@@ -971,7 +1014,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 26,
+    "rank": 27,
     "status": "hot"
   },
   {
@@ -1011,7 +1054,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 27,
+    "rank": 28,
     "status": "hot"
   },
   {
@@ -1044,7 +1087,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 28,
+    "rank": 29,
     "status": "hot"
   },
   {
@@ -1077,7 +1120,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 29,
+    "rank": 30,
     "status": "hot"
   },
   {
@@ -1110,7 +1153,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 30,
+    "rank": 31,
     "status": "hot"
   },
   {
@@ -1143,7 +1186,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 31,
+    "rank": 32,
     "status": "hot"
   },
   {
@@ -1176,7 +1219,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 32,
+    "rank": 33,
     "status": "hot"
   },
   {
@@ -1214,7 +1257,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 33,
+    "rank": 34,
     "status": "hot"
   },
   {
@@ -1240,7 +1283,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 34,
+    "rank": 35,
     "status": "hot"
   },
   {
@@ -1279,7 +1322,7 @@
         "source": "arXiv LG"
       }
     ],
-    "rank": 35,
+    "rank": 36,
     "status": "hot"
   },
   {
@@ -1318,7 +1361,7 @@
         "source": "arXiv CV"
       }
     ],
-    "rank": 36,
+    "rank": 37,
     "status": "hot"
   },
   {
@@ -1356,7 +1399,7 @@
         "source": "arXiv CV"
       }
     ],
-    "rank": 37,
+    "rank": 38,
     "status": "hot"
   },
   {
@@ -1394,7 +1437,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 38,
+    "rank": 39,
     "status": "hot"
   },
   {
@@ -1420,7 +1463,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 39,
+    "rank": 40,
     "status": "hot"
   },
   {
@@ -1456,32 +1499,6 @@
         "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
         "link": "https://www.qbitai.com/2026/12/514312.html",
         "source": "量子位"
-      }
-    ],
-    "rank": 40,
-    "status": "hot"
-  },
-  {
-    "id": "small-language-models",
-    "appear_count": 3,
-    "days": 2,
-    "term_en": "Small Language Models",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "小型语言模型：比大模型小，但更安全，在特定任务上表现更出色。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.11826"
-    ],
-    "matched_articles": [
-      {
-        "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
-        "link": "https://arxiv.org/abs/2612.11826",
-        "source": "arXiv AI"
       }
     ],
     "rank": 41,
@@ -1564,96 +1581,6 @@
     "status": "hot"
   },
   {
-    "id": "carbon",
-    "appear_count": 2,
-    "days": 1,
-    "term_en": "Carbon",
-    "term_zh": "碳模型",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "DeepMind推出的具有前沿性能的AI模型，擅长复杂知识工作、软件工程和科学推理。",
-    "explanation": "碳模型是一种先进的AI，擅长处理复杂任务，如编程和科学推理。",
-    "sources": [
-      "DeepMind Blog"
-    ],
-    "source_urls": [
-      "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "https://deepmind.google/blog/gemini-4-carbon-is-now-available/"
-    ],
-    "matched_articles": [
-      {
-        "title": "Introducing Gemini 4 Hydrogen",
-        "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-        "source": "DeepMind Blog"
-      },
-      {
-        "title": "Gemini 4 Carbon is now available",
-        "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-        "source": "DeepMind Blog"
-      }
-    ],
-    "rank": 44,
-    "status": "hot"
-  },
-  {
-    "id": "argon",
-    "appear_count": 2,
-    "days": 1,
-    "term_en": "Argon",
-    "term_zh": "氩模型",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "DeepMind推出的AI模型，适合大多数软件工程和知识工作。",
-    "explanation": "氩模型是DeepMind开发的AI模型，能帮助软件工程师和知识工作者更高效地工作。",
-    "sources": [
-      "DeepMind Blog"
-    ],
-    "source_urls": [
-      "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "https://deepmind.google/blog/gemini-4-carbon-is-now-available/"
-    ],
-    "matched_articles": [
-      {
-        "title": "Introducing Gemini 4 Hydrogen",
-        "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-        "source": "DeepMind Blog"
-      },
-      {
-        "title": "Gemini 4 Carbon is now available",
-        "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-        "source": "DeepMind Blog"
-      }
-    ],
-    "rank": 45,
-    "status": "hot"
-  },
-  {
-    "id": "artificial-analysis-intelligence-index",
-    "appear_count": 2,
-    "days": 2,
-    "term_en": "Artificial Analysis Intelligence Index",
-    "term_zh": "人工分析智能指数",
-    "abbreviation": "AAI Index",
-    "category": "AI概念",
-    "one_liner": "用于评估模型在复杂任务上表现的人工分析智能指数。",
-    "explanation": "AAI指数是衡量AI模型复杂任务表现好坏的评分。",
-    "sources": [
-      "DeepMind Blog"
-    ],
-    "source_urls": [
-      "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
-    ],
-    "matched_articles": [
-      {
-        "title": "Introducing Gemini 4 Hydrogen",
-        "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-        "source": "DeepMind Blog"
-      }
-    ],
-    "rank": 46,
-    "status": "hot"
-  },
-  {
     "id": "science-prediction-universe",
     "appear_count": 2,
     "days": 2,
@@ -1676,7 +1603,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 47,
+    "rank": 44,
     "status": "hot"
   },
   {
@@ -1702,7 +1629,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 48,
+    "rank": 45,
     "status": "hot"
   },
   {
@@ -1728,7 +1655,33 @@
         "source": "量子位"
       }
     ],
-    "rank": 49,
+    "rank": 46,
+    "status": "hot"
+  },
+  {
+    "id": "agentic-workflows",
+    "appear_count": 2,
+    "days": 2,
+    "term_en": "Agentic Workflows",
+    "term_zh": "代理工作流程",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "由智能代理执行的自动化工作流程。",
+    "explanation": "智能小助手自动完成工作流程。",
+    "sources": [
+      "DeepMind Blog"
+    ],
+    "source_urls": [
+      "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
+    ],
+    "matched_articles": [
+      {
+        "title": "Introducing Gemini 4 Hydrogen",
+        "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+        "source": "DeepMind Blog"
+      }
+    ],
+    "rank": 47,
     "status": "hot"
   },
   {
@@ -1754,7 +1707,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 50,
+    "rank": 48,
     "status": "hot"
   },
   {
@@ -1780,7 +1733,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 51,
+    "rank": 49,
     "status": "hot"
   },
   {
@@ -1806,7 +1759,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 52,
+    "rank": 50,
     "status": "hot"
   },
   {
@@ -1832,7 +1785,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 53,
+    "rank": 51,
     "status": "hot"
   },
   {
@@ -1858,7 +1811,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 54,
+    "rank": 52,
     "status": "hot"
   },
   {
@@ -1891,7 +1844,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 55,
+    "rank": 53,
     "status": "hot"
   },
   {
@@ -1924,7 +1877,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 56,
+    "rank": 54,
     "status": "hot"
   },
   {
@@ -1956,7 +1909,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 57,
+    "rank": 55,
     "status": "hot"
   },
   {
@@ -1982,7 +1935,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 58,
+    "rank": 56,
     "status": "hot"
   },
   {
@@ -2008,7 +1961,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 59,
+    "rank": 57,
     "status": "hot"
   },
   {
@@ -2034,7 +1987,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 60,
+    "rank": 58,
     "status": "hot"
   },
   {
@@ -2066,7 +2019,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 61,
+    "rank": 59,
     "status": "hot"
   },
   {
@@ -2098,7 +2051,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 62,
+    "rank": 60,
     "status": "hot"
   },
   {
@@ -2131,7 +2084,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 63,
+    "rank": 61,
     "status": "hot"
   },
   {
@@ -2164,7 +2117,7 @@
         "source": "arXiv CV"
       }
     ],
-    "rank": 64,
+    "rank": 62,
     "status": "hot"
   },
   {
@@ -2197,7 +2150,7 @@
         "source": "arXiv LG"
       }
     ],
-    "rank": 65,
+    "rank": 63,
     "status": "hot"
   },
   {
@@ -2223,7 +2176,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 66,
+    "rank": 64,
     "status": "hot"
   },
   {
@@ -2249,7 +2202,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 67,
+    "rank": 65,
     "status": "hot"
   },
   {
@@ -2275,7 +2228,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 68,
+    "rank": 66,
     "status": "hot"
   },
   {
@@ -2301,7 +2254,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 69,
+    "rank": 67,
     "status": "hot"
   },
   {
@@ -2327,7 +2280,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 70,
+    "rank": 68,
     "status": "hot"
   },
   {
@@ -2353,7 +2306,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 71,
+    "rank": 69,
     "status": "hot"
   },
   {
@@ -2379,7 +2332,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 72,
+    "rank": 70,
     "status": "hot"
   },
   {
@@ -2405,7 +2358,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 73,
+    "rank": 71,
     "status": "hot"
   },
   {
@@ -2431,7 +2384,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 74,
+    "rank": 72,
     "status": "hot"
   },
   {
@@ -2447,7 +2400,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 75,
+    "rank": 73,
     "status": "hot"
   },
   {
@@ -2480,7 +2433,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 76,
+    "rank": 74,
     "status": "hot"
   },
   {
@@ -2513,7 +2466,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 77,
+    "rank": 75,
     "status": "hot"
   },
   {
@@ -2546,7 +2499,7 @@
         "source": "arXiv CV"
       }
     ],
-    "rank": 78,
+    "rank": 76,
     "status": "hot"
   },
   {
@@ -2578,7 +2531,7 @@
         "source": "arXiv CV"
       }
     ],
-    "rank": 79,
+    "rank": 77,
     "status": "hot"
   },
   {
@@ -2610,7 +2563,7 @@
         "source": "arXiv CV"
       }
     ],
-    "rank": 80,
+    "rank": 78,
     "status": "hot"
   },
   {
@@ -2636,7 +2589,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 81,
+    "rank": 79,
     "status": "hot"
   },
   {
@@ -2662,7 +2615,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 82,
+    "rank": 80,
     "status": "hot"
   },
   {
@@ -2688,7 +2641,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 83,
+    "rank": 81,
     "status": "hot"
   },
   {
@@ -2721,7 +2674,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 84,
+    "rank": 82,
     "status": "hot"
   },
   {
@@ -2753,7 +2706,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 85,
+    "rank": 83,
     "status": "hot"
   },
   {
@@ -2785,7 +2738,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 86,
+    "rank": 84,
     "status": "hot"
   },
   {
@@ -2811,7 +2764,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 87,
+    "rank": 85,
     "status": "hot"
   },
   {
@@ -2843,7 +2796,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 88,
+    "rank": 86,
     "status": "hot"
   },
   {
@@ -2875,7 +2828,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 89,
+    "rank": 87,
     "status": "hot"
   },
   {
@@ -2907,7 +2860,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 90,
+    "rank": 88,
     "status": "hot"
   },
   {
@@ -2933,7 +2886,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 91,
+    "rank": 89,
     "status": "hot"
   },
   {
@@ -2965,7 +2918,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 92,
+    "rank": 90,
     "status": "hot"
   },
   {
@@ -2997,7 +2950,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 93,
+    "rank": 91,
     "status": "hot"
   },
   {
@@ -3030,7 +2983,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 94,
+    "rank": 92,
     "status": "hot"
   },
   {
@@ -3063,7 +3016,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 95,
+    "rank": 93,
     "status": "hot"
   },
   {
@@ -3096,7 +3049,7 @@
         "source": "arXiv LG"
       }
     ],
-    "rank": 96,
+    "rank": 94,
     "status": "hot"
   },
   {
@@ -3128,7 +3081,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 97,
+    "rank": 95,
     "status": "hot"
   },
   {
@@ -3161,7 +3114,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 98,
+    "rank": 96,
     "status": "hot"
   },
   {
@@ -3193,7 +3146,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 99,
+    "rank": 97,
     "status": "hot"
   },
   {
@@ -3225,7 +3178,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 100,
+    "rank": 98,
     "status": "hot"
   },
   {
@@ -3257,7 +3210,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 101,
+    "rank": 99,
     "status": "hot"
   },
   {
@@ -3290,7 +3243,7 @@
         "source": "arXiv LG"
       }
     ],
-    "rank": 102,
+    "rank": 100,
     "status": "hot"
   },
   {
@@ -3322,7 +3275,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 103,
+    "rank": 101,
     "status": "hot"
   },
   {
@@ -3354,7 +3307,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 104,
+    "rank": 102,
     "status": "hot"
   },
   {
@@ -3386,591 +3339,40 @@
         "source": "量子位"
       }
     ],
-    "rank": 105,
+    "rank": 103,
     "status": "hot"
   },
   {
-    "id": "comind",
-    "appear_count": 1,
+    "id": "multimodal-models",
+    "appear_count": 2,
     "days": 1,
-    "term_en": "CoMind",
-    "term_zh": "协同智能框架",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "一种面向多机器人协同操作的模型框架，通过主动共享和精选信息实现高效协作。",
-    "explanation": "CoMind是一种让机器人能像人一样交流，高效一起工作的智能框架。",
-    "sources": [
-      "量子位"
-    ],
-    "source_urls": [
-      "https://www.qbitai.com/2026/11/509614.html"
-    ],
-    "matched_articles": [
-      {
-        "title": "中国机器人学会隔墙“递眼色”！成功率从0飙到100%，组队干活不烧心",
-        "link": "https://www.qbitai.com/2026/11/509614.html",
-        "source": "量子位"
-      }
-    ],
-    "rank": 106,
-    "status": "hot"
-  },
-  {
-    "id": "fairwind-program",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Fairwind Program",
-    "term_zh": "公平风计划",
-    "abbreviation": "",
-    "category": "AI应用",
-    "one_liner": "DeepMind推出的项目，旨在向网络安全防御者提供Carbon模型。",
-    "explanation": "公平风计划是DeepMind推出的，帮助网络安全人员用Carbon模型对抗网络攻击的项目。",
-    "sources": [
-      "DeepMind Blog"
-    ],
-    "source_urls": [
-      "https://deepmind.google/blog/gemini-4-carbon-is-now-available/"
-    ],
-    "matched_articles": [
-      {
-        "title": "Gemini 4 Carbon is now available",
-        "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-        "source": "DeepMind Blog"
-      }
-    ],
-    "rank": 107,
-    "status": "hot"
-  },
-  {
-    "id": "quiescence-search",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "quiescence search",
-    "term_zh": "静态搜索",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "一种计算机棋类游戏中的搜索算法，用于评估棋局。",
-    "explanation": "静态搜索是棋类游戏中评估棋局的一种算法，就像下棋时停下来思考一下。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2611.14544"
-    ],
-    "matched_articles": [
-      {
-        "title": "Zugwise: Domain-Aware Game Reconstruction for Digitizing Handwritten Chess Scoresheets",
-        "link": "https://arxiv.org/abs/2611.14544",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 108,
-    "status": "hot"
-  },
-  {
-    "id": "static-exchange-evaluation",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "static exchange evaluation",
-    "term_zh": "静态交换评估",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "一种评估棋类游戏中棋子交换价值的算法。",
-    "explanation": "静态交换评估是评估棋子交换价值的算法，就像给棋子换算成“钱”。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2611.14544"
-    ],
-    "matched_articles": [
-      {
-        "title": "Zugwise: Domain-Aware Game Reconstruction for Digitizing Handwritten Chess Scoresheets",
-        "link": "https://arxiv.org/abs/2611.14544",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 109,
-    "status": "hot"
-  },
-  {
-    "id": "pin-detection",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "pin detection",
-    "term_zh": "钉子检测",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "一种检测棋类游戏中棋子被对方棋子“钉住”的算法。",
-    "explanation": "棋子被对方“钉住”的检测技术，用于识别棋局中棋子被限制移动的情况。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2611.14544"
-    ],
-    "matched_articles": [
-      {
-        "title": "Zugwise: Domain-Aware Game Reconstruction for Digitizing Handwritten Chess Scoresheets",
-        "link": "https://arxiv.org/abs/2611.14544",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 110,
-    "status": "hot"
-  },
-  {
-    "id": "absurdity-detector",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "absurdity detector",
-    "term_zh": "荒谬检测器",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "一种检测棋谱中不合理走法的算法。",
-    "explanation": "荒谬检测器：能识别棋谱中不合理的走法，防止错误出招。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2611.14544"
-    ],
-    "matched_articles": [
-      {
-        "title": "Zugwise: Domain-Aware Game Reconstruction for Digitizing Handwritten Chess Scoresheets",
-        "link": "https://arxiv.org/abs/2611.14544",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 111,
-    "status": "hot"
-  },
-  {
-    "id": "needleman-wunsch-merge",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Needleman-Wunsch merge",
-    "term_zh": "Needleman-Wunsch合并",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "一种用于合并两个序列的算法，常用于生物信息学。",
-    "explanation": "Needleman-Wunsch合并算法：像拼图一样，把两个序列像拼图一样合并起来，常用于生物信息学。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2611.14544"
-    ],
-    "matched_articles": [
-      {
-        "title": "Zugwise: Domain-Aware Game Reconstruction for Digitizing Handwritten Chess Scoresheets",
-        "link": "https://arxiv.org/abs/2611.14544",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 112,
-    "status": "hot"
-  },
-  {
-    "id": "oracle-replay",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "oracle replay",
-    "term_zh": "神谕回放",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "一种通过模拟真实比赛来评估AI模型性能的方法。",
-    "explanation": "模拟真实比赛，评估AI棋力强弱。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2611.14544"
-    ],
-    "matched_articles": [
-      {
-        "title": "Zugwise: Domain-Aware Game Reconstruction for Digitizing Handwritten Chess Scoresheets",
-        "link": "https://arxiv.org/abs/2611.14544",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 113,
-    "status": "hot"
-  },
-  {
-    "id": "agentce-bench",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "AgentCE-Bench",
-    "term_zh": "代理CE基准",
-    "abbreviation": "",
-    "category": "AI应用",
-    "one_liner": "用于评估代理在历史修正后继续执行任务能力的基准。",
-    "explanation": "评估AI在修正错误后继续完成任务能力的测试平台。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2611.14654"
-    ],
-    "matched_articles": [
-      {
-        "title": "Cleaning an Agent's History Hurts When the World Still Holds the Error",
-        "link": "https://arxiv.org/abs/2611.14654",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 114,
-    "status": "hot"
-  },
-  {
-    "id": "tiered-persistent-engine",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Tiered Persistent Engine",
-    "term_zh": "分层持久化引擎",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "一种将引擎启动开销与正向传递计算解耦的引擎。",
-    "explanation": "分层持久化引擎：一种让AI计算更高效、启动更快的引擎技术。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2611.14681"
-    ],
-    "matched_articles": [
-      {
-        "title": "Together Compiler: Continual Compilation for AI Inference",
-        "link": "https://arxiv.org/abs/2611.14681",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 115,
-    "status": "hot"
-  },
-  {
-    "id": "synthcorp",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "SynthCorp",
-    "term_zh": "SynthCorp平台",
-    "abbreviation": "",
-    "category": "AI工程",
-    "one_liner": "一个用于创建数据代理基准的平台。",
-    "explanation": "SynthCorp平台：帮我们造出模拟数据助手，让数据更真实。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2611.14765"
-    ],
-    "matched_articles": [
-      {
-        "title": "SynthCorp: A Platform for Creating Benchmarks for Data Agents",
-        "link": "https://arxiv.org/abs/2611.14765",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 116,
-    "status": "hot"
-  },
-  {
-    "id": "population-non-identifiability",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "population non-identifiability",
-    "term_zh": "总体不可识别性",
+    "term_en": "Multimodal Models",
+    "term_zh": "",
     "abbreviation": "",
     "category": "AI概念",
-    "one_liner": "在因果发现中，由于数据限制导致无法唯一确定总体参数的情况。",
-    "explanation": "总体不可识别性：数据不够，导致我们无法准确知道总体情况。",
+    "one_liner": "",
+    "explanation": "多模态模型：能处理多种类型数据（如文本、图片）的AI模型。",
     "sources": [
-      "arXiv AI"
+      "arXiv AI",
+      "arXiv LG"
     ],
     "source_urls": [
-      "https://arxiv.org/abs/2611.14736"
+      "https://arxiv.org/abs/2612.17797",
+      "https://arxiv.org/abs/2612.17696"
     ],
     "matched_articles": [
       {
-        "title": "When Should Semantic Priors Enter Partially-Identified Causal Discovery?",
-        "link": "https://arxiv.org/abs/2611.14736",
+        "title": "IIT Patna at \"ICMI 2026 Grand Challenge on Cross-Cultural Misogynistic Meme Detection (CC-MMD)\"",
+        "link": "https://arxiv.org/abs/2612.17797",
         "source": "arXiv AI"
-      }
-    ],
-    "rank": 117,
-    "status": "hot"
-  },
-  {
-    "id": "error-tolerant-dag-retention",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "error-tolerant DAG retention",
-    "term_zh": "容错有向无环图保留",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "在因果发现中，允许一定错误率的情况下保留有向无环图的过程。",
-    "explanation": "容错有向无环图保留：在寻找因果关系时，即使有少量错误，也能保留正确关系的图。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2611.14736"
-    ],
-    "matched_articles": [
+      },
       {
-        "title": "When Should Semantic Priors Enter Partially-Identified Causal Discovery?",
-        "link": "https://arxiv.org/abs/2611.14736",
-        "source": "arXiv AI"
+        "title": "P4Ms: Privacy Measurements for Multistage and Multimodal Models",
+        "link": "https://arxiv.org/abs/2612.17696",
+        "source": "arXiv LG"
       }
     ],
-    "rank": 118,
-    "status": "hot"
-  },
-  {
-    "id": "data-estate",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "data estate",
-    "term_zh": "数据领地",
-    "abbreviation": "",
-    "category": "AI工程",
-    "one_liner": "模拟企业数据生成和修改过程的虚拟数据环境。",
-    "explanation": "数据领地就像一个虚拟的仓库，模拟企业数据如何被创建和修改。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2611.14765"
-    ],
-    "matched_articles": [
-      {
-        "title": "SynthCorp: A Platform for Creating Benchmarks for Data Agents",
-        "link": "https://arxiv.org/abs/2611.14765",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 119,
-    "status": "hot"
-  },
-  {
-    "id": "simulation-log",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "simulation log",
-    "term_zh": "模拟日志",
-    "abbreviation": "",
-    "category": "AI工程",
-    "one_liner": "记录数据领地中所有操作的日志。",
-    "explanation": "模拟日志就是记录模拟过程中所有操作的数据记录。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2611.14765"
-    ],
-    "matched_articles": [
-      {
-        "title": "SynthCorp: A Platform for Creating Benchmarks for Data Agents",
-        "link": "https://arxiv.org/abs/2611.14765",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 120,
-    "status": "hot"
-  },
-  {
-    "id": "minimal-belief-set-mbs",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Minimal Belief Set (MBS)",
-    "term_zh": "最小信念集",
-    "abbreviation": "MBS",
-    "category": "AI概念",
-    "one_liner": "基于概率预测构建的最小状态子集，用于提高决策鲁棒性。",
-    "explanation": "最小信念集是用于提高决策稳定性的，基于概率预测的最小状态集合。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2611.14781"
-    ],
-    "matched_articles": [
-      {
-        "title": "Robust Task-Aware State Estimation from Pre-trained Perception",
-        "link": "https://arxiv.org/abs/2611.14781",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 121,
-    "status": "hot"
-  },
-  {
-    "id": "probability-ranked-valid-state-search-pravass",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Probability-Ranked Valid State Search (PRaVaSS)",
-    "term_zh": "概率排序有效状态搜索",
-    "abbreviation": "PRaVaSS",
-    "category": "AI技术",
-    "one_liner": "一种基于概率和任务约束构建最小信念集的算法。",
-    "explanation": "PRaVaSS是一种算法，通过分析概率和任务要求，找出最可能的状态。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2611.14781"
-    ],
-    "matched_articles": [
-      {
-        "title": "Robust Task-Aware State Estimation from Pre-trained Perception",
-        "link": "https://arxiv.org/abs/2611.14781",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 122,
-    "status": "hot"
-  },
-  {
-    "id": "proof-step-verification",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Proof-step verification",
-    "term_zh": "证明步骤验证",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "将求解器的答案重写为类型化步骤，并使用LLM进行验证或拒绝的过程。",
-    "explanation": "证明步骤验证，就是用大语言模型检查求解器答案对不对。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2611.14794"
-    ],
-    "matched_articles": [
-      {
-        "title": "When Is Proof-Step Verification Worth Its Cost? Operating Requirements of Certify-or-Decline Verification for Open-Weight Mathematical Reasoning",
-        "link": "https://arxiv.org/abs/2611.14794",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 123,
-    "status": "hot"
-  },
-  {
-    "id": "self-consistency-selector",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Self-consistency selector",
-    "term_zh": "自一致性选择器",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "通过输出标记匹配自我一致性来提高精度。",
-    "explanation": "自一致性选择器：通过匹配自身输出提高准确度，类似自我检查。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2611.14794"
-    ],
-    "matched_articles": [
-      {
-        "title": "When Is Proof-Step Verification Worth Its Cost? Operating Requirements of Certify-or-Decline Verification for Open-Weight Mathematical Reasoning",
-        "link": "https://arxiv.org/abs/2611.14794",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 124,
-    "status": "hot"
-  },
-  {
-    "id": "proof-validity",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Proof validity",
-    "term_zh": "证明有效性",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "证明链是否正确地表示了数学推理过程。",
-    "explanation": "证明有效性就是检查数学推理过程是否正确。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2611.14794"
-    ],
-    "matched_articles": [
-      {
-        "title": "When Is Proof-Step Verification Worth Its Cost? Operating Requirements of Certify-or-Decline Verification for Open-Weight Mathematical Reasoning",
-        "link": "https://arxiv.org/abs/2611.14794",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 125,
-    "status": "hot"
-  },
-  {
-    "id": "finite-sample-instability",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "finite-sample instability",
-    "term_zh": "有限样本不稳定性",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "在因果发现中，由于样本量有限导致因果结构估计不稳定的现象。",
-    "explanation": "样本少时，因果推断结果可能不准确，不稳定。",
-    "sources": [],
-    "source_urls": [],
-    "matched_articles": [],
-    "rank": 126,
-    "status": "hot"
-  },
-  {
-    "id": "calibrated-admission",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "calibrated admission",
-    "term_zh": "校准准入",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "在因果发现中，基于校准信息决定是否接受某个假设的过程。",
-    "explanation": "校准准入就像用尺子量一下，看这个想法是不是靠谱，再决定要不要接受它。",
-    "sources": [],
-    "source_urls": [],
-    "matched_articles": [],
-    "rank": 127,
-    "status": "hot"
-  },
-  {
-    "id": "answer-key-match-precision",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Answer-key match precision",
-    "term_zh": "答案匹配精度",
-    "abbreviation": "",
-    "category": "AI评测基准",
-    "one_liner": "验证器输出与答案关键匹配的准确率。",
-    "explanation": "答案匹配精度就是检查答案是否准确匹配的准确度。",
-    "sources": [],
-    "source_urls": [],
-    "matched_articles": [],
-    "rank": 128,
-    "status": "hot"
-  },
-  {
-    "id": "certification-chain",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Certification chain",
-    "term_zh": "认证链",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "由LLM验证的证明步骤序列。",
-    "explanation": "认证链就像一条链条，每一步都经过大模型的验证，确保信息的真实可靠。",
-    "sources": [],
-    "source_urls": [],
-    "matched_articles": [],
-    "rank": 129,
+    "rank": 104,
     "status": "hot"
   },
   {
@@ -3996,7 +3398,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 130,
+    "rank": 105,
     "status": "hot"
   },
   {
@@ -4022,7 +3424,33 @@
         "source": "量子位"
       }
     ],
-    "rank": 131,
+    "rank": 106,
+    "status": "hot"
+  },
+  {
+    "id": "artificial-analysis-intelligence-index",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Artificial Analysis Intelligence Index",
+    "term_zh": "人工分析智能指数",
+    "abbreviation": "AAI Index",
+    "category": "AI概念",
+    "one_liner": "用于评估模型在复杂任务上表现的人工分析智能指数。",
+    "explanation": "AAI指数是衡量AI模型复杂任务表现好坏的评分。",
+    "sources": [
+      "DeepMind Blog"
+    ],
+    "source_urls": [
+      "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
+    ],
+    "matched_articles": [
+      {
+        "title": "Introducing Gemini 4 Hydrogen",
+        "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+        "source": "DeepMind Blog"
+      }
+    ],
+    "rank": 107,
     "status": "hot"
   },
   {
@@ -4048,7 +3476,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 132,
+    "rank": 108,
     "status": "hot"
   },
   {
@@ -4064,7 +3492,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 133,
+    "rank": 109,
     "status": "hot"
   },
   {
@@ -4080,7 +3508,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 134,
+    "rank": 110,
     "status": "hot"
   },
   {
@@ -4096,7 +3524,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 135,
+    "rank": 111,
     "status": "hot"
   },
   {
@@ -4112,7 +3540,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 136,
+    "rank": 112,
     "status": "hot"
   },
   {
@@ -4128,7 +3556,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 137,
+    "rank": 113,
     "status": "hot"
   },
   {
@@ -4144,7 +3572,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 138,
+    "rank": 114,
     "status": "hot"
   },
   {
@@ -4170,7 +3598,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 139,
+    "rank": 115,
     "status": "hot"
   },
   {
@@ -4196,7 +3624,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 140,
+    "rank": 116,
     "status": "hot"
   },
   {
@@ -4222,7 +3650,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 141,
+    "rank": 117,
     "status": "hot"
   },
   {
@@ -4248,7 +3676,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 142,
+    "rank": 118,
     "status": "hot"
   },
   {
@@ -4274,7 +3702,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 143,
+    "rank": 119,
     "status": "hot"
   },
   {
@@ -4290,7 +3718,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 144,
+    "rank": 120,
     "status": "hot"
   },
   {
@@ -4306,7 +3734,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 145,
+    "rank": 121,
     "status": "hot"
   },
   {
@@ -4332,7 +3760,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 146,
+    "rank": 122,
     "status": "hot"
   },
   {
@@ -4358,7 +3786,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 147,
+    "rank": 123,
     "status": "hot"
   },
   {
@@ -4384,7 +3812,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 148,
+    "rank": 124,
     "status": "hot"
   },
   {
@@ -4410,7 +3838,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 149,
+    "rank": 125,
     "status": "hot"
   },
   {
@@ -4436,7 +3864,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 150,
+    "rank": 126,
     "status": "hot"
   },
   {
@@ -4462,7 +3890,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 151,
+    "rank": 127,
     "status": "hot"
   },
   {
@@ -4488,7 +3916,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 152,
+    "rank": 128,
     "status": "hot"
   },
   {
@@ -4504,7 +3932,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 153,
+    "rank": 129,
     "status": "hot"
   },
   {
@@ -4530,7 +3958,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 154,
+    "rank": 130,
     "status": "hot"
   },
   {
@@ -4556,7 +3984,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 155,
+    "rank": 131,
     "status": "hot"
   },
   {
@@ -4582,7 +4010,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 156,
+    "rank": 132,
     "status": "hot"
   },
   {
@@ -4608,7 +4036,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 157,
+    "rank": 133,
     "status": "hot"
   },
   {
@@ -4634,7 +4062,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 158,
+    "rank": 134,
     "status": "hot"
   },
   {
@@ -4660,7 +4088,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 159,
+    "rank": 135,
     "status": "hot"
   },
   {
@@ -4686,7 +4114,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 160,
+    "rank": 136,
     "status": "hot"
   },
   {
@@ -4712,7 +4140,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 161,
+    "rank": 137,
     "status": "hot"
   },
   {
@@ -4738,7 +4166,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 162,
+    "rank": 138,
     "status": "hot"
   },
   {
@@ -4754,7 +4182,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 163,
+    "rank": 139,
     "status": "hot"
   },
   {
@@ -4770,7 +4198,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 164,
+    "rank": 140,
     "status": "hot"
   },
   {
@@ -4786,7 +4214,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 165,
+    "rank": 141,
     "status": "hot"
   },
   {
@@ -4802,7 +4230,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 166,
+    "rank": 142,
     "status": "hot"
   },
   {
@@ -4818,7 +4246,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 167,
+    "rank": 143,
     "status": "hot"
   },
   {
@@ -4834,7 +4262,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 168,
+    "rank": 144,
     "status": "hot"
   },
   {
@@ -4860,7 +4288,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 169,
+    "rank": 145,
     "status": "hot"
   },
   {
@@ -4886,7 +4314,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 170,
+    "rank": 146,
     "status": "hot"
   },
   {
@@ -4912,7 +4340,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 171,
+    "rank": 147,
     "status": "hot"
   },
   {
@@ -4938,7 +4366,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 172,
+    "rank": 148,
     "status": "hot"
   },
   {
@@ -4964,7 +4392,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 173,
+    "rank": 149,
     "status": "hot"
   },
   {
@@ -4990,7 +4418,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 174,
+    "rank": 150,
     "status": "hot"
   },
   {
@@ -5016,7 +4444,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 175,
+    "rank": 151,
     "status": "hot"
   },
   {
@@ -5042,7 +4470,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 176,
+    "rank": 152,
     "status": "hot"
   },
   {
@@ -5068,7 +4496,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 177,
+    "rank": 153,
     "status": "hot"
   },
   {
@@ -5094,7 +4522,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 178,
+    "rank": 154,
     "status": "hot"
   },
   {
@@ -5120,7 +4548,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 179,
+    "rank": 155,
     "status": "hot"
   },
   {
@@ -5146,7 +4574,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 180,
+    "rank": 156,
     "status": "hot"
   },
   {
@@ -5172,7 +4600,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 181,
+    "rank": 157,
     "status": "hot"
   },
   {
@@ -5198,7 +4626,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 182,
+    "rank": 158,
     "status": "hot"
   },
   {
@@ -5224,7 +4652,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 183,
+    "rank": 159,
     "status": "hot"
   },
   {
@@ -5250,7 +4678,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 184,
+    "rank": 160,
     "status": "hot"
   },
   {
@@ -5276,7 +4704,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 185,
+    "rank": 161,
     "status": "hot"
   },
   {
@@ -5302,7 +4730,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 186,
+    "rank": 162,
     "status": "hot"
   },
   {
@@ -5328,7 +4756,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 187,
+    "rank": 163,
     "status": "hot"
   },
   {
@@ -5354,7 +4782,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 188,
+    "rank": 164,
     "status": "hot"
   },
   {
@@ -5380,7 +4808,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 189,
+    "rank": 165,
     "status": "hot"
   },
   {
@@ -5406,7 +4834,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 190,
+    "rank": 166,
     "status": "hot"
   },
   {
@@ -5432,7 +4860,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 191,
+    "rank": 167,
     "status": "hot"
   },
   {
@@ -5458,7 +4886,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 192,
+    "rank": 168,
     "status": "hot"
   },
   {
@@ -5484,7 +4912,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 193,
+    "rank": 169,
     "status": "hot"
   },
   {
@@ -5510,7 +4938,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 194,
+    "rank": 170,
     "status": "hot"
   },
   {
@@ -5536,7 +4964,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 195,
+    "rank": 171,
     "status": "hot"
   },
   {
@@ -5552,7 +4980,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 196,
+    "rank": 172,
     "status": "hot"
   },
   {
@@ -5568,7 +4996,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 197,
+    "rank": 173,
     "status": "hot"
   },
   {
@@ -5584,7 +5012,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 198,
+    "rank": 174,
     "status": "hot"
   },
   {
@@ -5600,7 +5028,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 199,
+    "rank": 175,
     "status": "hot"
   },
   {
@@ -5626,7 +5054,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 200,
+    "rank": 176,
     "status": "hot"
   },
   {
@@ -5652,7 +5080,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 201,
+    "rank": 177,
     "status": "hot"
   },
   {
@@ -5678,7 +5106,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 202,
+    "rank": 178,
     "status": "hot"
   },
   {
@@ -5704,7 +5132,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 203,
+    "rank": 179,
     "status": "hot"
   },
   {
@@ -5730,7 +5158,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 204,
+    "rank": 180,
     "status": "hot"
   },
   {
@@ -5756,7 +5184,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 205,
+    "rank": 181,
     "status": "hot"
   },
   {
@@ -5782,7 +5210,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 206,
+    "rank": 182,
     "status": "hot"
   },
   {
@@ -5808,7 +5236,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 207,
+    "rank": 183,
     "status": "hot"
   },
   {
@@ -5834,7 +5262,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 208,
+    "rank": 184,
     "status": "hot"
   },
   {
@@ -5860,7 +5288,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 209,
+    "rank": 185,
     "status": "hot"
   },
   {
@@ -5886,7 +5314,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 210,
+    "rank": 186,
     "status": "hot"
   },
   {
@@ -5912,7 +5340,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 211,
+    "rank": 187,
     "status": "hot"
   },
   {
@@ -5938,7 +5366,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 212,
+    "rank": 188,
     "status": "hot"
   },
   {
@@ -5964,7 +5392,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 213,
+    "rank": 189,
     "status": "hot"
   },
   {
@@ -5990,7 +5418,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 214,
+    "rank": 190,
     "status": "hot"
   },
   {
@@ -6016,7 +5444,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 215,
+    "rank": 191,
     "status": "hot"
   },
   {
@@ -6042,7 +5470,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 216,
+    "rank": 192,
     "status": "hot"
   },
   {
@@ -6068,7 +5496,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 217,
+    "rank": 193,
     "status": "hot"
   },
   {
@@ -6094,7 +5522,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 218,
+    "rank": 194,
     "status": "hot"
   },
   {
@@ -6120,7 +5548,7 @@
         "source": "arXiv CV"
       }
     ],
-    "rank": 219,
+    "rank": 195,
     "status": "hot"
   },
   {
@@ -6146,7 +5574,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 220,
+    "rank": 196,
     "status": "hot"
   },
   {
@@ -6172,7 +5600,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 221,
+    "rank": 197,
     "status": "hot"
   },
   {
@@ -6198,7 +5626,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 222,
+    "rank": 198,
     "status": "hot"
   },
   {
@@ -6224,7 +5652,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 223,
+    "rank": 199,
     "status": "hot"
   },
   {
@@ -6250,7 +5678,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 224,
+    "rank": 200,
     "status": "hot"
   },
   {
@@ -6276,7 +5704,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 225,
+    "rank": 201,
     "status": "hot"
   },
   {
@@ -6302,7 +5730,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 226,
+    "rank": 202,
     "status": "hot"
   },
   {
@@ -6328,7 +5756,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 227,
+    "rank": 203,
     "status": "hot"
   },
   {
@@ -6354,7 +5782,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 228,
+    "rank": 204,
     "status": "hot"
   },
   {
@@ -6380,7 +5808,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 229,
+    "rank": 205,
     "status": "hot"
   },
   {
@@ -6406,7 +5834,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 230,
+    "rank": 206,
     "status": "hot"
   },
   {
@@ -6432,7 +5860,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 231,
+    "rank": 207,
     "status": "hot"
   },
   {
@@ -6458,7 +5886,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 232,
+    "rank": 208,
     "status": "hot"
   },
   {
@@ -6484,7 +5912,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 233,
+    "rank": 209,
     "status": "hot"
   },
   {
@@ -6510,7 +5938,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 234,
+    "rank": 210,
     "status": "hot"
   },
   {
@@ -6536,7 +5964,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 235,
+    "rank": 211,
     "status": "hot"
   },
   {
@@ -6562,7 +5990,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 236,
+    "rank": 212,
     "status": "hot"
   },
   {
@@ -6588,7 +6016,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 237,
+    "rank": 213,
     "status": "hot"
   },
   {
@@ -6614,7 +6042,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 238,
+    "rank": 214,
     "status": "hot"
   },
   {
@@ -6640,7 +6068,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 239,
+    "rank": 215,
     "status": "hot"
   },
   {
@@ -6666,7 +6094,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 240,
+    "rank": 216,
     "status": "hot"
   },
   {
@@ -6692,7 +6120,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 241,
+    "rank": 217,
     "status": "hot"
   },
   {
@@ -6718,7 +6146,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 242,
+    "rank": 218,
     "status": "hot"
   },
   {
@@ -6744,7 +6172,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 243,
+    "rank": 219,
     "status": "hot"
   },
   {
@@ -6770,7 +6198,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 244,
+    "rank": 220,
     "status": "hot"
   },
   {
@@ -6796,7 +6224,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 245,
+    "rank": 221,
     "status": "hot"
   },
   {
@@ -6822,7 +6250,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 246,
+    "rank": 222,
     "status": "hot"
   },
   {
@@ -6848,7 +6276,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 247,
+    "rank": 223,
     "status": "hot"
   },
   {
@@ -6874,7 +6302,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 248,
+    "rank": 224,
     "status": "hot"
   },
   {
@@ -6900,7 +6328,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 249,
+    "rank": 225,
     "status": "hot"
   },
   {
@@ -6926,7 +6354,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 250,
+    "rank": 226,
     "status": "hot"
   },
   {
@@ -6952,7 +6380,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 251,
+    "rank": 227,
     "status": "hot"
   },
   {
@@ -6978,7 +6406,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 252,
+    "rank": 228,
     "status": "hot"
   },
   {
@@ -7004,7 +6432,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 253,
+    "rank": 229,
     "status": "hot"
   },
   {
@@ -7030,7 +6458,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 254,
+    "rank": 230,
     "status": "hot"
   },
   {
@@ -7056,7 +6484,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 255,
+    "rank": 231,
     "status": "hot"
   },
   {
@@ -7082,7 +6510,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 256,
+    "rank": 232,
     "status": "hot"
   },
   {
@@ -7108,7 +6536,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 257,
+    "rank": 233,
     "status": "hot"
   },
   {
@@ -7134,7 +6562,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 258,
+    "rank": 234,
     "status": "hot"
   },
   {
@@ -7160,7 +6588,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 259,
+    "rank": 235,
     "status": "hot"
   },
   {
@@ -7186,7 +6614,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 260,
+    "rank": 236,
     "status": "hot"
   },
   {
@@ -7212,7 +6640,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 261,
+    "rank": 237,
     "status": "hot"
   },
   {
@@ -7238,7 +6666,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 262,
+    "rank": 238,
     "status": "hot"
   },
   {
@@ -7264,7 +6692,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 263,
+    "rank": 239,
     "status": "hot"
   },
   {
@@ -7290,7 +6718,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 264,
+    "rank": 240,
     "status": "hot"
   },
   {
@@ -7316,7 +6744,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 265,
+    "rank": 241,
     "status": "hot"
   },
   {
@@ -7342,7 +6770,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 266,
+    "rank": 242,
     "status": "hot"
   },
   {
@@ -7368,7 +6796,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 267,
+    "rank": 243,
     "status": "hot"
   },
   {
@@ -7394,7 +6822,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 268,
+    "rank": 244,
     "status": "hot"
   },
   {
@@ -7420,7 +6848,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 269,
+    "rank": 245,
     "status": "hot"
   },
   {
@@ -7446,7 +6874,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 270,
+    "rank": 246,
     "status": "hot"
   },
   {
@@ -7472,7 +6900,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 271,
+    "rank": 247,
     "status": "hot"
   },
   {
@@ -7498,7 +6926,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 272,
+    "rank": 248,
     "status": "hot"
   },
   {
@@ -7524,7 +6952,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 273,
+    "rank": 249,
     "status": "hot"
   },
   {
@@ -7550,7 +6978,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 274,
+    "rank": 250,
     "status": "hot"
   },
   {
@@ -7576,7 +7004,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 275,
+    "rank": 251,
     "status": "hot"
   },
   {
@@ -7592,7 +7020,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 276,
+    "rank": 252,
     "status": "hot"
   },
   {
@@ -7608,7 +7036,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 277,
+    "rank": 253,
     "status": "hot"
   },
   {
@@ -7624,7 +7052,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 278,
+    "rank": 254,
     "status": "hot"
   },
   {
@@ -7640,7 +7068,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 279,
+    "rank": 255,
     "status": "hot"
   },
   {
@@ -7666,7 +7094,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 280,
+    "rank": 256,
     "status": "hot"
   },
   {
@@ -7692,7 +7120,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 281,
+    "rank": 257,
     "status": "hot"
   },
   {
@@ -7718,7 +7146,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 282,
+    "rank": 258,
     "status": "hot"
   },
   {
@@ -7744,7 +7172,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 283,
+    "rank": 259,
     "status": "hot"
   },
   {
@@ -7760,7 +7188,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 284,
+    "rank": 260,
     "status": "hot"
   },
   {
@@ -7776,7 +7204,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 285,
+    "rank": 261,
     "status": "hot"
   },
   {
@@ -7792,7 +7220,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 286,
+    "rank": 262,
     "status": "hot"
   },
   {
@@ -7808,7 +7236,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 287,
+    "rank": 263,
     "status": "hot"
   },
   {
@@ -7824,7 +7252,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 288,
+    "rank": 264,
     "status": "hot"
   },
   {
@@ -7840,7 +7268,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 289,
+    "rank": 265,
     "status": "hot"
   },
   {
@@ -7866,7 +7294,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 290,
+    "rank": 266,
     "status": "hot"
   },
   {
@@ -7892,7 +7320,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 291,
+    "rank": 267,
     "status": "hot"
   },
   {
@@ -7918,7 +7346,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 292,
+    "rank": 268,
     "status": "hot"
   },
   {
@@ -7944,7 +7372,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 293,
+    "rank": 269,
     "status": "hot"
   },
   {
@@ -7970,7 +7398,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 294,
+    "rank": 270,
     "status": "hot"
   },
   {
@@ -7996,7 +7424,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 295,
+    "rank": 271,
     "status": "hot"
   },
   {
@@ -8022,7 +7450,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 296,
+    "rank": 272,
     "status": "hot"
   },
   {
@@ -8048,7 +7476,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 297,
+    "rank": 273,
     "status": "hot"
   },
   {
@@ -8074,7 +7502,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 298,
+    "rank": 274,
     "status": "hot"
   },
   {
@@ -8100,7 +7528,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 299,
+    "rank": 275,
     "status": "hot"
   },
   {
@@ -8126,7 +7554,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 300,
+    "rank": 276,
     "status": "hot"
   },
   {
@@ -8152,7 +7580,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 301,
+    "rank": 277,
     "status": "hot"
   },
   {
@@ -8178,7 +7606,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 302,
+    "rank": 278,
     "status": "hot"
   },
   {
@@ -8204,7 +7632,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 303,
+    "rank": 279,
     "status": "hot"
   },
   {
@@ -8230,7 +7658,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 304,
+    "rank": 280,
     "status": "hot"
   },
   {
@@ -8256,7 +7684,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 305,
+    "rank": 281,
     "status": "hot"
   },
   {
@@ -8282,7 +7710,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 306,
+    "rank": 282,
     "status": "hot"
   },
   {
@@ -8308,7 +7736,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 307,
+    "rank": 283,
     "status": "hot"
   },
   {
@@ -8334,7 +7762,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 308,
+    "rank": 284,
     "status": "hot"
   },
   {
@@ -8360,7 +7788,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 309,
+    "rank": 285,
     "status": "hot"
   },
   {
@@ -8386,7 +7814,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 310,
+    "rank": 286,
     "status": "hot"
   },
   {
@@ -8412,7 +7840,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 311,
+    "rank": 287,
     "status": "hot"
   },
   {
@@ -8438,7 +7866,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 312,
+    "rank": 288,
     "status": "hot"
   },
   {
@@ -8464,7 +7892,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 313,
+    "rank": 289,
     "status": "hot"
   },
   {
@@ -8490,7 +7918,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 314,
+    "rank": 290,
     "status": "hot"
   },
   {
@@ -8516,7 +7944,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 315,
+    "rank": 291,
     "status": "hot"
   },
   {
@@ -8542,7 +7970,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 316,
+    "rank": 292,
     "status": "hot"
   },
   {
@@ -8568,7 +7996,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 317,
+    "rank": 293,
     "status": "hot"
   },
   {
@@ -8594,7 +8022,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 318,
+    "rank": 294,
     "status": "hot"
   },
   {
@@ -8620,7 +8048,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 319,
+    "rank": 295,
     "status": "hot"
   },
   {
@@ -8646,7 +8074,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 320,
+    "rank": 296,
     "status": "hot"
   },
   {
@@ -8672,7 +8100,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 321,
+    "rank": 297,
     "status": "hot"
   },
   {
@@ -8698,7 +8126,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 322,
+    "rank": 298,
     "status": "hot"
   },
   {
@@ -8724,7 +8152,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 323,
+    "rank": 299,
     "status": "hot"
   },
   {
@@ -8740,7 +8168,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 324,
+    "rank": 300,
     "status": "hot"
   },
   {
@@ -8756,7 +8184,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 325,
+    "rank": 301,
     "status": "hot"
   },
   {
@@ -8782,7 +8210,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 326,
+    "rank": 302,
     "status": "hot"
   },
   {
@@ -8808,7 +8236,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 327,
+    "rank": 303,
     "status": "hot"
   },
   {
@@ -8834,7 +8262,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 328,
+    "rank": 304,
     "status": "hot"
   },
   {
@@ -8860,7 +8288,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 329,
+    "rank": 305,
     "status": "hot"
   },
   {
@@ -8886,7 +8314,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 330,
+    "rank": 306,
     "status": "hot"
   },
   {
@@ -8912,7 +8340,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 331,
+    "rank": 307,
     "status": "hot"
   },
   {
@@ -8938,7 +8366,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 332,
+    "rank": 308,
     "status": "hot"
   },
   {
@@ -8964,7 +8392,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 333,
+    "rank": 309,
     "status": "hot"
   },
   {
@@ -8990,7 +8418,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 334,
+    "rank": 310,
     "status": "hot"
   },
   {
@@ -9016,7 +8444,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 335,
+    "rank": 311,
     "status": "hot"
   },
   {
@@ -9042,7 +8470,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 336,
+    "rank": 312,
     "status": "hot"
   },
   {
@@ -9068,7 +8496,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 337,
+    "rank": 313,
     "status": "hot"
   },
   {
@@ -9094,7 +8522,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 338,
+    "rank": 314,
     "status": "hot"
   },
   {
@@ -9120,7 +8548,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 339,
+    "rank": 315,
     "status": "hot"
   },
   {
@@ -9146,7 +8574,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 340,
+    "rank": 316,
     "status": "hot"
   },
   {
@@ -9172,7 +8600,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 341,
+    "rank": 317,
     "status": "hot"
   },
   {
@@ -9198,7 +8626,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 342,
+    "rank": 318,
     "status": "hot"
   },
   {
@@ -9224,7 +8652,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 343,
+    "rank": 319,
     "status": "hot"
   },
   {
@@ -9250,7 +8678,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 344,
+    "rank": 320,
     "status": "hot"
   },
   {
@@ -9276,7 +8704,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 345,
+    "rank": 321,
     "status": "hot"
   },
   {
@@ -9302,7 +8730,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 346,
+    "rank": 322,
     "status": "hot"
   },
   {
@@ -9328,7 +8756,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 347,
+    "rank": 323,
     "status": "hot"
   },
   {
@@ -9354,7 +8782,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 348,
+    "rank": 324,
     "status": "hot"
   },
   {
@@ -9380,7 +8808,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 349,
+    "rank": 325,
     "status": "hot"
   },
   {
@@ -9406,7 +8834,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 350,
+    "rank": 326,
     "status": "hot"
   },
   {
@@ -9432,7 +8860,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 351,
+    "rank": 327,
     "status": "hot"
   },
   {
@@ -9458,7 +8886,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 352,
+    "rank": 328,
     "status": "hot"
   },
   {
@@ -9484,7 +8912,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 353,
+    "rank": 329,
     "status": "hot"
   },
   {
@@ -9510,7 +8938,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 354,
+    "rank": 330,
     "status": "hot"
   },
   {
@@ -9536,7 +8964,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 355,
+    "rank": 331,
     "status": "hot"
   },
   {
@@ -9552,7 +8980,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 356,
+    "rank": 332,
     "status": "hot"
   },
   {
@@ -9578,7 +9006,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 357,
+    "rank": 333,
     "status": "hot"
   },
   {
@@ -9604,7 +9032,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 358,
+    "rank": 334,
     "status": "hot"
   },
   {
@@ -9630,7 +9058,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 359,
+    "rank": 335,
     "status": "hot"
   },
   {
@@ -9656,7 +9084,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 360,
+    "rank": 336,
     "status": "hot"
   },
   {
@@ -9682,7 +9110,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 361,
+    "rank": 337,
     "status": "hot"
   },
   {
@@ -9708,7 +9136,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 362,
+    "rank": 338,
     "status": "hot"
   },
   {
@@ -9734,7 +9162,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 363,
+    "rank": 339,
     "status": "hot"
   },
   {
@@ -9760,7 +9188,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 364,
+    "rank": 340,
     "status": "hot"
   },
   {
@@ -9786,7 +9214,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 365,
+    "rank": 341,
     "status": "hot"
   },
   {
@@ -9812,7 +9240,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 366,
+    "rank": 342,
     "status": "hot"
   },
   {
@@ -9838,7 +9266,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 367,
+    "rank": 343,
     "status": "hot"
   },
   {
@@ -9864,7 +9292,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 368,
+    "rank": 344,
     "status": "hot"
   },
   {
@@ -9890,7 +9318,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 369,
+    "rank": 345,
     "status": "hot"
   },
   {
@@ -9916,7 +9344,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 370,
+    "rank": 346,
     "status": "hot"
   },
   {
@@ -9942,7 +9370,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 371,
+    "rank": 347,
     "status": "hot"
   },
   {
@@ -9968,7 +9396,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 372,
+    "rank": 348,
     "status": "hot"
   },
   {
@@ -9994,7 +9422,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 373,
+    "rank": 349,
     "status": "hot"
   },
   {
@@ -10020,7 +9448,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 374,
+    "rank": 350,
     "status": "hot"
   },
   {
@@ -10046,7 +9474,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 375,
+    "rank": 351,
     "status": "hot"
   },
   {
@@ -10072,7 +9500,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 376,
+    "rank": 352,
     "status": "hot"
   },
   {
@@ -10098,7 +9526,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 377,
+    "rank": 353,
     "status": "hot"
   },
   {
@@ -10124,7 +9552,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 378,
+    "rank": 354,
     "status": "hot"
   },
   {
@@ -10150,7 +9578,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 379,
+    "rank": 355,
     "status": "hot"
   },
   {
@@ -10176,7 +9604,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 380,
+    "rank": 356,
     "status": "hot"
   },
   {
@@ -10202,7 +9630,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 381,
+    "rank": 357,
     "status": "hot"
   },
   {
@@ -10228,7 +9656,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 382,
+    "rank": 358,
     "status": "hot"
   },
   {
@@ -10254,7 +9682,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 383,
+    "rank": 359,
     "status": "hot"
   },
   {
@@ -10280,7 +9708,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 384,
+    "rank": 360,
     "status": "hot"
   },
   {
@@ -10306,7 +9734,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 385,
+    "rank": 361,
     "status": "hot"
   },
   {
@@ -10332,7 +9760,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 386,
+    "rank": 362,
     "status": "hot"
   },
   {
@@ -10358,7 +9786,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 387,
+    "rank": 363,
     "status": "hot"
   },
   {
@@ -10384,7 +9812,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 388,
+    "rank": 364,
     "status": "hot"
   },
   {
@@ -10410,7 +9838,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 389,
+    "rank": 365,
     "status": "hot"
   },
   {
@@ -10436,7 +9864,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 390,
+    "rank": 366,
     "status": "hot"
   },
   {
@@ -10462,7 +9890,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 391,
+    "rank": 367,
     "status": "hot"
   },
   {
@@ -10488,7 +9916,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 392,
+    "rank": 368,
     "status": "hot"
   },
   {
@@ -10514,7 +9942,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 393,
+    "rank": 369,
     "status": "hot"
   },
   {
@@ -10540,7 +9968,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 394,
+    "rank": 370,
     "status": "hot"
   },
   {
@@ -10566,7 +9994,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 395,
+    "rank": 371,
     "status": "hot"
   },
   {
@@ -10592,7 +10020,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 396,
+    "rank": 372,
     "status": "hot"
   },
   {
@@ -10618,7 +10046,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 397,
+    "rank": 373,
     "status": "hot"
   },
   {
@@ -10644,7 +10072,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 398,
+    "rank": 374,
     "status": "hot"
   },
   {
@@ -10670,7 +10098,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 399,
+    "rank": 375,
     "status": "hot"
   },
   {
@@ -10696,7 +10124,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 400,
+    "rank": 376,
     "status": "hot"
   },
   {
@@ -10722,7 +10150,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 401,
+    "rank": 377,
     "status": "hot"
   },
   {
@@ -10748,7 +10176,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 402,
+    "rank": 378,
     "status": "hot"
   },
   {
@@ -10774,7 +10202,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 403,
+    "rank": 379,
     "status": "hot"
   },
   {
@@ -10800,7 +10228,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 404,
+    "rank": 380,
     "status": "hot"
   },
   {
@@ -10826,7 +10254,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 405,
+    "rank": 381,
     "status": "hot"
   },
   {
@@ -10852,7 +10280,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 406,
+    "rank": 382,
     "status": "hot"
   },
   {
@@ -10878,7 +10306,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 407,
+    "rank": 383,
     "status": "hot"
   },
   {
@@ -10904,7 +10332,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 408,
+    "rank": 384,
     "status": "hot"
   },
   {
@@ -10930,7 +10358,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 409,
+    "rank": 385,
     "status": "hot"
   },
   {
@@ -10956,7 +10384,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 410,
+    "rank": 386,
     "status": "hot"
   },
   {
@@ -10972,7 +10400,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 411,
+    "rank": 387,
     "status": "hot"
   },
   {
@@ -10988,7 +10416,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 412,
+    "rank": 388,
     "status": "hot"
   },
   {
@@ -11004,7 +10432,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 413,
+    "rank": 389,
     "status": "hot"
   },
   {
@@ -11020,7 +10448,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 414,
+    "rank": 390,
     "status": "hot"
   },
   {
@@ -11046,7 +10474,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 415,
+    "rank": 391,
     "status": "hot"
   },
   {
@@ -11072,7 +10500,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 416,
+    "rank": 392,
     "status": "hot"
   },
   {
@@ -11098,7 +10526,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 417,
+    "rank": 393,
     "status": "hot"
   },
   {
@@ -11124,7 +10552,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 418,
+    "rank": 394,
     "status": "hot"
   },
   {
@@ -11150,7 +10578,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 419,
+    "rank": 395,
     "status": "hot"
   },
   {
@@ -11166,7 +10594,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 420,
+    "rank": 396,
     "status": "hot"
   },
   {
@@ -11182,7 +10610,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 421,
+    "rank": 397,
     "status": "hot"
   },
   {
@@ -11208,7 +10636,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 422,
+    "rank": 398,
     "status": "hot"
   },
   {
@@ -11234,7 +10662,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 423,
+    "rank": 399,
     "status": "hot"
   },
   {
@@ -11260,7 +10688,475 @@
         "source": "量子位"
       }
     ],
-    "rank": 424,
+    "rank": 400,
+    "status": "hot"
+  },
+  {
+    "id": "robodojo",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "RoboDojo",
+    "term_zh": "双臂机器人仿真操作基准",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "RoboDojo是训练机器人模仿人类操作的技术，让机器人像人一样学习物理世界。",
+    "sources": [
+      "量子位"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/516713.html"
+    ],
+    "matched_articles": [
+      {
+        "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+        "link": "https://www.qbitai.com/2026/12/516713.html",
+        "source": "量子位"
+      }
+    ],
+    "rank": 401,
+    "status": "hot"
+  },
+  {
+    "id": "sop",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "SOP",
+    "term_zh": "标准作业流程",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "SOP就是一套规范的工作步骤，让机器人像人一样按步骤做事。",
+    "sources": [
+      "量子位"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/516713.html"
+    ],
+    "matched_articles": [
+      {
+        "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+        "link": "https://www.qbitai.com/2026/12/516713.html",
+        "source": "量子位"
+      }
+    ],
+    "rank": 402,
+    "status": "hot"
+  },
+  {
+    "id": "construct-alignment",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Construct Alignment",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "Construct Alignment是让语言模型更好地理解人类意图的技术。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17769"
+    ],
+    "matched_articles": [
+      {
+        "title": "CALM: Construct Alignment in Language Models",
+        "link": "https://arxiv.org/abs/2612.17769",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 403,
+    "status": "hot"
+  },
+  {
+    "id": "deployment-pattern-maturity-model",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Deployment Pattern Maturity Model",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "部署模式成熟度模型，是评估企业大型语言模型系统部署成熟度的工具。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17804"
+    ],
+    "matched_articles": [
+      {
+        "title": "From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems",
+        "link": "https://arxiv.org/abs/2612.17804",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 404,
+    "status": "hot"
+  },
+  {
+    "id": "vision-agents",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Vision Agents",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "Vision Agents：一种能自主决策、执行任务的视觉智能体。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17843"
+    ],
+    "matched_articles": [
+      {
+        "title": "Policy-Governed Progressive Autonomy for Vision Agents",
+        "link": "https://arxiv.org/abs/2612.17843",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 405,
+    "status": "hot"
+  },
+  {
+    "id": "tool-calling-language-models",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Tool-Calling Language Models",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "工具调用语言模型：AI模型能像使用工具一样，根据指令完成任务。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17897"
+    ],
+    "matched_articles": [
+      {
+        "title": "When Local Progress Misleads: Reachability Judgment and Premature Completion in Tool-Calling Language Models",
+        "link": "https://arxiv.org/abs/2612.17897",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 406,
+    "status": "hot"
+  },
+  {
+    "id": "latent-diffusion-model",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Latent Diffusion Model",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "潜扩散模型是一种能高效压缩3D分子结构的AI模型。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17576"
+    ],
+    "matched_articles": [
+      {
+        "title": "Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures",
+        "link": "https://arxiv.org/abs/2612.17576",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 407,
+    "status": "hot"
+  },
+  {
+    "id": "diffusion-transformer",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Diffusion Transformer",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "Diffusion Transformer是一种轻量级的AI模型，能高效压缩3D分子结构。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17576"
+    ],
+    "matched_articles": [
+      {
+        "title": "Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures",
+        "link": "https://arxiv.org/abs/2612.17576",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 408,
+    "status": "hot"
+  },
+  {
+    "id": "symbolic-agent",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Symbolic Agent",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "符号智能体：一种结合符号推理和神经网络的智能体，用于处理大规模数据分析。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17584"
+    ],
+    "matched_articles": [
+      {
+        "title": "LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces",
+        "link": "https://arxiv.org/abs/2612.17584",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 409,
+    "status": "hot"
+  },
+  {
+    "id": "convolutional-neural-networks",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Convolutional Neural Networks",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "卷积神经网络：一种能像人脑一样识别图像和视频的智能算法。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17617"
+    ],
+    "matched_articles": [
+      {
+        "title": "Neural Networks for the Representation of Physical Systems: What Do They Learn?",
+        "link": "https://arxiv.org/abs/2612.17617",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 410,
+    "status": "hot"
+  },
+  {
+    "id": "multistage-stochastic-neural-networks",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Multistage Stochastic Neural Networks",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "多阶段随机神经网络，就像一个能预测未来变化的智能大脑。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17666"
+    ],
+    "matched_articles": [
+      {
+        "title": "A Neural Network-based Framework for Non-convex Multistage Stochastic Optimization",
+        "link": "https://arxiv.org/abs/2612.17666",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 411,
+    "status": "hot"
+  },
+  {
+    "id": "not-architecture",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Not Architecture",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "Not Architecture指的是在虚拟筛选中，不是架构本身，而是性能和决策驱动结论。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17675"
+    ],
+    "matched_articles": [
+      {
+        "title": "From Performance to Decision: Evaluation, Not Architecture, Drives Virtual-Screening Conclusions",
+        "link": "https://arxiv.org/abs/2612.17675",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 412,
+    "status": "hot"
+  },
+  {
+    "id": "large-multimodal-models",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Large Multimodal Models",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "大型多模态模型：能处理多种类型数据的超级智能模型。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17696"
+    ],
+    "matched_articles": [
+      {
+        "title": "P4Ms: Privacy Measurements for Multistage and Multimodal Models",
+        "link": "https://arxiv.org/abs/2612.17696",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 413,
+    "status": "hot"
+  },
+  {
+    "id": "controlled-koopman-models",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Controlled Koopman Models",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "可控Koopman模型：通过控制变量，分析系统动态变化，预测未来状态。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17788"
+    ],
+    "matched_articles": [
+      {
+        "title": "Recovering Variable-Level Sensitivities in Controlled Koopman Models",
+        "link": "https://arxiv.org/abs/2612.17788",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 414,
+    "status": "hot"
+  },
+  {
+    "id": "agentic-retrieval",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Agentic Retrieval",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "Agentic Retrieval是一种智能推荐技术，能像人一样思考，为用户推荐合适的药物。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17860"
+    ],
+    "matched_articles": [
+      {
+        "title": "CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation",
+        "link": "https://arxiv.org/abs/2612.17860",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 415,
+    "status": "hot"
+  },
+  {
+    "id": "black-box-model",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Black-Box Model",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "黑盒模型：一种神秘的AI模型，就像一个黑箱子，我们不知道它内部如何工作，但能根据输入给出输出。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17933"
+    ],
+    "matched_articles": [
+      {
+        "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
+        "link": "https://arxiv.org/abs/2612.17933",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 416,
+    "status": "hot"
+  },
+  {
+    "id": "thinking-model",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Thinking Model",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "“将复杂模型简化成思考模型，就像把复杂的大脑简化成思考机器。”",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17933"
+    ],
+    "matched_articles": [
+      {
+        "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
+        "link": "https://arxiv.org/abs/2612.17933",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 417,
+    "status": "hot"
+  },
+  {
+    "id": "self-distillation",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Self-Distillation",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "Self-Distillation：一种AI技术，通过模型自身训练，提高模型性能，就像自己教自己一样。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17933"
+    ],
+    "matched_articles": [
+      {
+        "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
+        "link": "https://arxiv.org/abs/2612.17933",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 418,
     "status": "hot"
   }
 ]

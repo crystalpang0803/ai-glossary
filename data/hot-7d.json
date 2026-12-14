@@ -42,6 +42,48 @@
     "status": "hot"
   },
   {
+    "id": "agentic",
+    "appear_count": 11,
+    "days": 1,
+    "term_en": "Agentic",
+    "term_zh": "智能体",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "智能体：像人一样能自主行动的电脑程序，能自己做出决策。",
+    "sources": [
+      "arXiv AI",
+      "arXiv LG",
+      "量子位"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17405",
+      "https://arxiv.org/abs/2612.17741",
+      "https://arxiv.org/abs/2612.17965",
+      "https://arxiv.org/abs/2612.17584",
+      "https://arxiv.org/abs/2612.17821"
+    ],
+    "matched_articles": [
+      {
+        "title": "LLMs as Automated Trading Strategy Generators",
+        "link": "https://arxiv.org/abs/2612.17405",
+        "source": "arXiv AI"
+      },
+      {
+        "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+        "link": "https://arxiv.org/abs/2612.17741",
+        "source": "arXiv AI"
+      },
+      {
+        "title": "Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation",
+        "link": "https://arxiv.org/abs/2612.17965",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 2,
+    "status": "hot"
+  },
+  {
     "id": "software",
     "appear_count": 9,
     "days": 1,
@@ -81,7 +123,7 @@
         "source": "arXiv LG"
       }
     ],
-    "rank": 2,
+    "rank": 3,
     "status": "hot"
   },
   {
@@ -124,7 +166,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 3,
+    "rank": 4,
     "status": "hot"
   },
   {
@@ -166,7 +208,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 4,
+    "rank": 5,
     "status": "hot"
   },
   {
@@ -206,7 +248,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 5,
+    "rank": 6,
     "status": "hot"
   },
   {
@@ -239,7 +281,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 6,
+    "rank": 7,
     "status": "hot"
   },
   {
@@ -272,7 +314,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 7,
+    "rank": 8,
     "status": "hot"
   },
   {
@@ -305,7 +347,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 8,
+    "rank": 9,
     "status": "hot"
   },
   {
@@ -338,7 +380,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 9,
+    "rank": 10,
     "status": "hot"
   },
   {
@@ -371,7 +413,65 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 10,
+    "rank": 11,
+    "status": "hot"
+  },
+  {
+    "id": "decision-models",
+    "appear_count": 3,
+    "days": 2,
+    "term_en": "Decision Models",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "决策模型：一种帮助计算机做决定的算法，就像电脑的“大脑”。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17661"
+    ],
+    "matched_articles": [
+      {
+        "title": "Label-Free Corrections for Embedding Routers and Decision Models",
+        "link": "https://arxiv.org/abs/2612.17661",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 12,
+    "status": "hot"
+  },
+  {
+    "id": "small-language-models",
+    "appear_count": 3,
+    "days": 2,
+    "term_en": "Small Language Models",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "小型语言模型：用较少资源训练的语言模型，能高效处理复杂任务。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17576",
+      "https://arxiv.org/abs/2612.17860"
+    ],
+    "matched_articles": [
+      {
+        "title": "Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures",
+        "link": "https://arxiv.org/abs/2612.17576",
+        "source": "arXiv LG"
+      },
+      {
+        "title": "CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation",
+        "link": "https://arxiv.org/abs/2612.17860",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 13,
     "status": "hot"
   },
   {
@@ -404,7 +504,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 11,
+    "rank": 14,
     "status": "hot"
   },
   {
@@ -436,39 +536,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 12,
-    "status": "hot"
-  },
-  {
-    "id": "decision-models",
-    "appear_count": 2,
-    "days": 1,
-    "term_en": "Decision Models",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "决策模型：用于判断和选择的数学模型，能帮助计算机做出决策。",
-    "sources": [
-      "arXiv AI",
-      "arXiv CL"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.11745"
-    ],
-    "matched_articles": [
-      {
-        "title": "Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization",
-        "link": "https://arxiv.org/abs/2612.11745",
-        "source": "arXiv AI"
-      },
-      {
-        "title": "Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization",
-        "link": "https://arxiv.org/abs/2612.11745",
-        "source": "arXiv CL"
-      }
-    ],
-    "rank": 13,
+    "rank": 15,
     "status": "hot"
   },
   {
@@ -500,7 +568,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 14,
+    "rank": 16,
     "status": "hot"
   },
   {
@@ -532,7 +600,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 15,
+    "rank": 17,
     "status": "hot"
   },
   {
@@ -565,7 +633,7 @@
         "source": "arXiv LG"
       }
     ],
-    "rank": 16,
+    "rank": 18,
     "status": "hot"
   },
   {
@@ -598,7 +666,7 @@
         "source": "arXiv LG"
       }
     ],
-    "rank": 17,
+    "rank": 19,
     "status": "hot"
   },
   {
@@ -630,7 +698,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 18,
+    "rank": 20,
     "status": "hot"
   },
   {
@@ -662,7 +730,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 19,
+    "rank": 21,
     "status": "hot"
   },
   {
@@ -694,7 +762,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 20,
+    "rank": 22,
     "status": "hot"
   },
   {
@@ -726,81 +794,36 @@
         "source": "量子位"
       }
     ],
-    "rank": 21,
-    "status": "hot"
-  },
-  {
-    "id": "binary-constant-weight-codes",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Binary Constant-Weight Codes",
-    "term_zh": "二进制定重码",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "在通信领域，满足特定长度、1的数量和位置差异要求的二进制码字集合。",
-    "explanation": "二进制定重码是通信中一种特定结构的二进制编码，用于信息传输。",
-    "sources": [
-      "量子位"
-    ],
-    "source_urls": [
-      "https://www.qbitai.com/2026/12/515687.html"
-    ],
-    "matched_articles": [
-      {
-        "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
-        "link": "https://www.qbitai.com/2026/12/515687.html",
-        "source": "量子位"
-      }
-    ],
-    "rank": 22,
-    "status": "hot"
-  },
-  {
-    "id": "pace-progressive-adaptive-cognitive-expansion",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "PACE (Progressive Adaptive Cognitive Expansion)",
-    "term_zh": "PACE训练范式",
-    "abbreviation": "PACE",
-    "category": "AI技术",
-    "one_liner": "一种渐进式自适应认知扩展的训练方法，允许模型在训练过程中动态扩展规模。",
-    "explanation": "PACE是一种让AI模型在训练时能自动变大、变聪明的训练方法，让小公司也能玩转大模型。",
-    "sources": [
-      "量子位"
-    ],
-    "source_urls": [
-      "https://www.qbitai.com/2026/12/515669.html"
-    ],
-    "matched_articles": [
-      {
-        "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
-        "link": "https://www.qbitai.com/2026/12/515669.html",
-        "source": "量子位"
-      }
-    ],
     "rank": 23,
     "status": "hot"
   },
   {
-    "id": "infigrow",
-    "appear_count": 1,
+    "id": "moe",
+    "appear_count": 2,
     "days": 1,
-    "term_en": "InfiGrow",
-    "term_zh": "InfiGrow",
+    "term_en": "MoE",
+    "term_zh": "混合专家",
     "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "InfiX-V1模型中使用的工具，用于实现PACE训练范式的动态模型扩展。",
-    "explanation": "InfiGrow是一种AI工具，能让模型像树一样不断生长，让小公司也能玩转大模型。",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "MoE（混合专家）是一种AI技术，能同时处理多个任务，但注意力分配可能导致部分专家“失声”，影响性能。",
     "sources": [
+      "arXiv LG",
       "量子位"
     ],
     "source_urls": [
-      "https://www.qbitai.com/2026/12/515669.html"
+      "https://arxiv.org/abs/2612.17604",
+      "https://www.qbitai.com/2026/12/516705.html"
     ],
     "matched_articles": [
       {
-        "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
-        "link": "https://www.qbitai.com/2026/12/515669.html",
+        "title": "Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss",
+        "link": "https://arxiv.org/abs/2612.17604",
+        "source": "arXiv LG"
+      },
+      {
+        "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+        "link": "https://www.qbitai.com/2026/12/516705.html",
         "source": "量子位"
       }
     ],
@@ -808,227 +831,36 @@
     "status": "hot"
   },
   {
-    "id": "looped-model",
-    "appear_count": 1,
+    "id": "multimodal-models",
+    "appear_count": 2,
     "days": 1,
-    "term_en": "Looped Model",
-    "term_zh": "回环模型",
-    "abbreviation": "Looped",
-    "category": "AI技术",
-    "one_liner": "一种神经网络架构，通过在深度方向上反复应用共享参数的block来增加计算深度。",
-    "explanation": "回环模型就像一个可以反复利用相同工具的机器，让计算更深入。",
+    "term_en": "Multimodal Models",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "多模态模型：能处理多种类型数据（如文本、图片）的AI模型。",
     "sources": [
-      "量子位"
+      "arXiv AI",
+      "arXiv LG"
     ],
     "source_urls": [
-      "https://www.qbitai.com/2026/12/515661.html"
+      "https://arxiv.org/abs/2612.17797",
+      "https://arxiv.org/abs/2612.17696"
     ],
     "matched_articles": [
       {
-        "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
-        "link": "https://www.qbitai.com/2026/12/515661.html",
-        "source": "量子位"
+        "title": "IIT Patna at \"ICMI 2026 Grand Challenge on Cross-Cultural Misogynistic Meme Detection (CC-MMD)\"",
+        "link": "https://arxiv.org/abs/2612.17797",
+        "source": "arXiv AI"
+      },
+      {
+        "title": "P4Ms: Privacy Measurements for Multistage and Multimodal Models",
+        "link": "https://arxiv.org/abs/2612.17696",
+        "source": "arXiv LG"
       }
     ],
     "rank": 25,
-    "status": "hot"
-  },
-  {
-    "id": "loopbench",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "LoopBench",
-    "term_zh": "LoopBench",
-    "abbreviation": "",
-    "category": "AI工程",
-    "one_liner": "面向回环模型的公开基准，用于评估和比较不同回环模型的表现。",
-    "explanation": "LoopBench是一个测试回环模型表现的工具，像比拼不同手机一样，看哪个模型更厉害。",
-    "sources": [
-      "量子位"
-    ],
-    "source_urls": [
-      "https://www.qbitai.com/2026/12/515661.html"
-    ],
-    "matched_articles": [
-      {
-        "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
-        "link": "https://www.qbitai.com/2026/12/515661.html",
-        "source": "量子位"
-      }
-    ],
-    "rank": 26,
-    "status": "hot"
-  },
-  {
-    "id": "shoal",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Shoal",
-    "term_zh": "Shoal",
-    "abbreviation": "",
-    "category": "AI应用",
-    "one_liner": "一个基于大规模智能体调度的AI4Sci平台，允许多个智能体协同解决科学难题。",
-    "explanation": "Shoal是一个AI平台，能帮多个智能体一起解决科学难题。",
-    "sources": [
-      "量子位"
-    ],
-    "source_urls": [
-      "https://www.qbitai.com/2026/12/515631.html"
-    ],
-    "matched_articles": [
-      {
-        "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
-        "link": "https://www.qbitai.com/2026/12/515631.html",
-        "source": "量子位"
-      }
-    ],
-    "rank": 27,
-    "status": "hot"
-  },
-  {
-    "id": "loop-transformer",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Loop Transformer",
-    "term_zh": "循环Transformer",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "一种让Transformer的部分网络层循环工作的模型架构。",
-    "explanation": "Loop Transformer就像一个能反复使用的机器，让Transformer网络层重复工作，提高效率。",
-    "sources": [
-      "量子位"
-    ],
-    "source_urls": [
-      "https://www.qbitai.com/2026/12/515552.html"
-    ],
-    "matched_articles": [
-      {
-        "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-        "link": "https://www.qbitai.com/2026/12/515552.html",
-        "source": "量子位"
-      }
-    ],
-    "rank": 28,
-    "status": "hot"
-  },
-  {
-    "id": "ced",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "CED",
-    "term_zh": "因果编码器–解码器架构",
-    "abbreviation": "CED",
-    "category": "AI技术",
-    "one_liner": "一种编码器–解码器架构，用于生成和共享全局KV。",
-    "explanation": "CED是一种AI模型，能生成和共享信息，就像一个能记住并复述故事的机器人。",
-    "sources": [
-      "量子位"
-    ],
-    "source_urls": [
-      "https://www.qbitai.com/2026/12/515552.html"
-    ],
-    "matched_articles": [
-      {
-        "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-        "link": "https://www.qbitai.com/2026/12/515552.html",
-        "source": "量子位"
-      }
-    ],
-    "rank": 29,
-    "status": "hot"
-  },
-  {
-    "id": "short-window-cache-swa",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Short Window Cache (SWA)",
-    "term_zh": "短窗口缓存",
-    "abbreviation": "SWA",
-    "category": "AI技术",
-    "one_liner": "用于存储和快速访问最近128个Token的缓存机制。",
-    "explanation": "短窗口缓存就像一个快速小抽屉，专门存放最近用到的128个信息片段，方便快速查找。",
-    "sources": [
-      "量子位"
-    ],
-    "source_urls": [
-      "https://www.qbitai.com/2026/12/515552.html"
-    ],
-    "matched_articles": [
-      {
-        "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-        "link": "https://www.qbitai.com/2026/12/515552.html",
-        "source": "量子位"
-      }
-    ],
-    "rank": 30,
-    "status": "hot"
-  },
-  {
-    "id": "pre-training-loss",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Pre-training Loss",
-    "term_zh": "预训练损失",
-    "abbreviation": "",
-    "category": "AI技术",
-    "one_liner": "衡量模型在预训练阶段预测下一个Token时误差的指标。",
-    "explanation": "预训练损失是衡量AI模型在训练初期预测准确性的指标，就像考试时的扣分。",
-    "sources": [
-      "量子位"
-    ],
-    "source_urls": [
-      "https://www.qbitai.com/2026/12/515539.html"
-    ],
-    "matched_articles": [
-      {
-        "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-        "link": "https://www.qbitai.com/2026/12/515539.html",
-        "source": "量子位"
-      }
-    ],
-    "rank": 31,
-    "status": "hot"
-  },
-  {
-    "id": "epoch-capabilities-index-aeci",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Epoch Capabilities Index (AECI)",
-    "term_zh": "纪元能力指数",
-    "abbreviation": "AECI",
-    "category": "AI技术",
-    "one_liner": "一个综合能力评价体系，用于追踪模型能力变化。",
-    "explanation": "纪元能力指数是评估模型能力变化的工具，就像看模型成长的“成绩单”。",
-    "sources": [
-      "量子位"
-    ],
-    "source_urls": [
-      "https://www.qbitai.com/2026/12/515539.html"
-    ],
-    "matched_articles": [
-      {
-        "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-        "link": "https://www.qbitai.com/2026/12/515539.html",
-        "source": "量子位"
-      }
-    ],
-    "rank": 32,
-    "status": "hot"
-  },
-  {
-    "id": "global-key-value-cache-kv-cache",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Global Key-Value Cache (KV Cache)",
-    "term_zh": "全局键值缓存",
-    "abbreviation": "KV Cache",
-    "category": "AI技术",
-    "one_liner": "用于存储和快速访问全局信息的缓存机制。",
-    "explanation": "全局键值缓存就像一个快速查找信息的宝库，方便大家快速找到需要的信息。",
-    "sources": [],
-    "source_urls": [],
-    "matched_articles": [],
-    "rank": 33,
     "status": "hot"
   },
   {
@@ -1054,7 +886,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 34,
+    "rank": 26,
     "status": "hot"
   },
   {
@@ -1080,7 +912,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 35,
+    "rank": 27,
     "status": "hot"
   },
   {
@@ -1106,7 +938,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 36,
+    "rank": 28,
     "status": "hot"
   },
   {
@@ -1132,7 +964,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 37,
+    "rank": 29,
     "status": "hot"
   },
   {
@@ -1158,7 +990,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 38,
+    "rank": 30,
     "status": "hot"
   },
   {
@@ -1184,7 +1016,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 39,
+    "rank": 31,
     "status": "hot"
   },
   {
@@ -1210,7 +1042,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 40,
+    "rank": 32,
     "status": "hot"
   },
   {
@@ -1236,7 +1068,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 41,
+    "rank": 33,
     "status": "hot"
   },
   {
@@ -1262,33 +1094,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 42,
-    "status": "hot"
-  },
-  {
-    "id": "small-language-models",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Small Language Models",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "小型语言模型：比大模型小，但更安全，在特定任务上表现更出色。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.11826"
-    ],
-    "matched_articles": [
-      {
-        "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
-        "link": "https://arxiv.org/abs/2612.11826",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 43,
+    "rank": 34,
     "status": "hot"
   },
   {
@@ -1314,7 +1120,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 44,
+    "rank": 35,
     "status": "hot"
   },
   {
@@ -1340,7 +1146,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 45,
+    "rank": 36,
     "status": "hot"
   },
   {
@@ -1366,7 +1172,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 46,
+    "rank": 37,
     "status": "hot"
   },
   {
@@ -1392,7 +1198,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 47,
+    "rank": 38,
     "status": "hot"
   },
   {
@@ -1418,7 +1224,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 48,
+    "rank": 39,
     "status": "hot"
   },
   {
@@ -1444,7 +1250,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 49,
+    "rank": 40,
     "status": "hot"
   },
   {
@@ -1470,7 +1276,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 50,
+    "rank": 41,
     "status": "hot"
   },
   {
@@ -1496,7 +1302,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 51,
+    "rank": 42,
     "status": "hot"
   },
   {
@@ -1522,7 +1328,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 52,
+    "rank": 43,
     "status": "hot"
   },
   {
@@ -1548,7 +1354,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 53,
+    "rank": 44,
     "status": "hot"
   },
   {
@@ -1574,7 +1380,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 54,
+    "rank": 45,
     "status": "hot"
   },
   {
@@ -1600,7 +1406,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 55,
+    "rank": 46,
     "status": "hot"
   },
   {
@@ -1626,7 +1432,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 56,
+    "rank": 47,
     "status": "hot"
   },
   {
@@ -1652,7 +1458,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 57,
+    "rank": 48,
     "status": "hot"
   },
   {
@@ -1678,7 +1484,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 58,
+    "rank": 49,
     "status": "hot"
   },
   {
@@ -1704,7 +1510,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 59,
+    "rank": 50,
     "status": "hot"
   },
   {
@@ -1730,7 +1536,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 60,
+    "rank": 51,
     "status": "hot"
   },
   {
@@ -1756,7 +1562,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 61,
+    "rank": 52,
     "status": "hot"
   },
   {
@@ -1782,7 +1588,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 62,
+    "rank": 53,
     "status": "hot"
   },
   {
@@ -1808,7 +1614,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 63,
+    "rank": 54,
     "status": "hot"
   },
   {
@@ -1834,7 +1640,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 64,
+    "rank": 55,
     "status": "hot"
   },
   {
@@ -1860,7 +1666,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 65,
+    "rank": 56,
     "status": "hot"
   },
   {
@@ -1886,7 +1692,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 66,
+    "rank": 57,
     "status": "hot"
   },
   {
@@ -1912,7 +1718,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 67,
+    "rank": 58,
     "status": "hot"
   },
   {
@@ -1938,7 +1744,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 68,
+    "rank": 59,
     "status": "hot"
   },
   {
@@ -1964,7 +1770,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 69,
+    "rank": 60,
     "status": "hot"
   },
   {
@@ -1990,7 +1796,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 70,
+    "rank": 61,
     "status": "hot"
   },
   {
@@ -2016,7 +1822,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 71,
+    "rank": 62,
     "status": "hot"
   },
   {
@@ -2042,7 +1848,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 72,
+    "rank": 63,
     "status": "hot"
   },
   {
@@ -2068,7 +1874,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 73,
+    "rank": 64,
     "status": "hot"
   },
   {
@@ -2094,7 +1900,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 74,
+    "rank": 65,
     "status": "hot"
   },
   {
@@ -2120,7 +1926,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 75,
+    "rank": 66,
     "status": "hot"
   },
   {
@@ -2146,7 +1952,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 76,
+    "rank": 67,
     "status": "hot"
   },
   {
@@ -2172,7 +1978,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 77,
+    "rank": 68,
     "status": "hot"
   },
   {
@@ -2198,7 +2004,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 78,
+    "rank": 69,
     "status": "hot"
   },
   {
@@ -2224,7 +2030,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 79,
+    "rank": 70,
     "status": "hot"
   },
   {
@@ -2250,7 +2056,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 80,
+    "rank": 71,
     "status": "hot"
   },
   {
@@ -2276,7 +2082,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 81,
+    "rank": 72,
     "status": "hot"
   },
   {
@@ -2302,7 +2108,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 82,
+    "rank": 73,
     "status": "hot"
   },
   {
@@ -2328,7 +2134,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 83,
+    "rank": 74,
     "status": "hot"
   },
   {
@@ -2354,7 +2160,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 84,
+    "rank": 75,
     "status": "hot"
   },
   {
@@ -2380,7 +2186,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 85,
+    "rank": 76,
     "status": "hot"
   },
   {
@@ -2406,7 +2212,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 86,
+    "rank": 77,
     "status": "hot"
   },
   {
@@ -2432,7 +2238,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 87,
+    "rank": 78,
     "status": "hot"
   },
   {
@@ -2458,7 +2264,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 88,
+    "rank": 79,
     "status": "hot"
   },
   {
@@ -2484,7 +2290,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 89,
+    "rank": 80,
     "status": "hot"
   },
   {
@@ -2500,7 +2306,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 90,
+    "rank": 81,
     "status": "hot"
   },
   {
@@ -2516,7 +2322,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 91,
+    "rank": 82,
     "status": "hot"
   },
   {
@@ -2532,7 +2338,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 92,
+    "rank": 83,
     "status": "hot"
   },
   {
@@ -2548,7 +2354,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 93,
+    "rank": 84,
     "status": "hot"
   },
   {
@@ -2574,7 +2380,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 94,
+    "rank": 85,
     "status": "hot"
   },
   {
@@ -2600,7 +2406,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 95,
+    "rank": 86,
     "status": "hot"
   },
   {
@@ -2626,7 +2432,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 96,
+    "rank": 87,
     "status": "hot"
   },
   {
@@ -2652,7 +2458,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 97,
+    "rank": 88,
     "status": "hot"
   },
   {
@@ -2678,7 +2484,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 98,
+    "rank": 89,
     "status": "hot"
   },
   {
@@ -2694,7 +2500,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 99,
+    "rank": 90,
     "status": "hot"
   },
   {
@@ -2710,7 +2516,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 100,
+    "rank": 91,
     "status": "hot"
   },
   {
@@ -2736,7 +2542,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 101,
+    "rank": 92,
     "status": "hot"
   },
   {
@@ -2762,7 +2568,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 102,
+    "rank": 93,
     "status": "hot"
   },
   {
@@ -2788,7 +2594,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 103,
+    "rank": 94,
     "status": "hot"
   },
   {
@@ -2814,7 +2620,475 @@
         "source": "量子位"
       }
     ],
+    "rank": 95,
+    "status": "hot"
+  },
+  {
+    "id": "robodojo",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "RoboDojo",
+    "term_zh": "双臂机器人仿真操作基准",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "RoboDojo是训练机器人模仿人类操作的技术，让机器人像人一样学习物理世界。",
+    "sources": [
+      "量子位"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/516713.html"
+    ],
+    "matched_articles": [
+      {
+        "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+        "link": "https://www.qbitai.com/2026/12/516713.html",
+        "source": "量子位"
+      }
+    ],
+    "rank": 96,
+    "status": "hot"
+  },
+  {
+    "id": "sop",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "SOP",
+    "term_zh": "标准作业流程",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "SOP就是一套规范的工作步骤，让机器人像人一样按步骤做事。",
+    "sources": [
+      "量子位"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/516713.html"
+    ],
+    "matched_articles": [
+      {
+        "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+        "link": "https://www.qbitai.com/2026/12/516713.html",
+        "source": "量子位"
+      }
+    ],
+    "rank": 97,
+    "status": "hot"
+  },
+  {
+    "id": "construct-alignment",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Construct Alignment",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "Construct Alignment是让语言模型更好地理解人类意图的技术。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17769"
+    ],
+    "matched_articles": [
+      {
+        "title": "CALM: Construct Alignment in Language Models",
+        "link": "https://arxiv.org/abs/2612.17769",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 98,
+    "status": "hot"
+  },
+  {
+    "id": "deployment-pattern-maturity-model",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Deployment Pattern Maturity Model",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "部署模式成熟度模型，是评估企业大型语言模型系统部署成熟度的工具。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17804"
+    ],
+    "matched_articles": [
+      {
+        "title": "From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems",
+        "link": "https://arxiv.org/abs/2612.17804",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 99,
+    "status": "hot"
+  },
+  {
+    "id": "vision-agents",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Vision Agents",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "Vision Agents：一种能自主决策、执行任务的视觉智能体。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17843"
+    ],
+    "matched_articles": [
+      {
+        "title": "Policy-Governed Progressive Autonomy for Vision Agents",
+        "link": "https://arxiv.org/abs/2612.17843",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 100,
+    "status": "hot"
+  },
+  {
+    "id": "tool-calling-language-models",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Tool-Calling Language Models",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "工具调用语言模型：AI模型能像使用工具一样，根据指令完成任务。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17897"
+    ],
+    "matched_articles": [
+      {
+        "title": "When Local Progress Misleads: Reachability Judgment and Premature Completion in Tool-Calling Language Models",
+        "link": "https://arxiv.org/abs/2612.17897",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 101,
+    "status": "hot"
+  },
+  {
+    "id": "latent-diffusion-model",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Latent Diffusion Model",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "潜扩散模型是一种能高效压缩3D分子结构的AI模型。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17576"
+    ],
+    "matched_articles": [
+      {
+        "title": "Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures",
+        "link": "https://arxiv.org/abs/2612.17576",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 102,
+    "status": "hot"
+  },
+  {
+    "id": "diffusion-transformer",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Diffusion Transformer",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "Diffusion Transformer是一种轻量级的AI模型，能高效压缩3D分子结构。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17576"
+    ],
+    "matched_articles": [
+      {
+        "title": "Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures",
+        "link": "https://arxiv.org/abs/2612.17576",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 103,
+    "status": "hot"
+  },
+  {
+    "id": "symbolic-agent",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Symbolic Agent",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "符号智能体：一种结合符号推理和神经网络的智能体，用于处理大规模数据分析。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17584"
+    ],
+    "matched_articles": [
+      {
+        "title": "LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces",
+        "link": "https://arxiv.org/abs/2612.17584",
+        "source": "arXiv LG"
+      }
+    ],
     "rank": 104,
+    "status": "hot"
+  },
+  {
+    "id": "convolutional-neural-networks",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Convolutional Neural Networks",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "卷积神经网络：一种能像人脑一样识别图像和视频的智能算法。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17617"
+    ],
+    "matched_articles": [
+      {
+        "title": "Neural Networks for the Representation of Physical Systems: What Do They Learn?",
+        "link": "https://arxiv.org/abs/2612.17617",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 105,
+    "status": "hot"
+  },
+  {
+    "id": "multistage-stochastic-neural-networks",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Multistage Stochastic Neural Networks",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "多阶段随机神经网络，就像一个能预测未来变化的智能大脑。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17666"
+    ],
+    "matched_articles": [
+      {
+        "title": "A Neural Network-based Framework for Non-convex Multistage Stochastic Optimization",
+        "link": "https://arxiv.org/abs/2612.17666",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 106,
+    "status": "hot"
+  },
+  {
+    "id": "not-architecture",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Not Architecture",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "Not Architecture指的是在虚拟筛选中，不是架构本身，而是性能和决策驱动结论。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17675"
+    ],
+    "matched_articles": [
+      {
+        "title": "From Performance to Decision: Evaluation, Not Architecture, Drives Virtual-Screening Conclusions",
+        "link": "https://arxiv.org/abs/2612.17675",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 107,
+    "status": "hot"
+  },
+  {
+    "id": "large-multimodal-models",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Large Multimodal Models",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "大型多模态模型：能处理多种类型数据的超级智能模型。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17696"
+    ],
+    "matched_articles": [
+      {
+        "title": "P4Ms: Privacy Measurements for Multistage and Multimodal Models",
+        "link": "https://arxiv.org/abs/2612.17696",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 108,
+    "status": "hot"
+  },
+  {
+    "id": "controlled-koopman-models",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Controlled Koopman Models",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "可控Koopman模型：通过控制变量，分析系统动态变化，预测未来状态。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17788"
+    ],
+    "matched_articles": [
+      {
+        "title": "Recovering Variable-Level Sensitivities in Controlled Koopman Models",
+        "link": "https://arxiv.org/abs/2612.17788",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 109,
+    "status": "hot"
+  },
+  {
+    "id": "agentic-retrieval",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Agentic Retrieval",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "Agentic Retrieval是一种智能推荐技术，能像人一样思考，为用户推荐合适的药物。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17860"
+    ],
+    "matched_articles": [
+      {
+        "title": "CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation",
+        "link": "https://arxiv.org/abs/2612.17860",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 110,
+    "status": "hot"
+  },
+  {
+    "id": "black-box-model",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Black-Box Model",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "黑盒模型：一种神秘的AI模型，就像一个黑箱子，我们不知道它内部如何工作，但能根据输入给出输出。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17933"
+    ],
+    "matched_articles": [
+      {
+        "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
+        "link": "https://arxiv.org/abs/2612.17933",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 111,
+    "status": "hot"
+  },
+  {
+    "id": "thinking-model",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Thinking Model",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "“将复杂模型简化成思考模型，就像把复杂的大脑简化成思考机器。”",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17933"
+    ],
+    "matched_articles": [
+      {
+        "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
+        "link": "https://arxiv.org/abs/2612.17933",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 112,
+    "status": "hot"
+  },
+  {
+    "id": "self-distillation",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Self-Distillation",
+    "term_zh": "",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "",
+    "explanation": "Self-Distillation：一种AI技术，通过模型自身训练，提高模型性能，就像自己教自己一样。",
+    "sources": [
+      "arXiv LG"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.17933"
+    ],
+    "matched_articles": [
+      {
+        "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
+        "link": "https://arxiv.org/abs/2612.17933",
+        "source": "arXiv LG"
+      }
+    ],
+    "rank": 113,
     "status": "hot"
   }
 ]
