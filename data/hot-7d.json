@@ -44,48 +44,6 @@
     "status": "hot"
   },
   {
-    "id": "llm-agents",
-    "appear_count": 8,
-    "days": 1,
-    "term_en": "LLM Agents",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "LLM Agents是能模仿人类智能的AI模型，用于预测和解决问题。",
-    "sources": [
-      "arXiv AI",
-      "arXiv CL",
-      "arXiv LG"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.25160",
-      "https://arxiv.org/abs/2612.25399",
-      "https://arxiv.org/abs/2612.25449",
-      "https://arxiv.org/abs/2612.25625",
-      "https://arxiv.org/abs/2612.25837"
-    ],
-    "matched_articles": [
-      {
-        "title": "Calibrating Agentic LLMs for Clinical Prediction",
-        "link": "https://arxiv.org/abs/2612.25160",
-        "source": "arXiv AI"
-      },
-      {
-        "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
-        "link": "https://arxiv.org/abs/2612.25399",
-        "source": "arXiv AI"
-      },
-      {
-        "title": "Learning Latent Specifications from Structural Peers",
-        "link": "https://arxiv.org/abs/2612.25449",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 2,
-    "status": "hot"
-  },
-  {
     "id": "zero-shot",
     "appear_count": 7,
     "days": 1,
@@ -124,7 +82,7 @@
         "source": "arXiv CV"
       }
     ],
-    "rank": 3,
+    "rank": 2,
     "status": "hot"
   },
   {
@@ -164,7 +122,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 4,
+    "rank": 3,
     "status": "hot"
   },
   {
@@ -203,45 +161,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 5,
-    "status": "hot"
-  },
-  {
-    "id": "diffusion-language-models",
-    "appear_count": 3,
-    "days": 1,
-    "term_en": "Diffusion Language Models",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "扩散语言模型：一种让AI像人类一样自然生成文本的技术。",
-    "sources": [
-      "arXiv CL"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.26137",
-      "https://arxiv.org/abs/2612.26432",
-      "https://arxiv.org/abs/2612.26721"
-    ],
-    "matched_articles": [
-      {
-        "title": "TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models",
-        "link": "https://arxiv.org/abs/2612.26137",
-        "source": "arXiv CL"
-      },
-      {
-        "title": "Auxiliary Tasks for Mitigating Shortcut Learning in Autoregressive and Diffusion Language Models",
-        "link": "https://arxiv.org/abs/2612.26432",
-        "source": "arXiv CL"
-      },
-      {
-        "title": "Remask to Repair: Efficient Test-Gated Edit-First Code Repair for Diffusion and Autoregressive Models",
-        "link": "https://arxiv.org/abs/2612.26721",
-        "source": "arXiv CL"
-      }
-    ],
-    "rank": 6,
+    "rank": 4,
     "status": "hot"
   },
   {
@@ -279,7 +199,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 7,
+    "rank": 5,
     "status": "hot"
   },
   {
@@ -317,65 +237,85 @@
         "source": "量子位"
       }
     ],
-    "rank": 8,
+    "rank": 6,
     "status": "hot"
   },
   {
-    "id": "qwen3-embedding",
-    "appear_count": 2,
+    "id": "fili",
+    "appear_count": 3,
     "days": 1,
-    "term_en": "Qwen3-Embedding",
-    "term_zh": "",
+    "term_en": "Fili",
+    "term_zh": "Fili",
     "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "Qwen3-Embedding是一种技术，能将复杂信息转换成简单数字，方便计算机处理。",
+    "category": "AI应用",
+    "one_liner": "一种主动式个人科研智能体，用于科研全流程。",
+    "explanation": "Fili是一个科研助手，能帮你从找论文到做实验，全程帮你搞定。",
     "sources": [
-      "arXiv CL"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.25729",
-      "https://arxiv.org/abs/2612.25920"
-    ],
-    "matched_articles": [
-      {
-        "title": "From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation",
-        "link": "https://arxiv.org/abs/2612.25729",
-        "source": "arXiv CL"
-      },
-      {
-        "title": "Generative vs. Embedding-Based Emotion Recognition in Dialogue: The Role of Symbolic Multimodal Cues",
-        "link": "https://arxiv.org/abs/2612.25920",
-        "source": "arXiv CL"
-      }
-    ],
-    "rank": 9,
-    "status": "hot"
-  },
-  {
-    "id": "physical-vlm",
-    "appear_count": 2,
-    "days": 2,
-    "term_en": "Physical VLM",
-    "term_zh": "具身视觉语言模型",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "一种能够理解三维空间中物体操作和空间关系的视觉语言模型。",
-    "explanation": "具身视觉语言模型就像一个懂空间和物体操作的小机器人，能看懂三维世界。",
-    "sources": [
+      "arXiv AI",
       "量子位"
     ],
     "source_urls": [
-      "https://www.qbitai.com/2026/12/517829.html"
+      "https://arxiv.org/abs/2612.38337",
+      "https://arxiv.org/abs/2612.38505",
+      "https://www.qbitai.com/2026/12/519301.html"
     ],
     "matched_articles": [
       {
-        "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-        "link": "https://www.qbitai.com/2026/12/517829.html",
+        "title": "KDA: Kernel Design Agents",
+        "link": "https://arxiv.org/abs/2612.38337",
+        "source": "arXiv AI"
+      },
+      {
+        "title": "Model and Harness: Execution Repairs and Policy Adaptation in Pac-M",
+        "link": "https://arxiv.org/abs/2612.38505",
+        "source": "arXiv AI"
+      },
+      {
+        "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+        "link": "https://www.qbitai.com/2026/12/519301.html",
         "source": "量子位"
       }
     ],
-    "rank": 10,
+    "rank": 7,
+    "status": "hot"
+  },
+  {
+    "id": "neon",
+    "appear_count": 3,
+    "days": 1,
+    "term_en": "Neon",
+    "term_zh": "Neon",
+    "abbreviation": "",
+    "category": "AI应用",
+    "one_liner": "Gemini 4模型之一，专注于医学领域，通过深度多轮工具使用和多重代理验证，提高了准确性和效率。",
+    "explanation": "Neon是Gemini 4模型，擅长医学，能快速准确诊断，谷歌也用它取得好成绩。",
+    "sources": [
+      "arXiv AI",
+      "量子位"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.37838",
+      "https://arxiv.org/abs/2612.38225",
+      "https://www.qbitai.com/2026/12/519214.html"
+    ],
+    "matched_articles": [
+      {
+        "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+        "link": "https://arxiv.org/abs/2612.37838",
+        "source": "arXiv AI"
+      },
+      {
+        "title": "Capabilities of Gemini 4 in Medicine",
+        "link": "https://arxiv.org/abs/2612.38225",
+        "source": "arXiv AI"
+      },
+      {
+        "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+        "link": "https://www.qbitai.com/2026/12/519214.html",
+        "source": "量子位"
+      }
+    ],
+    "rank": 8,
     "status": "hot"
   },
   {
@@ -408,7 +348,7 @@
         "source": "arXiv CL"
       }
     ],
-    "rank": 11,
+    "rank": 9,
     "status": "hot"
   },
   {
@@ -434,7 +374,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 12,
+    "rank": 10,
     "status": "hot"
   },
   {
@@ -460,7 +400,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 13,
+    "rank": 11,
     "status": "hot"
   },
   {
@@ -492,7 +432,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 14,
+    "rank": 12,
     "status": "hot"
   },
   {
@@ -524,683 +464,40 @@
         "source": "量子位"
       }
     ],
-    "rank": 15,
+    "rank": 13,
     "status": "hot"
   },
   {
-    "id": "two-hop-reading",
-    "appear_count": 1,
+    "id": "subagents",
+    "appear_count": 2,
     "days": 1,
-    "term_en": "Two-hop Reading",
-    "term_zh": "二跳读取",
+    "term_en": "Subagents",
+    "term_zh": "Sub-agents",
     "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "二跳读取是一种搜索技术，能帮你快速找到代码中相关函数和类。",
+    "category": "AI技术",
+    "one_liner": "在复杂任务中，被主智能体分解出来的辅助智能体。",
+    "explanation": "Subagents是主智能体分解出的助手，帮它完成复杂任务。",
     "sources": [
+      "arXiv AI",
       "量子位"
     ],
     "source_urls": [
-      "https://www.qbitai.com/2026/12/517687.html"
+      "https://arxiv.org/abs/2612.38337",
+      "https://www.qbitai.com/2026/12/519147.html"
     ],
     "matched_articles": [
       {
-        "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
-        "link": "https://www.qbitai.com/2026/12/517687.html",
+        "title": "KDA: Kernel Design Agents",
+        "link": "https://arxiv.org/abs/2612.38337",
+        "source": "arXiv AI"
+      },
+      {
+        "title": "Claude Code之父自曝已告别命令行",
+        "link": "https://www.qbitai.com/2026/12/519147.html",
         "source": "量子位"
       }
     ],
-    "rank": 16,
-    "status": "hot"
-  },
-  {
-    "id": "scalable-graph-reasoning",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Scalable Graph Reasoning",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "Scalable Graph Reasoning是一种能处理大规模图数据的推理方法，就像用放大镜看复杂的关系网。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.25152"
-    ],
-    "matched_articles": [
-      {
-        "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-        "link": "https://arxiv.org/abs/2612.25152",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 17,
-    "status": "hot"
-  },
-  {
-    "id": "agentic-large-language-models",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Agentic Large Language Models",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "AI助手，能像人一样思考和决策，用于医疗预测。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.25160"
-    ],
-    "matched_articles": [
-      {
-        "title": "Calibrating Agentic LLMs for Clinical Prediction",
-        "link": "https://arxiv.org/abs/2612.25160",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 18,
-    "status": "hot"
-  },
-  {
-    "id": "literature-grounded-llm-agents",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Literature-Grounded LLM Agents",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "文学支撑的LLM代理，就是用文学作品训练的AI，能更好地理解人类语言和文化。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.25399"
-    ],
-    "matched_articles": [
-      {
-        "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
-        "link": "https://arxiv.org/abs/2612.25399",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 19,
-    "status": "hot"
-  },
-  {
-    "id": "collaborative-legal-agent-retrieval",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Collaborative Legal Agent Retrieval",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "CLAREX是一种通过图状经验记忆，利用术语扩展和查询重构进行法律代理协作检索的技术。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.25402"
-    ],
-    "matched_articles": [
-      {
-        "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
-        "link": "https://arxiv.org/abs/2612.25402",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 20,
-    "status": "hot"
-  },
-  {
-    "id": "legal-terminology-expansion-agent",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Legal Terminology Expansion Agent",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "法律术语扩展助手：帮助法律AI通过扩展词汇和调整查询，更准确地检索法律信息。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.25402"
-    ],
-    "matched_articles": [
-      {
-        "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
-        "link": "https://arxiv.org/abs/2612.25402",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 21,
-    "status": "hot"
-  },
-  {
-    "id": "reformulation-agent",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Reformulation Agent",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "Reformulation Agent：一种智能助手，能通过扩展词汇和重新构建查询，帮助我们在图状经验记忆中找到法律信息。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.25402"
-    ],
-    "matched_articles": [
-      {
-        "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
-        "link": "https://arxiv.org/abs/2612.25402",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 22,
-    "status": "hot"
-  },
-  {
-    "id": "mip-models",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "MIP Models",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "MIP模型：一种数学优化模型，用于解决复杂问题，如资源分配和路径规划。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.25630"
-    ],
-    "matched_articles": [
-      {
-        "title": "AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models",
-        "link": "https://arxiv.org/abs/2612.25630",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 23,
-    "status": "hot"
-  },
-  {
-    "id": "enterprise-agents",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Enterprise Agents",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "企业智能代理：像机器人助手，能高效处理企业任务。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.25636"
-    ],
-    "matched_articles": [
-      {
-        "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
-        "link": "https://arxiv.org/abs/2612.25636",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 24,
-    "status": "hot"
-  },
-  {
-    "id": "apriel-agent",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Apriel Agent",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "Apriel Agent：一种高效的企业级AI助手，在训练后能快速适应新任务。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.25636"
-    ],
-    "matched_articles": [
-      {
-        "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
-        "link": "https://arxiv.org/abs/2612.25636",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 25,
-    "status": "hot"
-  },
-  {
-    "id": "token-level-sparse-attention",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Token-Level Sparse Attention",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "Token-Level Sparse Attention是一种AI技术，它让机器在处理多模态数据时，只关注最重要的部分，提高效率。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.25814"
-    ],
-    "matched_articles": [
-      {
-        "title": "CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers",
-        "link": "https://arxiv.org/abs/2612.25814",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 26,
-    "status": "hot"
-  },
-  {
-    "id": "advancing-physical-reasoning",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Advancing Physical Reasoning",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "AI通过模拟人类思考，提升对物理世界的理解能力。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.25837"
-    ],
-    "matched_articles": [
-      {
-        "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
-        "link": "https://arxiv.org/abs/2612.25837",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 27,
-    "status": "hot"
-  },
-  {
-    "id": "evaluating-autonomous-agents",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Evaluating Autonomous Agents",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "评估自主智能体，就是测试智能体在生物信息学研究中独立完成任务的能力。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.25928"
-    ],
-    "matched_articles": [
-      {
-        "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
-        "link": "https://arxiv.org/abs/2612.25928",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 28,
-    "status": "hot"
-  },
-  {
-    "id": "human-attention",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Human Attention",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "人类注意力是AI操作系统中的一种资源，就像电脑内存一样，让AI更聪明地处理任务。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.26007"
-    ],
-    "matched_articles": [
-      {
-        "title": "The Resource That Is Not on the List: Human Attention in an Operating System Layer for Agentic AI",
-        "link": "https://arxiv.org/abs/2612.26007",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 29,
-    "status": "hot"
-  },
-  {
-    "id": "math-reasoning",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Math Reasoning",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "数学推理是让AI像人一样理解数学问题，就像用数学方法解决难题。",
-    "sources": [
-      "arXiv AI"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.26098"
-    ],
-    "matched_articles": [
-      {
-        "title": "When a Wrong Draft Lingers: Markov-Consistent Policy Optimization for Math Reasoning",
-        "link": "https://arxiv.org/abs/2612.26098",
-        "source": "arXiv AI"
-      }
-    ],
-    "rank": 30,
-    "status": "hot"
-  },
-  {
-    "id": "representative-sentence-sampling",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Representative Sentence Sampling",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "通过代表性句子采样，从大量文本中挑选出能代表整体内容的句子，用于评估命名实体识别系统的准确性。",
-    "sources": [
-      "arXiv CL"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.25443"
-    ],
-    "matched_articles": [
-      {
-        "title": "Auditing Recall of Named Entity Recognition Systems via Representative Sentence Sampling",
-        "link": "https://arxiv.org/abs/2612.25443",
-        "source": "arXiv CL"
-      }
-    ],
-    "rank": 31,
-    "status": "hot"
-  },
-  {
-    "id": "center-embedding",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Center Embedding",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "中心嵌入是一种AI技术，用于处理不同名词在文本中的关系。",
-    "sources": [
-      "arXiv CL"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.25450"
-    ],
-    "matched_articles": [
-      {
-        "title": "When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding",
-        "link": "https://arxiv.org/abs/2612.25450",
-        "source": "arXiv CL"
-      }
-    ],
-    "rank": 32,
-    "status": "hot"
-  },
-  {
-    "id": "test-time-self-distillation",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Test-Time Self-Distillation",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "测试时自我蒸馏，就像模型自己学习如何改进，提高说话理解能力。",
-    "sources": [
-      "arXiv CL"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.25816"
-    ],
-    "matched_articles": [
-      {
-        "title": "Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models",
-        "link": "https://arxiv.org/abs/2612.25816",
-        "source": "arXiv CL"
-      }
-    ],
-    "rank": 33,
-    "status": "hot"
-  },
-  {
-    "id": "speech-language-models",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Speech Language Models",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "语音语言模型：能理解并生成人类语言的AI模型，用于语音识别和生成。",
-    "sources": [
-      "arXiv CL"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.25816"
-    ],
-    "matched_articles": [
-      {
-        "title": "Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models",
-        "link": "https://arxiv.org/abs/2612.25816",
-        "source": "arXiv CL"
-      }
-    ],
-    "rank": 34,
-    "status": "hot"
-  },
-  {
-    "id": "training-free-speculative-decoding",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Training-Free Speculative Decoding",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "无需训练的预测解码，通过复用已有分支加速大型语言模型推理。",
-    "sources": [
-      "arXiv CL"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.26034"
-    ],
-    "matched_articles": [
-      {
-        "title": "ReTree: Reusing Target-Scored Branches for Training-Free Speculative Decoding to Accelerate LLM Inference",
-        "link": "https://arxiv.org/abs/2612.26034",
-        "source": "arXiv CL"
-      }
-    ],
-    "rank": 35,
-    "status": "hot"
-  },
-  {
-    "id": "direction-stratified-distillation",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Direction-Stratified Distillation",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "方向分层蒸馏：一种在策略蒸馏中，通过方向监督和梯度集中来提升模型性能的技术。",
-    "sources": [
-      "arXiv CL"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.26111"
-    ],
-    "matched_articles": [
-      {
-        "title": "Direction-Stratified Distillation: Directional Supervision and Gradient Concentration in On-Policy Distillation",
-        "link": "https://arxiv.org/abs/2612.26111",
-        "source": "arXiv CL"
-      }
-    ],
-    "rank": 36,
-    "status": "hot"
-  },
-  {
-    "id": "long-horizon-speculative-decoding",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Long-Horizon Speculative Decoding",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "长周期投机解码，是AI在处理长期预测任务时，通过模拟未来可能的情况来做出决策的技术。",
-    "sources": [
-      "arXiv CL"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.26162"
-    ],
-    "matched_articles": [
-      {
-        "title": "Ocyroe: Learning and Verifying Draft Trees for Long-Horizon Speculative Decoding",
-        "link": "https://arxiv.org/abs/2612.26162",
-        "source": "arXiv CL"
-      }
-    ],
-    "rank": 37,
-    "status": "hot"
-  },
-  {
-    "id": "tree-score-model",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Tree Score Model",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "Tree Score Model是一种评估模型，通过树形结构评分来预测结果。",
-    "sources": [
-      "arXiv CL"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.26248"
-    ],
-    "matched_articles": [
-      {
-        "title": "Tree Score Model",
-        "link": "https://arxiv.org/abs/2612.26248",
-        "source": "arXiv CL"
-      }
-    ],
-    "rank": 38,
-    "status": "hot"
-  },
-  {
-    "id": "controlled-dialect-aware-benchmark",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Controlled Dialect-Aware Benchmark",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "这是一个用于测试斯里兰卡泰米尔语语音识别的基准，专门针对方言。",
-    "sources": [
-      "arXiv CL"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.26525"
-    ],
-    "matched_articles": [
-      {
-        "title": "A Controlled Dialect-Aware Benchmark for Sri Lankan Tamil Low-Resource ASR",
-        "link": "https://arxiv.org/abs/2612.26525",
-        "source": "arXiv CL"
-      }
-    ],
-    "rank": 39,
-    "status": "hot"
-  },
-  {
-    "id": "response-strategy-alignment",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Response-Strategy Alignment",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "解读：这是AI技术，让AI回答问题时，策略和回答内容更匹配。",
-    "sources": [
-      "arXiv CL"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.26537"
-    ],
-    "matched_articles": [
-      {
-        "title": "Knowing How to Respond: Response-Strategy Alignment and LLM-as-a-Judge Reliability",
-        "link": "https://arxiv.org/abs/2612.26537",
-        "source": "arXiv CL"
-      }
-    ],
-    "rank": 40,
-    "status": "hot"
-  },
-  {
-    "id": "autoregressive-models",
-    "appear_count": 1,
-    "days": 1,
-    "term_en": "Autoregressive Models",
-    "term_zh": "",
-    "abbreviation": "",
-    "category": "AI概念",
-    "one_liner": "",
-    "explanation": "自回归模型：像拼图一样，根据已有信息预测下一个信息。",
-    "sources": [
-      "arXiv CL"
-    ],
-    "source_urls": [
-      "https://arxiv.org/abs/2612.26721"
-    ],
-    "matched_articles": [
-      {
-        "title": "Remask to Repair: Efficient Test-Gated Edit-First Code Repair for Diffusion and Autoregressive Models",
-        "link": "https://arxiv.org/abs/2612.26721",
-        "source": "arXiv CL"
-      }
-    ],
-    "rank": 41,
+    "rank": 14,
     "status": "hot"
   },
   {
@@ -1226,7 +523,33 @@
         "source": "量子位"
       }
     ],
-    "rank": 42,
+    "rank": 15,
+    "status": "hot"
+  },
+  {
+    "id": "physical-vlm",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Physical VLM",
+    "term_zh": "具身视觉语言模型",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "一种能够理解三维空间中物体操作和空间关系的视觉语言模型。",
+    "explanation": "具身视觉语言模型就像一个懂空间和物体操作的小机器人，能看懂三维世界。",
+    "sources": [
+      "量子位"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/517829.html"
+    ],
+    "matched_articles": [
+      {
+        "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+        "link": "https://www.qbitai.com/2026/12/517829.html",
+        "source": "量子位"
+      }
+    ],
+    "rank": 16,
     "status": "hot"
   },
   {
@@ -1252,7 +575,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 43,
+    "rank": 17,
     "status": "hot"
   },
   {
@@ -1278,7 +601,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 44,
+    "rank": 18,
     "status": "hot"
   },
   {
@@ -1304,7 +627,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 45,
+    "rank": 19,
     "status": "hot"
   },
   {
@@ -1330,7 +653,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 46,
+    "rank": 20,
     "status": "hot"
   },
   {
@@ -1356,7 +679,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 47,
+    "rank": 21,
     "status": "hot"
   },
   {
@@ -1382,7 +705,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 48,
+    "rank": 22,
     "status": "hot"
   },
   {
@@ -1408,7 +731,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 49,
+    "rank": 23,
     "status": "hot"
   },
   {
@@ -1434,7 +757,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 50,
+    "rank": 24,
     "status": "hot"
   },
   {
@@ -1460,7 +783,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 51,
+    "rank": 25,
     "status": "hot"
   },
   {
@@ -1486,7 +809,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 52,
+    "rank": 26,
     "status": "hot"
   },
   {
@@ -1512,7 +835,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 53,
+    "rank": 27,
     "status": "hot"
   },
   {
@@ -1538,7 +861,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 54,
+    "rank": 28,
     "status": "hot"
   },
   {
@@ -1564,7 +887,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 55,
+    "rank": 29,
     "status": "hot"
   },
   {
@@ -1590,7 +913,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 56,
+    "rank": 30,
     "status": "hot"
   },
   {
@@ -1616,7 +939,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 57,
+    "rank": 31,
     "status": "hot"
   },
   {
@@ -1642,7 +965,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 58,
+    "rank": 32,
     "status": "hot"
   },
   {
@@ -1668,7 +991,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 59,
+    "rank": 33,
     "status": "hot"
   },
   {
@@ -1694,7 +1017,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 60,
+    "rank": 34,
     "status": "hot"
   },
   {
@@ -1720,7 +1043,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 61,
+    "rank": 35,
     "status": "hot"
   },
   {
@@ -1746,7 +1069,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 62,
+    "rank": 36,
     "status": "hot"
   },
   {
@@ -1772,7 +1095,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 63,
+    "rank": 37,
     "status": "hot"
   },
   {
@@ -1798,7 +1121,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 64,
+    "rank": 38,
     "status": "hot"
   },
   {
@@ -1824,7 +1147,7 @@
         "source": "arXiv AI"
       }
     ],
-    "rank": 65,
+    "rank": 39,
     "status": "hot"
   },
   {
@@ -1850,7 +1173,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 66,
+    "rank": 40,
     "status": "hot"
   },
   {
@@ -1876,7 +1199,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 67,
+    "rank": 41,
     "status": "hot"
   },
   {
@@ -1902,7 +1225,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 68,
+    "rank": 42,
     "status": "hot"
   },
   {
@@ -1918,7 +1241,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 69,
+    "rank": 43,
     "status": "hot"
   },
   {
@@ -1934,7 +1257,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 70,
+    "rank": 44,
     "status": "hot"
   },
   {
@@ -1960,7 +1283,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 71,
+    "rank": 45,
     "status": "hot"
   },
   {
@@ -1986,7 +1309,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 72,
+    "rank": 46,
     "status": "hot"
   },
   {
@@ -2012,7 +1335,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 73,
+    "rank": 47,
     "status": "hot"
   },
   {
@@ -2038,7 +1361,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 74,
+    "rank": 48,
     "status": "hot"
   },
   {
@@ -2064,7 +1387,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 75,
+    "rank": 49,
     "status": "hot"
   },
   {
@@ -2080,7 +1403,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 76,
+    "rank": 50,
     "status": "hot"
   },
   {
@@ -2096,7 +1419,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 77,
+    "rank": 51,
     "status": "hot"
   },
   {
@@ -2112,7 +1435,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 78,
+    "rank": 52,
     "status": "hot"
   },
   {
@@ -2128,7 +1451,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 79,
+    "rank": 53,
     "status": "hot"
   },
   {
@@ -2154,7 +1477,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 80,
+    "rank": 54,
     "status": "hot"
   },
   {
@@ -2180,7 +1503,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 81,
+    "rank": 55,
     "status": "hot"
   },
   {
@@ -2206,7 +1529,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 82,
+    "rank": 56,
     "status": "hot"
   },
   {
@@ -2232,7 +1555,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 83,
+    "rank": 57,
     "status": "hot"
   },
   {
@@ -2258,7 +1581,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 84,
+    "rank": 58,
     "status": "hot"
   },
   {
@@ -2284,7 +1607,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 85,
+    "rank": 59,
     "status": "hot"
   },
   {
@@ -2310,7 +1633,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 86,
+    "rank": 60,
     "status": "hot"
   },
   {
@@ -2336,7 +1659,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 87,
+    "rank": 61,
     "status": "hot"
   },
   {
@@ -2362,7 +1685,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 88,
+    "rank": 62,
     "status": "hot"
   },
   {
@@ -2378,7 +1701,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 89,
+    "rank": 63,
     "status": "hot"
   },
   {
@@ -2394,7 +1717,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 90,
+    "rank": 64,
     "status": "hot"
   },
   {
@@ -2410,7 +1733,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 91,
+    "rank": 65,
     "status": "hot"
   },
   {
@@ -2426,7 +1749,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 92,
+    "rank": 66,
     "status": "hot"
   },
   {
@@ -2452,7 +1775,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 93,
+    "rank": 67,
     "status": "hot"
   },
   {
@@ -2478,7 +1801,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 94,
+    "rank": 68,
     "status": "hot"
   },
   {
@@ -2504,7 +1827,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 95,
+    "rank": 69,
     "status": "hot"
   },
   {
@@ -2530,7 +1853,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 96,
+    "rank": 70,
     "status": "hot"
   },
   {
@@ -2556,7 +1879,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 97,
+    "rank": 71,
     "status": "hot"
   },
   {
@@ -2582,7 +1905,7 @@
         "source": "DeepMind Blog"
       }
     ],
-    "rank": 98,
+    "rank": 72,
     "status": "hot"
   },
   {
@@ -2608,7 +1931,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 99,
+    "rank": 73,
     "status": "hot"
   },
   {
@@ -2634,7 +1957,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 100,
+    "rank": 74,
     "status": "hot"
   },
   {
@@ -2660,7 +1983,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 101,
+    "rank": 75,
     "status": "hot"
   },
   {
@@ -2686,7 +2009,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 102,
+    "rank": 76,
     "status": "hot"
   },
   {
@@ -2712,7 +2035,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 103,
+    "rank": 77,
     "status": "hot"
   },
   {
@@ -2738,7 +2061,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 104,
+    "rank": 78,
     "status": "hot"
   },
   {
@@ -2764,7 +2087,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 105,
+    "rank": 79,
     "status": "hot"
   },
   {
@@ -2790,7 +2113,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 106,
+    "rank": 80,
     "status": "hot"
   },
   {
@@ -2816,7 +2139,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 107,
+    "rank": 81,
     "status": "hot"
   },
   {
@@ -2842,7 +2165,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 108,
+    "rank": 82,
     "status": "hot"
   },
   {
@@ -2868,7 +2191,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 109,
+    "rank": 83,
     "status": "hot"
   },
   {
@@ -2894,7 +2217,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 110,
+    "rank": 84,
     "status": "hot"
   },
   {
@@ -2920,7 +2243,7 @@
         "source": "量子位"
       }
     ],
-    "rank": 111,
+    "rank": 85,
     "status": "hot"
   },
   {
@@ -2936,7 +2259,7 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
-    "rank": 112,
+    "rank": 86,
     "status": "hot"
   },
   {
@@ -2952,7 +2275,709 @@
     "sources": [],
     "source_urls": [],
     "matched_articles": [],
+    "rank": 87,
+    "status": "hot"
+  },
+  {
+    "id": "mmfold",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "MMFold",
+    "term_zh": "MMFold",
+    "abbreviation": "",
+    "category": "AI技术",
+    "one_liner": "一种用于蛋白质结构预测的深度学习模型。",
+    "explanation": "MMFold是一种预测蛋白质结构的AI模型，能准确预测新药结构，成功率高。",
+    "sources": [
+      "量子位"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/519324.html"
+    ],
+    "matched_articles": [
+      {
+        "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+        "link": "https://www.qbitai.com/2026/12/519324.html",
+        "source": "量子位"
+      }
+    ],
+    "rank": 88,
+    "status": "hot"
+  },
+  {
+    "id": "moleculeos",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "MoleculeOS",
+    "term_zh": "MoleculeOS",
+    "abbreviation": "",
+    "category": "AI技术",
+    "one_liner": "一种AI智能体研发操作系统，用于新药研发全流程。",
+    "explanation": "MoleculeOS是一种AI操作系统，能预测新药结构，提高新药研发成功率。",
+    "sources": [
+      "量子位"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/519324.html"
+    ],
+    "matched_articles": [
+      {
+        "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+        "link": "https://www.qbitai.com/2026/12/519324.html",
+        "source": "量子位"
+      }
+    ],
+    "rank": 89,
+    "status": "hot"
+  },
+  {
+    "id": "foldbench",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "FoldBench",
+    "term_zh": "FoldBench",
+    "abbreviation": "",
+    "category": "AI技术",
+    "one_liner": "一个国际通用的生物分子结构预测基准。",
+    "explanation": "FoldBench是一个预测生物分子结构的工具，国产AI用它预测新药结构，成功率高达82%。",
+    "sources": [
+      "量子位"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/519324.html"
+    ],
+    "matched_articles": [
+      {
+        "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+        "link": "https://www.qbitai.com/2026/12/519324.html",
+        "source": "量子位"
+      }
+    ],
+    "rank": 90,
+    "status": "hot"
+  },
+  {
+    "id": "rsi4s-bench",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "RSI4S-Bench",
+    "term_zh": "RSI4S-Bench",
+    "abbreviation": "",
+    "category": "AI技术",
+    "one_liner": "一个用于评测科研AI智能体递归自我改进能力的基准。",
+    "explanation": "RSI4S-Bench是一个测试AI自我提升能力的工具，就像评估运动员训练效果一样。",
+    "sources": [
+      "量子位"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/519301.html"
+    ],
+    "matched_articles": [
+      {
+        "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+        "link": "https://www.qbitai.com/2026/12/519301.html",
+        "source": "量子位"
+      }
+    ],
+    "rank": 91,
+    "status": "hot"
+  },
+  {
+    "id": "e2sci",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "E2Sci",
+    "term_zh": "E2Sci",
+    "abbreviation": "",
+    "category": "AI工程",
+    "one_liner": "一个面向科研人员和AI智能体的科研基础设施与服务平台。",
+    "explanation": "E2Sci是一个科研基础设施，帮助研究人员和AI助手一起做科研。",
+    "sources": [
+      "量子位"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/519301.html"
+    ],
+    "matched_articles": [
+      {
+        "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+        "link": "https://www.qbitai.com/2026/12/519301.html",
+        "source": "量子位"
+      }
+    ],
+    "rank": 92,
+    "status": "hot"
+  },
+  {
+    "id": "cybercab",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Cybercab",
+    "term_zh": "Cybercab",
+    "abbreviation": "",
+    "category": "AI应用",
+    "one_liner": "特斯拉推出的一款自动驾驶汽车。",
+    "explanation": "特斯拉Cybercab是一款能自动驾驶的汽车，车主可自己驾驶或让车自己开。",
+    "sources": [
+      "量子位"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/519293.html"
+    ],
+    "matched_articles": [
+      {
+        "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
+        "link": "https://www.qbitai.com/2026/12/519293.html",
+        "source": "量子位"
+      }
+    ],
+    "rank": 93,
+    "status": "hot"
+  },
+  {
+    "id": "auto-mode",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Auto Mode",
+    "term_zh": "Auto模式",
+    "abbreviation": "",
+    "category": "AI技术",
+    "one_liner": "一种自动处理权限审批弹窗的模式。",
+    "explanation": "Auto模式：自动处理权限审批弹窗，不用手动点了。",
+    "sources": [
+      "量子位"
+    ],
+    "source_urls": [
+      "https://www.qbitai.com/2026/12/519147.html"
+    ],
+    "matched_articles": [
+      {
+        "title": "Claude Code之父自曝已告别命令行",
+        "link": "https://www.qbitai.com/2026/12/519147.html",
+        "source": "量子位"
+      }
+    ],
+    "rank": 94,
+    "status": "hot"
+  },
+  {
+    "id": "production-engineering-benchmark-peb",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Production Engineering Benchmark (PEB)",
+    "term_zh": "生产工程基准（PEB）",
+    "abbreviation": "PEB",
+    "category": "AI工程",
+    "one_liner": "用于评估AI代理在生产系统中的实际工程能力的基准。",
+    "explanation": "PEB是评估AI在生产中表现好坏的基准，就像考试评分。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.37838"
+    ],
+    "matched_articles": [
+      {
+        "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+        "link": "https://arxiv.org/abs/2612.37838",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 95,
+    "status": "hot"
+  },
+  {
+    "id": "narrative-supply-chain-nsc",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Narrative Supply Chain (NSC)",
+    "term_zh": "叙事供应链（NSC）",
+    "abbreviation": "NSC",
+    "category": "AI安全",
+    "one_liner": "一个基于证据的依赖图，用于追踪LLM行为证据的流转。",
+    "explanation": "叙事供应链（NSC）是一种追踪大型语言模型（LLM）行为证据流转的工具，就像追踪货物在供应链中的流动一样。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.37840"
+    ],
+    "matched_articles": [
+      {
+        "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+        "link": "https://arxiv.org/abs/2612.37840",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 96,
+    "status": "hot"
+  },
+  {
+    "id": "mathstack-de",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "MathStack-DE",
+    "term_zh": "MathStack-DE",
+    "abbreviation": "",
+    "category": "AI应用",
+    "one_liner": "一个包含可执行评分的自然语言和符号数学语料库。",
+    "explanation": "MathStack-DE是一个包含数学问题和答案的语料库，可以自动评分。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.37875"
+    ],
+    "matched_articles": [
+      {
+        "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+        "link": "https://arxiv.org/abs/2612.37875",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 97,
+    "status": "hot"
+  },
+  {
+    "id": "abstraction",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Abstraction",
+    "term_zh": "抽象",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "AI中的一种表示重组过程，涉及构建和调用上下文中的层级。",
+    "explanation": "AI里的抽象，就像搭积木，把复杂问题简化成几层，方便理解和操作。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.37879"
+    ],
+    "matched_articles": [
+      {
+        "title": "Rethinking Abstraction in AI",
+        "link": "https://arxiv.org/abs/2612.37879",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 98,
+    "status": "hot"
+  },
+  {
+    "id": "reasonbench",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "ReasonBench",
+    "term_zh": "ReasonBench推理基准",
+    "abbreviation": "",
+    "category": "AI应用",
+    "one_liner": "ReasonBench是一个精心设计的推理问题基准，用于测试模型在自然场景中的逻辑推理能力。",
+    "explanation": "ReasonBench是一个测试AI逻辑推理能力的基准，像考试一样检验AI是否聪明。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.37882"
+    ],
+    "matched_articles": [
+      {
+        "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+        "link": "https://arxiv.org/abs/2612.37882",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 99,
+    "status": "hot"
+  },
+  {
+    "id": "in-context-meaning-override",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "in-context meaning override",
+    "term_zh": "上下文意义覆盖",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "指语言模型在特定上下文中改变先前理解的意义。",
+    "explanation": "上下文意义覆盖就是AI在特定语境下，改变对词语原有意义的理解。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.37899"
+    ],
+    "matched_articles": [
+      {
+        "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
+        "link": "https://arxiv.org/abs/2612.37899",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 100,
+    "status": "hot"
+  },
+  {
+    "id": "masked-diffusion-language-models-dlms",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "masked diffusion language models (DLMs)",
+    "term_zh": "掩码扩散语言模型",
+    "abbreviation": "DLMs",
+    "category": "AI技术",
+    "one_liner": "通过重复预测掩码标记并选择下一个揭示位置来生成文本的语言模型。",
+    "explanation": "这是一种通过逐步揭示文字来生成文本的AI模型。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.37904"
+    ],
+    "matched_articles": [
+      {
+        "title": "Reveal Policies in Diffusion Language Models",
+        "link": "https://arxiv.org/abs/2612.37904",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 101,
+    "status": "hot"
+  },
+  {
+    "id": "structured-hierarchical-agentic-reasoning",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "structured hierarchical agentic reasoning",
+    "term_zh": "结构化分层代理推理",
+    "abbreviation": "",
+    "category": "AI应用",
+    "one_liner": "一种多代理推理方法，用于解决企业债券定价问题。",
+    "explanation": "结构化分层代理推理，就像多个智能助手一起合作，帮企业准确计算债券价格。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.37911"
+    ],
+    "matched_articles": [
+      {
+        "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+        "link": "https://arxiv.org/abs/2612.37911",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 102,
+    "status": "hot"
+  },
+  {
+    "id": "chain-of-thought-cot",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "chain-of-thought (CoT)",
+    "term_zh": "思维链",
+    "abbreviation": "CoT",
+    "category": "AI概念",
+    "one_liner": "一种推理方法，要求在做出最终预测之前声明数值中间结果。",
+    "explanation": "思维链是AI在推理时记录每步计算结果，就像学生做数学题时写下每一步的算式。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.37911"
+    ],
+    "matched_articles": [
+      {
+        "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+        "link": "https://arxiv.org/abs/2612.37911",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 103,
+    "status": "hot"
+  },
+  {
+    "id": "yield-spread-predictions",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "yield-spread predictions",
+    "term_zh": "收益差预测",
+    "abbreviation": "",
+    "category": "AI应用",
+    "one_liner": "预测债券收益与市场利率之间的差值。",
+    "explanation": "预测债券收益比市场利率高多少。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.37911"
+    ],
+    "matched_articles": [
+      {
+        "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+        "link": "https://arxiv.org/abs/2612.37911",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 104,
+    "status": "hot"
+  },
+  {
+    "id": "online-calibration",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "online calibration",
+    "term_zh": "在线校准",
+    "abbreviation": "",
+    "category": "AI技术",
+    "one_liner": "在模型运行过程中根据新数据调整模型参数的过程。",
+    "explanation": "在线校准就像给模型“调音”，用新数据让它更准确。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.37911"
+    ],
+    "matched_articles": [
+      {
+        "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+        "link": "https://arxiv.org/abs/2612.37911",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 105,
+    "status": "hot"
+  },
+  {
+    "id": "interactivity-aware-dom-filtering",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Interactivity-Aware DOM Filtering",
+    "term_zh": "交互感知DOM过滤",
+    "abbreviation": "",
+    "category": "AI技术",
+    "one_liner": "一种基于DOM元素交互性的过滤技术，用于优化LLM在Web代理中的UI感知。",
+    "explanation": "AI技术通过识别网页元素互动性，优化与网页交互的智能代理。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.38033"
+    ],
+    "matched_articles": [
+      {
+        "title": "Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents",
+        "link": "https://arxiv.org/abs/2612.38033",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 106,
+    "status": "hot"
+  },
+  {
+    "id": "social-lens",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Social Lens",
+    "term_zh": "社交透镜",
+    "abbreviation": "",
+    "category": "AI应用",
+    "one_liner": "一个开源平台，用于模拟和评估语言模型在社会推理游戏中的社交行为。",
+    "explanation": "社交透镜：模拟语言模型在社交推理游戏中的表现，评估其社交能力。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.38043"
+    ],
+    "matched_articles": [
+      {
+        "title": "Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games",
+        "link": "https://arxiv.org/abs/2612.38043",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 107,
+    "status": "hot"
+  },
+  {
+    "id": "pseudonymized-entity-resolution",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Pseudonymized entity resolution",
+    "term_zh": "匿名实体解析",
+    "abbreviation": "",
+    "category": "AI技术",
+    "one_liner": "一种使用大型语言模型进行匿名化实体解析的方法，保护数据隐私。",
+    "explanation": "匿名实体解析：用大语言模型识别并处理隐藏身份的数据，保护隐私。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.38044"
+    ],
+    "matched_articles": [
+      {
+        "title": "Pseudonymized entity resolution with large language models",
+        "link": "https://arxiv.org/abs/2612.38044",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 108,
+    "status": "hot"
+  },
+  {
+    "id": "mas-babel",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "MAS-Babel",
+    "term_zh": "MAS-Babel",
+    "abbreviation": "",
+    "category": "AI技术",
+    "one_liner": "一个开源的多智能体系统库，用于比较和测试多智能体系统在科学研究中的性能。",
+    "explanation": "MAS-Babel是一个开源库，用于比较不同智能体系统在科学研究的性能。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.38051"
+    ],
+    "matched_articles": [
+      {
+        "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
+        "link": "https://arxiv.org/abs/2612.38051",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 109,
+    "status": "hot"
+  },
+  {
+    "id": "bg-agt",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "BG-AGT",
+    "term_zh": "细菌基因组代理",
+    "abbreviation": "",
+    "category": "AI应用",
+    "one_liner": "一种通过自然语言操作，用于细菌基因组数据下游处理的系统。",
+    "explanation": "BG-AGT是帮我们用自然语言处理细菌基因数据的系统，就像一个懂细菌基因的助手。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.38052"
+    ],
+    "matched_articles": [
+      {
+        "title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
+        "link": "https://arxiv.org/abs/2612.38052",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 110,
+    "status": "hot"
+  },
+  {
+    "id": "agent-session-hypergraph",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Agent Session Hypergraph",
+    "term_zh": "代理会话超图",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "一种用于表示代理交互日志的结构化数据模型。",
+    "explanation": "代理会话超图是一种记录代理间交互的复杂关系图，像一张网一样展示交流过程。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.38062"
+    ],
+    "matched_articles": [
+      {
+        "title": "SMASH: Structured Memory from Agent Session Hypergraphs",
+        "link": "https://arxiv.org/abs/2612.38062",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 111,
+    "status": "hot"
+  },
+  {
+    "id": "accumulated-expectations",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Accumulated Expectations",
+    "term_zh": "累积期望",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "一种记录智能代理执行动作假设效果的历史，以增强其适应能力的期望形式。",
+    "explanation": "累积期望：记录智能体动作效果的历史，帮助它在不断变化的环境中更好地适应。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.38067"
+    ],
+    "matched_articles": [
+      {
+        "title": "Accumulated Expectations Improve Intelligent Agent Adaptation in Dynamic Environments",
+        "link": "https://arxiv.org/abs/2612.38067",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 112,
+    "status": "hot"
+  },
+  {
+    "id": "open-communities",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "Open Communities",
+    "term_zh": "开放社区",
+    "abbreviation": "",
+    "category": "AI应用",
+    "one_liner": "一种由任何人可以参与的数学证明社区，任何人都可以使用自己的AI系统参与。",
+    "explanation": "开放社区就像一个数学爱好者的自由乐园，任何人都能用AI参与数学证明。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.38135"
+    ],
+    "matched_articles": [
+      {
+        "title": "Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier",
+        "link": "https://arxiv.org/abs/2612.38135",
+        "source": "arXiv AI"
+      }
+    ],
     "rank": 113,
+    "status": "hot"
+  },
+  {
+    "id": "ec-2",
+    "appear_count": 1,
+    "days": 1,
+    "term_en": "EC$^2",
+    "term_zh": "证据感知神经符号学习",
+    "abbreviation": "",
+    "category": "AI概念",
+    "one_liner": "一种基于证据感知的神经符号学习方法，通过控制符号框架来保留所有证据一致的动作程序，并在输出一致时验证目标预测。",
+    "explanation": "EC$^2是一种AI技术，能从少量示范中学习动作，通过验证预测来确保动作正确。",
+    "sources": [
+      "arXiv AI"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.38138"
+    ],
+    "matched_articles": [
+      {
+        "title": "Learning Actions from Few Demonstrations: Evidence Sufficiency, Prediction Certification, and Representational Limits",
+        "link": "https://arxiv.org/abs/2612.38138",
+        "source": "arXiv AI"
+      }
+    ],
+    "rank": 114,
     "status": "hot"
   }
 ]
